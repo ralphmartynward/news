@@ -28,6 +28,26 @@ URL:https://actu.fr/occitanie/toulouse_31555/pourquoi-les-athletes-du-super
  tml?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:eea63890-a89e-4ccb-bf51-740a8391c58b@news.lavillerose.com
+DTSTART;VALUE=DATE:20251119
+DTEND;VALUE=DATE:20251224
+SUMMARY:Fantasyland
+DESCRIPTION:L'artiste Alben investit la galerie In Arte Veritas\, place de 
+ la Trinité\, avec son exposition Fantasyland\, visible du 19 novembre au 
+ 23 décembre. Son univers mêle jouets d'enfance\, figurines de dessin ani
+ mé\, objets publicitaires oubliés\, références religieuses et icônes 
+ de la pop culture\, le tout emprisonné dans la résine. Depuis trente ans
+ \, Alben collecte des objets chinés aux quatre coins du monde et les tran
+ sforme en sculptures\, faisant dialoguer Michel-Ange avec Goldorak dans un
+  même espace.\n\nSource\: https://www.toulouscope.fr/2026/11/28/cet-artis
+ te-embarque-toulouse-dans-son-drole-de-fantasyland-a-la-galerie-in-arte-ve
+ ritas-13668694.php
+LOCATION:place de la Trinité\, Toulouse
+URL:https://www.toulouscope.fr/2026/11/28/cet-artiste-embarque-toulouse-dan
+ s-son-drole-de-fantasyland-a-la-galerie-in-arte-veritas-13668694.php?utm_s
+ ource=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:62b6754f-953a-4b71-b3c8-bbb7948af810@news.lavillerose.com
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20260927
@@ -27136,15 +27156,16 @@ DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261228
 SUMMARY:Marchés de Noël de Toulouse
 DESCRIPTION:Les marchés de Noël de Toulouse ont ouvert le 26 novembre 202
- 6\, avec le lancement officiel des festivités le vendredi 27 novembre à 
- 17h45 sur les Ramblas. Au programme : illuminations\, spectacle son et lum
- ière\, et la grande parade « Gueules d'ours » de la compagnie Remue Mé
- nage\, qui a parcouru les allées Jean-Jaurès jusqu'à la place du Capito
- le. Cette année\, 150 chalets sont répartis entre la place du Capitole\,
-  le square Charles-de-Gaulle\, la cour Henri IV et les Ramblas\, avec une 
- nouveauté : c'\n\nSource\: https://www.toulouscope.fr/2026/11/24/marches-
- de-noel-2026-a-toulouse-notre-selection-pour-trouver-des-cadeaux-originaux
- -13665765.php
+ 6 sur plusieurs sites : place du Capitole\, square Charles-de-Gaulle\, cou
+ r Henri IV et allées Jean-Jaurès\, avec 150 chalets gérés cette année
+  par un nouveau prestataire nantais\, 2A Organisation. Le vendredi 27 nove
+ mbre a marqué le lancement officiel avec un spectacle son et lumières\, 
+ puis la grande parade poétique « Gueules d'ours » de la compagnie Remue
+  Ménage\, avant l'inauguration du village par le maire Jean-Luc Moudenc. 
+ Nouveautés n\n\nSource\: https://www.toulouscope.fr/2026/11/24/marches-de
+ -noel-2026-a-toulouse-notre-selection-pour-trouver-des-cadeaux-originaux-1
+ 3665765.php
+LOCATION:place du Capitole\, Toulouse
 URL:https://www.toulouscope.fr/2026/11/24/marches-de-noel-2026-a-toulouse-n
  otre-selection-pour-trouver-des-cadeaux-originaux-13665765.php?utm_source=
  ical&utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -28429,16 +28450,17 @@ BEGIN:VEVENT
 UID:cluster:ce01b1ad-324d-4626-b00f-c5d0ae6dfeca@news.lavillerose.com
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:TFC – Stade Rennais FC
-DESCRIPTION:Actu Toulouse organise un jeu-concours pour faire gagner des pl
- aces pour le match de Ligue 1 entre le Toulouse Football Club et le Stade 
- Rennais FC. La rencontre se tient au Stadium de Toulouse le dimanche 29 no
- vembre 2026 à 17h15\, dans le cadre de la 12e journée de Ligue 1 McDonal
- d's. Pour participer\, il faut remplir un formulaire avant le mercredi 25 
- novembre 2026 à 14h. Les gagnants recevront deux places chacun et seront 
- contactés par téléphone.\n\nSource\: https://actu.fr/occitanie/toulouse
- _31555/jeu-des-places-a-gagner-pour-le-match-tfc-contre-rennes-au-stadium-
- de-toulouse_65076839.html
+SUMMARY:Gagnez des places pour TFC-Rennes et TFC-PSG au Stadium
+DESCRIPTION:Actu Toulouse organise deux jeux-concours pour faire gagner des
+  places à des matchs du TFC au Stadium de Toulouse. Le premier oppose le 
+ Toulouse FC au Stade Rennais le dimanche 29 novembre 2026 à 17h15\, dans 
+ le cadre de la 12e journée de Ligue 1 McDonald's — les places sont à g
+ agner avant le 25 novembre à 14h. Le second concours porte sur le match T
+ FC-PSG\, prévu vendredi 4 décembre 2026 à 20h45 pour la 13e journée\, 
+ avec participation possible jusqu'au 30 novembre à 16h. Dans les deux cas
+ \, deux p\n\nSource\: https://actu.fr/occitanie/toulouse_31555/jeu-des-pla
+ ces-a-gagner-pour-le-match-tfc-contre-rennes-au-stadium-de-toulouse_650768
+ 39.html
 LOCATION:places\, Toulouse
 URL:https://actu.fr/occitanie/toulouse_31555/jeu-des-places-a-gagner-pour-l
  e-match-tfc-contre-rennes-au-stadium-de-toulouse_65076839.html?utm_source=
@@ -28478,6 +28500,26 @@ DESCRIPTION:L'événement « Littératures et Contredanses » se tient à L
  teratures-et-contredanses/
 URL:https://www.toulouse-tourisme.com/agenda/litteratures-et-contredanses/?
  utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e5ccdfbe-90cf-42f5-9d7a-4f461f49483a@news.lavillerose.com
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Tiers-lieux & Quartiers populaires
+DESCRIPTION:Le tiers-lieu « les Imaginations Fertiles » (les IF)\, situé
+  derrière le métro Bellefontaine au Mirail\, accueille pour la première
+  fois un événement d'envergure nationale : la rencontre « Tiers-lieux &
+  Quartiers populaires : deux mondes parallèles ou interconnectés ? ». A
+ u programme à partir du 30 novembre : tables rondes\, débats\, projectio
+ ns\, stands et ateliers réunissant des intervenants venus de plusieurs vi
+ lles de France. La journée inaugurale se conclura par la projection gratu
+ ite du film La\n\nSource\: https://actu.fr/occitanie/toulouse_31555/ce-qua
+ rtier-de-toulouse-accueille-pour-la-premiere-fois-cet-evenement-et-sa-prog
+ rammation-des-plus-foisonnantes_65090984.html
+URL:https://actu.fr/occitanie/toulouse_31555/ce-quartier-de-toulouse-accuei
+ lle-pour-la-premiere-fois-cet-evenement-et-sa-programmation-des-plus-foiso
+ nnantes_65090984.html?utm_source=ical&utm_medium=calendar&utm_campaign=tou
+ louse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:6277a5f3-8c23-411b-a7f8-0cb4b23aaf7a@news.lavillerose.com
@@ -40570,6 +40612,26 @@ DESCRIPTION:Eddy de Pretto se produira au Zénith Toulouse Métropole le 2
 URL:https://www.ticketmaster.fr/fr/manifestation/eddy-de-pretto-billet/idma
  nif/674107/idseance/4430686?utm_source=ical&utm_medium=calendar&utm_campai
  gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c6f1a35c-559a-402f-8863-2858b7bd23e5@news.lavillerose.com
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271206
+SUMMARY:Bigflo & Oli
+DESCRIPTION:Les rappeurs toulousains Bigflo & Oli s'apprêtent à investir 
+ le Zénith Toulouse Métropole pour trois soirées consécutives\, les 3\,
+  4 et 5 décembre 2027. Ce n'est pas anodin : trois dates back-to-back dan
+ s la plus grande salle de spectacle de la ville témoignent d'une populari
+ té toujours très forte dans leur ville d'origine. Les billets sont dispo
+ nibles sur Ticketmaster. L'événement s'adresse à tous les fans de hip-h
+ op et rap\, et constitue un rendez-vous majeur de la fin d'année 2027 à 
+ Toulouse.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/bigflo-
+ oli-billet/idmanif/680363/idseance/4467372
+LOCATION:salle de spectacle de la ville témoignent d'une popular\, Toulous
+ e
+URL:https://www.ticketmaster.fr/fr/manifestation/bigflo-oli-billet/idmanif/
+ 680363/idseance/4467372?utm_source=ical&utm_medium=calendar&utm_campaign=t
+ oulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:5943ca3a-f020-46e5-8956-74fb32f03703@news.lavillerose.com

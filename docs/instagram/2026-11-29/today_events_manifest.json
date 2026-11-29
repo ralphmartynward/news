@@ -1,0 +1,176 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:9c3d4cdd-3e68-442d-ba79-c2897387e174",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Toulouse Django Festival : jazz manouche à la Salle du Sénéchal",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/DJANGO-FESTIVAL-TOULOUSE.jpg",
+    "file": "cluster_9c3d4cdd-3e68-442d-ba79-c2897387e174_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:89538e51-b6fa-4859-b0fc-8392b5bd8e89",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Salon Fragments à l'Hôtel-Dieu : 77 artisans d'art d'Occitanie",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-11/selection-fragments-2-52---copie.jpg?h=c19bfc50&itok=cIYn-8FM",
+    "file": "cluster_89538e51-b6fa-4859-b0fc-8392b5bd8e89_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:098273d2-b498-4784-a3f7-aa7ba04d179d",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Le Girls Don't Cry Festival revient à La Cabane et Bonnefoy",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-11/anamorphose-studio_gdcfest25--53---adrien.jpg?itok=Jdj52WIL",
+    "file": "cluster_098273d2-b498-4784-a3f7-aa7ba04d179d_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:62a0b788-4113-40a3-8a40-c5b7368bf55b",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Marchés des Créateurs chez Artilect, fablab pionnier toulousain",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARCHES-DE-CREATEURS-ARTILECT.jpg",
+    "file": "cluster_62a0b788-4113-40a3-8a40-c5b7368bf55b_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:44fe0a4d-286b-4397-aeb7-e1da88c286f2",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Toulouse Game Show Occitanie au MEETT : geeks, cosplay et stars",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/515494477-1182655713908709-623017643065993251-n-copie.jpg",
+    "file": "cluster_44fe0a4d-286b-4397-aeb7-e1da88c286f2_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a144c9ee-c28f-4938-96d9-97cd90733c9a",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marchés de Noël des Créateurs à Artilect Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/marche-des-makers-createurs-2024-02-copie.jpg",
+    "file": "cluster_a144c9ee-c28f-4938-96d9-97cd90733c9a_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:eedcf250-398d-4818-9710-d2900f63c903",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Croisière de Noël sur le Canal du Midi avec Bateaux Toulousains",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/croisere-de-noel-toulouse.jpg",
+    "file": "cluster_eedcf250-398d-4818-9710-d2900f63c903_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:8328a770-c0c1-4def-b618-87e39b0ad311",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Visite guidée « Lever de Rideau » au Théâtre du Capitole",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Opera-National-du-Capitole---Remi-Deligeon-1.jpg",
+    "file": "cluster_8328a770-c0c1-4def-b618-87e39b0ad311_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:9dac9cd2-4c69-4b59-ad10-ffc1ec5c7fb3",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Ana Vidovic en concert à l'Auditorium Saint-Pierre-des-Cuisines",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ANA-VIDOVIC.jpg",
+    "file": "cluster_9dac9cd2-4c69-4b59-ad10-ffc1ec5c7fb3_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:af2c4fa4-d91f-48d0-ba18-a175af1a32d1",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée du Couvent des Chartreux, joyau méconnu de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Paroisse-Saint-Pierre-des-Chartreux-------Remi-Deligeon---Agence-d-Attractivite-Toulouse-copie.jpg",
+    "file": "cluster_af2c4fa4-d91f-48d0-ba18-a175af1a32d1_event_story.jpg",
+    "img_width": 860,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:db9375fd-117c-476d-b748-27b3fab4b483",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Parcours mémoriel Seconde Guerre mondiale devant le Monument à la Résistance",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/HISTOIRE-ET-MEMOIRE.png",
+    "file": "cluster_db9375fd-117c-476d-b748-27b3fab4b483_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:56da9f0b-24cd-435b-98ed-3f2468d94854",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché de Noël de l'école Calandreta à la Salle de Limayrac",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARCHE-DE-NOEL-7.jpg",
+    "file": "cluster_56da9f0b-24cd-435b-98ed-3f2468d94854_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:94b78293-c520-4b7a-8f86-eac3c9120159",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Petit Frère d'Harold Lloyd à la Cinémathèque de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-PETIT-FRERE.jpg",
+    "file": "cluster_94b78293-c520-4b7a-8f86-eac3c9120159_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:713c44cc-e4f0-4ca4-be28-59430e007d52",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Exposition Napoléon III au Musée Saint-Raymond de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/NAPOLEON-III.jpg",
+    "file": "cluster_713c44cc-e4f0-4ca4-be28-59430e007d52_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:982138fc-4140-4556-96da-d1013180d5bd",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite à deux voix : patrimoine de Toulouse en musiques",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/VOIX-PARTAGEES.png",
+    "file": "cluster_982138fc-4140-4556-96da-d1013180d5bd_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
