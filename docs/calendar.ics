@@ -27156,15 +27156,15 @@ DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261228
 SUMMARY:Marchés de Noël de Toulouse
 DESCRIPTION:Les marchés de Noël de Toulouse ont ouvert le 26 novembre 202
- 6 sur plusieurs sites : place du Capitole\, square Charles-de-Gaulle\, cou
- r Henri IV et allées Jean-Jaurès\, avec 150 chalets gérés cette année
-  par un nouveau prestataire nantais\, 2A Organisation. Le vendredi 27 nove
- mbre a marqué le lancement officiel avec un spectacle son et lumières\, 
- puis la grande parade poétique « Gueules d'ours » de la compagnie Remue
-  Ménage\, avant l'inauguration du village par le maire Jean-Luc Moudenc. 
- Nouveautés n\n\nSource\: https://www.toulouscope.fr/2026/11/24/marches-de
- -noel-2026-a-toulouse-notre-selection-pour-trouver-des-cadeaux-originaux-1
- 3665765.php
+ 6\, avec des installations place du Capitole\, square Charles-de-Gaulle\, 
+ cour Henri IV et allées Jean-Jaurès\, pour un total de 150 chalets. Le v
+ endredi 27 novembre\, une grande parade poétique « Gueules d'ours » de 
+ la compagnie Remue Ménage a traversé le centre-ville des Ramblas jusqu'a
+ u Capitole\, accompagnée d'un spectacle son et lumière et de l'inaugurat
+ ion officielle par le maire Jean-Luc Moudenc. Cette édition 2026 voit arr
+ iver un nou\n\nSource\: https://www.toulouscope.fr/2026/11/24/marches-de-n
+ oel-2026-a-toulouse-notre-selection-pour-trouver-des-cadeaux-originaux-136
+ 65765.php
 LOCATION:place du Capitole\, Toulouse
 URL:https://www.toulouscope.fr/2026/11/24/marches-de-noel-2026-a-toulouse-n
  otre-selection-pour-trouver-des-cadeaux-originaux-13665765.php?utm_source=
@@ -27561,6 +27561,28 @@ URL:https://actu.fr/occitanie/toulouse_31555/ce-festival-de-musique-unique-
  en-occitanie-rend-hommage-a-un-maitre-de-la-guitare-decouvrez-la-programma
  tion-2026_65090600.html?utm_source=ical&utm_medium=calendar&utm_campaign=t
  oulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:04042972-e427-4052-947a-86f16bfc378e@news.lavillerose.com
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Des militants masqués diffusent des vidéos d'abattoirs au marché
+  de Noël
+DESCRIPTION:Le samedi 26 novembre 2026\, une vingtaine de militants de l'as
+ sociation Anonymous for the Voiceless ont investi l'intersection des rues 
+ d'Alsace-Lorraine et Lafayette à Toulouse\, en plein marché de Noël. V
+ êtus de noir et masqués façon Anonymous\, ils ont formé un « Cube de 
+ la vérité » en diffusant sur des écrans des vidéos d'abattoirs et d'
+ élevages intensifs. L'action\, qui s'est déroulée de 14h30 à 18h\, vis
+ ait à sensibiliser les passants aux pratiques des industries de la viande
+ \, de l'œuf\, du lai\n\nSource\: https://actu.fr/occitanie/toulouse_31555
+ /caches-derriere-des-masques-d-anonymous-ils-ont-fait-irruption-au-coeur-d
+ es-festivites-de-noel-a-toulouse_65114989.html
+LOCATION:rues d'Alsace-Lorraine\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/caches-derriere-des-masques-d-
+ anonymous-ils-ont-fait-irruption-au-coeur-des-festivites-de-noel-a-toulous
+ e_65114989.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-
+ agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:54e6f22e-84ad-4493-9acb-fd84115b230a@news.lavillerose.com
@@ -28504,18 +28526,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cluster:e5ccdfbe-90cf-42f5-9d7a-4f461f49483a@news.lavillerose.com
 DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Tiers-lieux & Quartiers populaires
-DESCRIPTION:Le tiers-lieu « les Imaginations Fertiles » (les IF)\, situé
-  derrière le métro Bellefontaine au Mirail\, accueille pour la première
-  fois un événement d'envergure nationale : la rencontre « Tiers-lieux &
-  Quartiers populaires : deux mondes parallèles ou interconnectés ? ». A
- u programme à partir du 30 novembre : tables rondes\, débats\, projectio
- ns\, stands et ateliers réunissant des intervenants venus de plusieurs vi
- lles de France. La journée inaugurale se conclura par la projection gratu
- ite du film La\n\nSource\: https://actu.fr/occitanie/toulouse_31555/ce-qua
- rtier-de-toulouse-accueille-pour-la-premiere-fois-cet-evenement-et-sa-prog
- rammation-des-plus-foisonnantes_65090984.html
+DTEND;VALUE=DATE:20261202
+SUMMARY:Tiers-lieux & Quartiers Populaires
+DESCRIPTION:Les Imaginations Fertiles (les IF)\, tiers-lieu du quartier du 
+ Mirail à Bellefontaine\, accueillent pour la première fois une rencontre
+  nationale intitulée « Tiers-lieux & Quartiers populaires : deux mondes 
+ parallèles ou interconnectés ? ». Pendant deux jours\, plus de 50 inter
+ venants venus de toute la France — associations\, collectivités\, cherc
+ heurs\, militants et institutions — se réunissent pour des tables ronde
+ s\, débats\, ateliers et projections. L'événement interroge notamment l
+ a légitimité et l\n\nSource\: https://actu.fr/occitanie/toulouse_31555/c
+ e-quartier-de-toulouse-accueille-pour-la-premiere-fois-cet-evenement-et-sa
+ -programmation-des-plus-foisonnantes_65090984.html
+LOCATION:quartier du Mirail\, Toulouse
 URL:https://actu.fr/occitanie/toulouse_31555/ce-quartier-de-toulouse-accuei
  lle-pour-la-premiere-fois-cet-evenement-et-sa-programmation-des-plus-foiso
  nnantes_65090984.html?utm_source=ical&utm_medium=calendar&utm_campaign=tou
@@ -29046,6 +29069,44 @@ URL:https://www.ticketmaster.fr/fr/manifestation/camille-lorente-billet/idm
  ign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:6f6675b7-dfe2-4c85-9037-65a6aecad2d3@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Job Dating SII – Halle de la Machine
+DESCRIPTION:Le groupe SII sud-ouest organise un job dating original à la H
+ alle de la Machine le jeudi 3 décembre\, dans le cadre de ses 350 recrute
+ ments en CDI prévus sur l'année. Les postes visent aussi bien les jeunes
+  diplômés que les profils expérimentés\, principalement basés à Toul
+ ouse avec quelques postes à Pau. Les secteurs recherchés couvrent l'aér
+ onautique\, le spatial\, les télécoms et la banque\, avec des profils al
+ lant du développeur logiciel à l'ingénieur système en passant par la c
+ ybersécurité et l\n\nSource\: https://actu.fr/occitanie/toulouse_31555/c
+ e-grand-groupe-qui-oeuvre-notamment-dans-l-aeronautique-recrute-en-cdi-lor
+ s-d-un-job-dating-original-a-toulouse_65094542.html
+LOCATION:Halle de la Machine le jeudi 3 décembre\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/ce-grand-groupe-qui-oeuvre-not
+ amment-dans-l-aeronautique-recrute-en-cdi-lors-d-un-job-dating-original-a-
+ toulouse_65094542.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:9e9a9bad-4276-4281-a37c-3320bbfceb7e@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+SUMMARY:Téléthon
+DESCRIPTION:Le Téléthon revient ce week-end avec de nombreuses initiative
+ s dans plusieurs quartiers et communes de l'agglomération toulousaine. À
+  Saint-Simon\, le centre culturel accueille des scènes ouvertes mêlant t
+ héâtre\, improvisation\, chorale et musique du 4 au 6 décembre. À Bord
+ erouge\, des ventes solidaires de créations artisanales et de produits fa
+ its maison se tiennent autour du Carré de la Maourine et du marché. Cugn
+ aux propose trois jours d'animations variées (crêpes\, karaoké\, vélo\
+ , judo\, danse\, sp\n\nSource\: https://www.lessentiel.fr/idees-sorties/20
+ 26-11-30-1
+URL:https://www.lessentiel.fr/idees-sorties/2026-11-30-1?utm_source=ical&ut
+ m_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
@@ -29370,14 +29431,16 @@ UID:cluster:ce7d41d4-15e5-4b0a-941e-b61e8529b5d7@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Agriparade
-DESCRIPTION:L'Agriparade investit les boulevards du centre-ville de Toulous
- e le 4 décembre 2026\, avec un défilé partant des Allées Jean-Jaurès 
- jusqu'au boulevard Carnot avant de revenir au point de départ. L'événem
- ent met à l'honneur le monde agricole au cœur de la ville. La soirée se
-  prolonge jusqu'à 22h avec une animation musicale place d'Arménie. Un re
- ndez-vous festif et populaire pour les Toulousains et les familles.\n\nSou
- rce\: https://www.toulouse-tourisme.com/agenda/agriparade/
-LOCATION:Allées Jean-Jaurès jusqu'au boulevard Carnot avant de\, Toulouse
+DESCRIPTION:Les Jeunes Agriculteurs de la Haute-Garonne (JA31) organisent l
+ 'édition 2026 de l'Agriparade le 4 décembre. Une trentaine de tracteurs 
+ illuminés\, répartis en trois cortèges\, parcourront les boulevards du 
+ centre-ville depuis les Allées Jean-Jaurès jusqu'au boulevard Carnot\, a
+ vant de revenir au point de départ vers 18h. L'événement se prolongera 
+ jusqu'à 22h avec une animation musicale sur la place d'Arménie. Cette pa
+ rade agricole festive est ouverte à tous les Toulousains souhaitant déco
+ uvrir ou r\n\nSource\: https://www.toulouse-tourisme.com/agenda/agriparade
+ /
+LOCATION:Allées Jean-Jaurès jusqu'au boulevard Carnot\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/agriparade/?utm_source=ical&ut
  m_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
@@ -30562,6 +30625,26 @@ DESCRIPTION:La pièce de théâtre « Le Prénom » sera jouée au Grand Th
 URL:https://www.ticketmaster.fr/fr/manifestation/le-prenom-billet/idmanif/6
  64393/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaign=tou
  louse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:3b5456a2-3592-48d2-8078-20e590c18e59@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Échos & Merveilles – Le Bikini
+DESCRIPTION:Le festival Échos et Merveilles\, dédié aux cultures de l'im
+ aginaire et organisé chaque année au lac de Bruguières\, se retrouve en
+  déficit après une édition mai 2026 ravagée par le mauvais temps. Les 
+ températures froides et les pluies continues ont fait chuter les entrées
+  de dernière minute et les ventes\, creusant un trou important dans la tr
+ ésorerie de l'Association du Roi Mundis. Sans aucune subvention instituti
+ onnelle\, le festival repose entièrement sur ses recettes propres\, ce qu
+ i le rend par\n\nSource\: https://www.toulouscope.fr/2026/11/29/echos-et-m
+ erveilles-le-festival-en-danger-organise-une-soiree-de-concerts-solidaire-
+ au-bikini-13666756.php
+LOCATION:lac de Bruguières\, Toulouse
+URL:https://www.toulouscope.fr/2026/11/29/echos-et-merveilles-le-festival-e
+ n-danger-organise-une-soiree-de-concerts-solidaire-au-bikini-13666756.php?
+ utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:37a245d9-5d1f-4135-ac75-107760557883@news.lavillerose.com

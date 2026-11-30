@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:bdd5c22d-fde0-46b3-95fa-fc57f4613ed3",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Littératures et Contredanses à La Fabrique de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LITTERATURES-ET-CONTREDANSES.jpg",
+    "file": "cluster_bdd5c22d-fde0-46b3-95fa-fc57f4613ed3_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:431115c1-5027-4751-b87c-d5b7f99a6a9d",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Montagne en Scène : 9 dates à Toulouse pour l'édition hivernale",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-11/montagne-en-fete-2026.jpg?itok=zYJW2AQb",
+    "file": "cluster_431115c1-5027-4751-b87c-d5b7f99a6a9d_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:d3b7596f-0348-4dd3-8482-946513d6488e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Exposition Terrains Vagues à la Chapelle des Cordeliers",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/EXPO-TERRAINS-VAGUES-2.jpg",
+    "file": "cluster_d3b7596f-0348-4dd3-8482-946513d6488e_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
