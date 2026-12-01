@@ -1,0 +1,77 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:6277a5f3-8c23-411b-a7f8-0cb4b23aaf7a",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "David Hallyday en concert au Zénith de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/0d2/1201f713-3288-4790-854a-ae42895450d2_105931_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_6277a5f3-8c23-411b-a7f8-0cb4b23aaf7a_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:83f230ba-4d13-4b5c-8408-84bec4c02b63",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Humour et spectacles : une saison chargée au Casino Barrière",
+    "image_url": "https://s1.ticketm.net/dam/a/75d/15c5c1da-3d7e-4d27-a5c7-541687db275d_SOURCE",
+    "file": "cluster_83f230ba-4d13-4b5c-8408-84bec4c02b63_event_story.jpg",
+    "img_width": 2426,
+    "img_height": 1365
+  },
+  {
+    "cluster_id": "cluster:243669c3-a89b-4940-9a3b-4704e7d98dc4",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Grop : pop-up artisanat et création place de la Bourse",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-11/01-12-26-grop---dr.JPG?itok=6T1kDIdV",
+    "file": "cluster_243669c3-a89b-4940-9a3b-4704e7d98dc4_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:8f3ea85b-7a81-4c7a-ae7b-8e0103cc3846",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "La Nuit des réseaux réunit 1 000 décideurs toulousains",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-11/abstract-networking-concept-still-life-arrangement.jpg?itok=qkKbay6m",
+    "file": "cluster_8f3ea85b-7a81-4c7a-ae7b-8e0103cc3846_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:bef64529-2b43-4553-8f21-2e2023db5cca",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Exposition solidaire à la CMS au profit de l'Apeco",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-11/brushes-with-paint.jpg?itok=yF57CyOX",
+    "file": "cluster_bef64529-2b43-4553-8f21-2e2023db5cca_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:176da581-ca61-4d37-9b02-da3bc60f8756",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Exposition Dalí et les Classiques à l'Hôtel Albert 1er",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/EXPOSITION-DALI.jpg",
+    "file": "cluster_176da581-ca61-4d37-9b02-da3bc60f8756_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]

@@ -1,5 +1,9 @@
 {
   "144 dance studio": null,
+  "15 place de la bourse": [
+    43.6013361,
+    1.4421408
+  ],
   "18 rue kepler": [
     43.6134878,
     1.4630934
@@ -187,6 +191,7 @@
     43.6078557,
     1.4438431
   ],
+  "bibliothèque du muséum de toulouse": null,
   "biergarten purpan": [
     43.5991872,
     1.4001413
@@ -520,6 +525,10 @@
   "comdt": [
     43.5978161,
     1.4416891
+  ],
+  "communauté municipale de santé": [
+    43.6020223,
+    1.4393664
   ],
   "communauté municipale de santé, 2 rue malbec": [
     43.602048,
@@ -1508,6 +1517,10 @@
     43.5650315,
     1.3989418
   ],
+  "métro jean jaurès": [
+    43.607364,
+    1.451132
+  ],
   "métro roseraie": [
     43.6143281,
     1.4617465
@@ -2193,6 +2206,10 @@
     1.516765
   ],
   "église saint-pierre des cuisines": null,
+  "église saint-vincent-de-paul": [
+    43.6139597,
+    1.4751816
+  ],
   "île du ramier": [
     43.5831966,
     1.4337523
