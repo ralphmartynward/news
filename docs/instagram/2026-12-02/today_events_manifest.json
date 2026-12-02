@@ -1,0 +1,187 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:4ff5ffe9-b9aa-40cc-b402-f9ae935662e9",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Mars & Vénus à la Comédie de la Roseraie : la vie de couple en comédie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARS---VENUS.jpg",
+    "file": "cluster_4ff5ffe9-b9aa-40cc-b402-f9ae935662e9_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:ac021e08-ed4f-41fe-8a3b-a9e932ca51f8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "7 Minutes au Théâtre de la Cité : onze femmes face à la décision",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/7-MINUTES.jpg",
+    "file": "cluster_ac021e08-ed4f-41fe-8a3b-a9e932ca51f8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a0c44dd6-585b-4055-a6e0-32540630db79",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Mahé s'installe à la Comédie de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_a0c44dd6-585b-4055-a6e0-32540630db79_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:b5eb64cc-dfc2-465b-8405-c397a81c1206",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Disiz en concert au Zénith de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/a/610/bf0c4e29-8092-41b8-a4ca-efcc0e742610_SOURCE",
+    "file": "cluster_b5eb64cc-dfc2-465b-8405-c397a81c1206_event_story.jpg",
+    "img_width": 2426,
+    "img_height": 1365
+  },
+  {
+    "cluster_id": "cluster:ce41d06e-b8a7-491d-860c-52f0175ff926",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Geoffrey Secco en deux soirées à l'Altigone en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_ce41d06e-b8a7-491d-860c-52f0175ff926_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:00bcb367-5f2e-4884-8e02-781b8e1c36b0",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Atelier Battements du Vivant à la Maison du Métro",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TISSEO-3.jpg",
+    "file": "cluster_00bcb367-5f2e-4884-8e02-781b8e1c36b0_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:20e1d28c-0783-4d3a-89e3-ba38f1f2e276",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Guillermo Guiz en spectacle au 3T D'À Côté (2 soirs)",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_20e1d28c-0783-4d3a-89e3-ba38f1f2e276_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:7d845782-16c7-47f5-90fb-7a8105491490",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Figure d'Empire et Contredanse à La Fabrique",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/FIGURE-D-EMPIRE-ET-CONTREDANSE.jpg",
+    "file": "cluster_7d845782-16c7-47f5-90fb-7a8105491490_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:92e5a0e8-7f90-47ef-8695-cbcc24d742fc",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Visite \"Secret de Conservation\" au Musée Saint-Raymond",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/SECRETS-DE-CONSERVATION.jpg",
+    "file": "cluster_92e5a0e8-7f90-47ef-8695-cbcc24d742fc_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:8a3cb28d-8e18-4293-b7c8-09efe745a823",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Ensemble Stella d'Oriente à la Chapelle des Carmélites",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/STELLADORIENTE.jpg",
+    "file": "cluster_8a3cb28d-8e18-4293-b7c8-09efe745a823_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:eb48a310-d754-4617-b103-6f8413be5514",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Vincent Sauve Trio et Magic Malik en concert au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-AU-TAQUIN.jpg",
+    "file": "cluster_eb48a310-d754-4617-b103-6f8413be5514_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a7c3ce90-0342-4790-b28b-3afa1be825f8",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "L'Arbre Mystérieux, spectacle de Noël au Théâtre de la Violette",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ARBRE-MYSTERIEUX.jpg",
+    "file": "cluster_a7c3ce90-0342-4790-b28b-3afa1be825f8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:21c9f40b-4c69-4868-affb-ecb70e1b8548",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Apéro-soupe de quartier à la Salle des Arènes ce soir",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/adobestock_2158304848.jpg?itok=ajEf_cGz",
+    "file": "cluster_21c9f40b-4c69-4868-affb-ecb70e1b8548_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:ba241789-4e6b-45f6-9d5e-626cdfe57097",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Spectacle déambulatoire « Magie de Noël » au Centre Henri-Desbals",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/magie-adobestock_64886743.jpg?itok=v7uB9H6X",
+    "file": "cluster_ba241789-4e6b-45f6-9d5e-626cdfe57097_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:bc6f52cc-fa55-41d6-99e8-09a63c66e7e0",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "La compagnie Kiff Kiff présente Transhumance, théâtre circassien",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/scene-theatre-adobestock_671665600.jpg?itok=_-9DGRWs",
+    "file": "cluster_bc6f52cc-fa55-41d6-99e8-09a63c66e7e0_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:b08bdb13-4efd-461a-afd5-b139314be895",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Exposition Białowieża à la Bibliothèque du Muséum de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/EXPO-MUSEUM-2.jpg",
+    "file": "cluster_b08bdb13-4efd-461a-afd5-b139314be895_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
