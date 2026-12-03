@@ -1,0 +1,187 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:4ff5ffe9-b9aa-40cc-b402-f9ae935662e9",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Mars & Vénus à la Comédie de la Roseraie : la vie de couple en comédie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARS---VENUS.jpg",
+    "file": "cluster_4ff5ffe9-b9aa-40cc-b402-f9ae935662e9_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:ac021e08-ed4f-41fe-8a3b-a9e932ca51f8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "7 Minutes au Théâtre de la Cité : onze femmes face à la décision",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/7-MINUTES.jpg",
+    "file": "cluster_ac021e08-ed4f-41fe-8a3b-a9e932ca51f8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:061f4cea-7dbb-4eb0-8802-e499725b44b5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Let's Swing Again ! : jazz et Gershwin à la Halle aux Grains",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LET-S-SWING-AGAIN.jpg",
+    "file": "cluster_061f4cea-7dbb-4eb0-8802-e499725b44b5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:498c6435-2d9c-4e81-a899-f46af76f6cba",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Molière au Théâtre du Pavé : deux comédies en décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/pave.jpg",
+    "file": "cluster_498c6435-2d9c-4e81-a899-f46af76f6cba_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:bc92e7d0-6806-40e6-a4fc-0e09df633d3c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« À quoi bon les poètes ? » au Théâtre Le Fil à Plomb",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/A-QUOI-BON-LES-POETES.jpg",
+    "file": "cluster_bc92e7d0-6806-40e6-a4fc-0e09df633d3c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:cc6a8eaa-8a6d-4676-8f4a-fe0f0d853e65",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle « Surclassées » à l'Espace Job sur la mixité scolaire",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/SURCLASSEES.jpg",
+    "file": "cluster_cc6a8eaa-8a6d-4676-8f4a-fe0f0d853e65_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:1fc48d68-2365-46de-b1c9-b73a4febdda2",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Saez en concert au Zénith de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/0d2/1201f713-3288-4790-854a-ae42895450d2_105931_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_1fc48d68-2365-46de-b1c9-b73a4febdda2_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:40d2482b-00f8-4d20-b044-f0d820649133",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Patrick Chanfray en spectacle : « Advienne que devra » au 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_40d2482b-00f8-4d20-b044-f0d820649133_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:54ec6930-77ce-4f41-a36d-45cc4bcc9d18",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Je vous salue Mami » : spectacle comique au Théâtre des Mazades",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_54ec6930-77ce-4f41-a36d-45cc4bcc9d18_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:57ad1155-33f7-4dda-8be4-2d21ecd8370c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Tristan Lucas en spectacle à La Comédie de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_57ad1155-33f7-4dda-8be4-2d21ecd8370c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:f2fdbc24-8a54-46d0-9d17-909d4019ac8e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Sniper en concert au Bikini en décembre 2026",
+    "image_url": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f2fdbc24-8a54-46d0-9d17-909d4019ac8e_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:a41cb1fb-e925-40aa-a90b-3db55303ec77",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Camille Lorente en spectacle à La Comédie de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_a41cb1fb-e925-40aa-a90b-3db55303ec77_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:cddfc27d-c847-4dcb-9dd5-8cf7a8011647",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Téléthon 2026 : animations solidaires à Toulouse, dont le Télétonton chez Tonton",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b0d8653c1b8c2e17104735a/hd/image.jpg?v=1",
+    "file": "cluster_cddfc27d-c847-4dcb-9dd5-8cf7a8011647_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 675
+  },
+  {
+    "cluster_id": "cluster:0d088a72-a3fd-46c9-8f67-c38f1605da2d",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Conférence sur les PFAS, polluants éternels, à Cugnaux",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/eau-adobestock_716333634.jpg?itok=co_Sh5Ge",
+    "file": "cluster_0d088a72-a3fd-46c9-8f67-c38f1605da2d_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:11016afa-f2a6-477c-92e5-869d63cc2417",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Journée du Handicap : ateliers et expo au CHU Rangueil et Casino Barrière",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/handicap-adobestock_246202416.jpg?itok=-SnDC6Px",
+    "file": "cluster_11016afa-f2a6-477c-92e5-869d63cc2417_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:bd34c46e-6905-4c11-a10d-4f00d0f006cd",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Atelier philo sur liberté et sécurité à la Médiathèque des Minimes",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/woman-by-sea-holding-flag-with-freedom-inscription.jpg?itok=-8nufj_T",
+    "file": "cluster_bd34c46e-6905-4c11-a10d-4f00d0f006cd_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]

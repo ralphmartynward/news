@@ -48,6 +48,24 @@ URL:https://www.toulouscope.fr/2026/11/28/cet-artiste-embarque-toulouse-dan
  ource=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20261228
+SUMMARY:Marchés de Noël de Toulouse
+DESCRIPTION:Les marchés de Noël de Toulouse ont officiellement ouvert le 
+ vendredi 27 novembre 2026 avec un spectacle son et lumière et une grande 
+ parade poétique « Gueules d'ours » de la compagnie Remue Ménage\, reli
+ ant les Ramblas à la place du Capitole. Cette édition 2026\, gérée par
+  l'entreprise nantaise 2A Organisation\, compte 150 chalets répartis plac
+ e du Capitole\, square Charles-de-Gaulle\, cour Henri IV et allées Jean-J
+ aurès\, avec 57 % de nouveaux commerçants. La patinoire de 260 m² en gl
+ ace naturelle r\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
+ 2026-11-26#56486
+LOCATION:place du Capitole\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-11-26#56486?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:62b6754f-953a-4b71-b3c8-bbb7948af810@news.lavillerose.com
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20260927
@@ -80,27 +98,6 @@ DESCRIPTION:Ce 1er décembre\, Toulouse marque la Journée mondiale de lutt
  6-12-01#56981
 URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-01#56981?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:6f6675b7-dfe2-4c85-9037-65a6aecad2d3@news.lavillerose.com
-DTSTART;VALUE=DATE:20251203
-DTEND;VALUE=DATE:20251204
-SUMMARY:Job Dating SII Sud-Ouest
-DESCRIPTION:Le groupe SII Sud-Ouest organise un job dating à la Halle de l
- a Machine le jeudi 3 décembre à 18h\, avec une centaine de candidats att
- endus. La soirée débutera par une conférence de François Delarozière\
- , directeur artistique de la compagnie\, sur les défis techniques de ses 
- machines spectaculaires\, suivie d'une visite du site et d'un cocktail dî
- natoire au Minotaure Café. SII Sud-Ouest prévoit 350 recrutements en CDI
-  sur l'année\, principalement à Toulouse (et en partie à Pau)\, ciblant
-  des ingénieur\n\nSource\: https://actu.fr/occitanie/toulouse_31555/ce-gr
- and-groupe-qui-oeuvre-notamment-dans-l-aeronautique-recrute-en-cdi-lors-d-
- un-job-dating-original-a-toulouse_65094542.html
-LOCATION:Halle de la Machine le jeudi 3 décembre\, Toulouse
-URL:https://actu.fr/occitanie/toulouse_31555/ce-grand-groupe-qui-oeuvre-not
- amment-dans-l-aeronautique-recrute-en-cdi-lors-d-un-job-dating-original-a-
- toulouse_65094542.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
- ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:2730fec0-39df-475d-a436-90541709ceb4@news.lavillerose.com
@@ -27170,26 +27167,6 @@ URL:https://www.clutchmag.fr/evenements#2026-11-26-jeudi-26-novembre-1?utm_
  source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261228
-SUMMARY:Marchés de Noël Toulouse 2026
-DESCRIPTION:Les marchés de Noël 2026 de Toulouse ont ouvert le 26 novembr
- e place du Capitole\, square Charles-de-Gaulle\, cour Henri IV\, et le len
- demain sur les Ramblas (allées Jean-Jaurès) et les allées Jules-Guesde\
- , avec 150 chalets au total et une patinoire de 260 m² en glace naturelle
-  prolongée jusqu'au 3 janvier. La soirée d'inauguration du 27 novembre a
-  réuni illuminations\, spectacle son et lumière\, et la grande parade «
-  Gueules d'ours » de la compagnie Remue Ménage\, des Ramblas jusqu'à la
-  place du Capi\n\nSource\: https://www.toulouscope.fr/2026/11/24/marches-d
- e-noel-2026-a-toulouse-notre-selection-pour-trouver-des-cadeaux-originaux-
- 13665765.php
-LOCATION:place du Capitole\, Toulouse
-URL:https://www.toulouscope.fr/2026/11/24/marches-de-noel-2026-a-toulouse-n
- otre-selection-pour-trouver-des-cadeaux-originaux-13665765.php?utm_source=
- ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:8704ba85-ed35-47ad-a36b-3017541885a3@news.lavillerose.com
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
@@ -28991,6 +28968,28 @@ URL:https://www.toulouse-tourisme.com/agenda/larbre-mysterieux/?utm_source=
  ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:937c14c3-b9d0-43da-a789-64ece46b16bb@news.lavillerose.com
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261204
+SUMMARY:Fermetures nocturnes avenue du Général Eisenhower les 2 et 3 déc
+ embre
+DESCRIPTION:L'avenue du Général Eisenhower\, l'un des axes les plus fréq
+ uentés du sud-ouest de Toulouse\, sera fermée à la circulation dans les
+  deux sens les nuits du 2 et du 3 décembre\, de 21h à 6h. Ces fermetures
+  ponctuelles s'inscrivent dans un vaste chantier de renforcement du pont d
+ e l'échangeur Le Chapitre (n°38)\, qui enjambe l'A64\, lancé par Vinci 
+ Autoroutes depuis le 6 juillet 2026. La bretelle d'accès à l'A64 en dire
+ ction de Toulouse sera également coupée ces deux nuits. Des itinéraires
+  de déviation \n\nSource\: https://actu.fr/occitanie/toulouse_31555/c-est
+ -l-un-des-axes-majeurs-de-toulouse-cette-avenue-va-etre-en-partie-fermee-a
+ -la-circulation-ce-qu-il-faut-savoir_65128029.html
+LOCATION:avenue du Général Eisenhower\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/c-est-l-un-des-axes-majeurs-de
+ -toulouse-cette-avenue-va-etre-en-partie-fermee-a-la-circulation-ce-qu-il-
+ faut-savoir_65128029.html?utm_source=ical&utm_medium=calendar&utm_campaign
+ =toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:b42dbbdb-b427-46dc-b7b6-5ed74005d77c@news.lavillerose.com
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
@@ -29201,6 +29200,27 @@ URL:https://www.ticketmaster.fr/fr/manifestation/camille-lorente-billet/idm
  ign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:6f6675b7-dfe2-4c85-9037-65a6aecad2d3@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Job Dating SII Sud-Ouest
+DESCRIPTION:Le groupe SII Sud-Ouest organise un job dating à la Halle de l
+ a Machine le jeudi 3 décembre à 18h\, avec une centaine de candidats att
+ endus. La soirée débutera par une conférence de François Delarozière\
+ , directeur artistique de la compagnie\, sur les défis techniques de ses 
+ machines spectaculaires\, suivie d'une visite du site et d'un cocktail dî
+ natoire au Minotaure Café. SII Sud-Ouest prévoit 350 recrutements en CDI
+  sur l'année\, principalement à Toulouse (et en partie à Pau)\, ciblant
+  des ingénieur\n\nSource\: https://actu.fr/occitanie/toulouse_31555/ce-gr
+ and-groupe-qui-oeuvre-notamment-dans-l-aeronautique-recrute-en-cdi-lors-d-
+ un-job-dating-original-a-toulouse_65094542.html
+LOCATION:Halle de la Machine le jeudi 3 décembre\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/ce-grand-groupe-qui-oeuvre-not
+ amment-dans-l-aeronautique-recrute-en-cdi-lors-d-un-job-dating-original-a-
+ toulouse_65094542.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:9e9a9bad-4276-4281-a37c-3320bbfceb7e@news.lavillerose.com
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -29223,15 +29243,15 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
 SUMMARY:Téléthon 2026
 DESCRIPTION:Du jeudi 3 au dimanche 6 décembre\, le Téléthon mobilise Tou
- louse et sa métropole pour soutenir la recherche sur les maladies rares\,
-  à l'occasion de ses 40 ans. À Saint-Simon\, le centre culturel accueill
- e trois jours de scènes ouvertes (théâtre\, musique\, chorale\, improvi
- sation) du 4 au 6 décembre\, avec entrée libre. À Tournefeuille\, l'ass
- ociation Lumières d'espoir organise vendredi 4 décembre une journée pla
- ce de la Mairie avec marche (6 ou 8 km\, 5€)\, vente de pâtisseries et 
- vin chaud. L'article \n\nSource\: https://www.toulouscope.fr/2026/11/30/te
- lethon-2026-ou-participer-aux-animations-solidaires-cette-semaine-a-toulou
- se-13678666.php
+ louse et ses environs pour ses 40 ans\, avec de nombreuses initiatives ass
+ ociatives et locales. À Saint-Simon\, le centre culturel propose trois jo
+ urs de spectacles en entrée libre (théâtre\, musique\, chorale\, improv
+ isation)\, tandis qu'à Tournefeuille une marche solidaire est organisée 
+ place de la Mairie. Dans un registre plus festif\, le bar Chez Tonton Past
+ is Ô Maître place Saint-Pierre lance le « Télétonton » les 4 et 5 d
+ écembre : une cou\n\nSource\: https://www.toulouscope.fr/2026/11/30/telet
+ hon-2026-ou-participer-aux-animations-solidaires-cette-semaine-a-toulouse-
+ 13678666.php
 URL:https://www.toulouscope.fr/2026/11/30/telethon-2026-ou-participer-aux-a
  nimations-solidaires-cette-semaine-a-toulouse-13678666.php?utm_source=ical
  &utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -29256,6 +29276,62 @@ LOCATION:place une lign\, Toulouse
 URL:https://actu.fr/occitanie/toulouse_31555/le-metro-de-toulouse-sera-part
  iellement-interrompu-dans-la-semaine-voici-quand-et-pourquoi_65117707.html
  ?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:11016afa-f2a6-477c-92e5-869d63cc2417@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Journée du Handicap : ateliers et expo au CHU Rangueil et Casino B
+ arrière
+DESCRIPTION:À l'occasion de la Journée internationale des personnes en si
+ tuation de handicap\, célébrée chaque 3 décembre\, Toulouse propose pl
+ usieurs rendez-vous autour de l'inclusion et de l'accessibilité. Le CHU R
+ angueil accueille de 10 h à 15 h des ateliers gratuits ouverts à tous : 
+ parcours en fauteuil roulant\, sensibilisation à la malvoyance et présen
+ tation des dispositifs d'accompagnement. À 17 h\, la pièce de théâtre 
+ « Les hémiplégiques ne font pas les choses à moitié ! » est projeté
+ e salle Claude-Loui\n\nSource\: https://www.lessentiel.fr/newsletter/toulo
+ use/2026-12-03#57133
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-03#57133?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:a9f116f9-17b6-49d0-a95c-c02b15c216d0@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Cinq tableaux modernes d'une collection locale aux enchères chez F
+ ournié-Cortès
+DESCRIPTION:La maison Fournié-Cortès organise une vente aux enchères en 
+ deux sessions le jeudi 3 décembre 2026 en centre-ville de Toulouse. Le cl
+ ou de l'événement est un ensemble de cinq tableaux issus d'une même col
+ lection familiale locale\, dont le père était collectionneur d'art moder
+ ne. La pièce maîtresse est une huile sur toile de Geer van Velde (vers 1
+ 956)\, estimée entre 8 000 et 12 000 euros\, accompagnée d'une aquarelle
+  du même artiste ainsi que de toiles de Marc Devade\, Claude Viallat et P
+ iet Moget. \n\nSource\: https://actu.fr/occitanie/toulouse_31555/le-papa-e
+ tait-collectionneur-estimes-jusqu-a-12-000-euros-piece-cinq-tableaux-d-une
+ -famille-aux-encheres-a-toulouse_65125491.html
+URL:https://actu.fr/occitanie/toulouse_31555/le-papa-etait-collectionneur-e
+ stimes-jusqu-a-12-000-euros-piece-cinq-tableaux-d-une-famille-aux-encheres
+ -a-toulouse_65125491.html?utm_source=ical&utm_medium=calendar&utm_campaign
+ =toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:b66ea8c0-b379-49f3-a1c6-d9d252e3a534@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261221
+SUMMARY:Hollywood pré-Code – Cinémathèque de Toulouse
+DESCRIPTION:La Cinémathèque de Toulouse lance simultanément deux cycles 
+ ce soir : « Hollywood : pré-Code »\, consacré au cinéma américain d'
+ avant 1934\, et une rétrospective Jean-Pierre Melville. Le premier cycle 
+ explore une époque où Hollywood bousculait les conventions morales\, ava
+ nt l'application du Motion Picture Production Code (1934–1968) \; il dé
+ bute avec « Baby Face » de Alfred E. Green (1933)\, avec Barbara Stanwyc
+ k. La rétrospective Melville\, figure du polar français et de la Nouvell
+ e Vague\, propose j\n\nSource\: https://www.lessentiel.fr/newsletter/toulo
+ use/2026-12-03#57134
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-03#57134?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf@news.lavillerose.com
@@ -29582,18 +29658,37 @@ UID:cluster:ce7d41d4-15e5-4b0a-941e-b61e8529b5d7@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Agriparade
-DESCRIPTION:Les Jeunes Agriculteurs de la Haute-Garonne (JA31) organisent l
- 'édition 2026 de l'Agriparade le 4 décembre. Une trentaine de tracteurs 
- illuminés\, répartis en trois cortèges\, parcourront les boulevards du 
- centre-ville depuis les Allées Jean-Jaurès jusqu'au boulevard Carnot\, a
- vant de revenir au point de départ vers 18h. L'événement se prolongera 
- jusqu'à 22h avec une animation musicale sur la place d'Arménie. Cette pa
- rade agricole festive est ouverte à tous les Toulousains souhaitant déco
- uvrir ou r\n\nSource\: https://www.toulouse-tourisme.com/agenda/agriparade
- /
-LOCATION:Allées Jean-Jaurès jusqu'au boulevard Carnot\, Toulouse
+DESCRIPTION:Les Jeunes Agriculteurs de Haute-Garonne et la Chambre d'Agricu
+ lture organisent une « Agriparade » festive à Toulouse le vendredi 4 d
+ écembre 2026. Des tracteurs illuminés défileront depuis les allées Jea
+ n-Jaurès jusqu'au boulevard Carnot avant de revenir aux allées Jean-Jaur
+ ès\, avec un départ à 18h et une arrivée prévue à 19h30. La soirée 
+ se prolonge jusqu'à 22h place d'Arménie avec un DJ\, une buvette\, des b
+ urgers et des frites. Les allées Jean-Jaurès (côté descendant) et la r
+ ue Caffarelli seron\n\nSource\: https://www.toulouse-tourisme.com/agenda/a
+ griparade/
+LOCATION:allées Jean-Jaurès jusqu'au boulevard Carnot avant de\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/agriparade/?utm_source=ical&ut
  m_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:8bb0e32f-f507-4dd2-a339-6e8f62200aa6@news.lavillerose.com
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Cépière-Beauregard : Petits Quartiers\, Grandes Histoires
+DESCRIPTION:Une balade guidée à pied explore l'histoire et l'architecture
+  des quartiers Cépière-Beauregard\, au départ de l'arrêt de tram Hippo
+ drome. Le parcours en boucle traverse des lieux emblématiques comme l'hip
+ podrome\, le Zénith\, le TOEC et le jardin du Barry\, en s'attardant sur 
+ l'évolution urbaine du 20e siècle\, notamment le développement du logem
+ ent ouvrier lié à la Cartoucherie. Les participants découvriront des ha
+ bitats aux styles variés\, certains amenés à disparaître\, d'autres d'
+ une remarquable qu\n\nSource\: https://www.toulouse-tourisme.com/agenda/ce
+ piere-beauregard-petits-quartiers-grandes-histoires/
+LOCATION:jardin du Barry\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/cepiere-beauregard-petits-quar
+ tiers-grandes-histoires/?utm_source=ical&utm_medium=calendar&utm_campaign=
+ toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a2bfb256-4262-4577-acf9-f6cb4833ce0f@news.lavillerose.com
@@ -30030,6 +30125,23 @@ URL:https://www.toulouse-tourisme.com/agenda/shopping-pour-les-fetes-de-noe
  l/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:2418df6a-d520-480b-8e6f-68244a6e3038@news.lavillerose.com
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TCG Toulouse
+DESCRIPTION:Une convention dédiée aux jeux de cartes à collectionner (TC
+ G) se tient à la Salle Barcelone à Toulouse le 6 décembre 2026. Les vis
+ iteurs pourront parcourir des stands de vente\, d'échange et de collectio
+ n\, et rencontrer d'autres passionnés du genre. L'événement se veut con
+ vivial et accessible à tous les amateurs de TCG\, qu'ils soient collectio
+ nneurs chevronnés ou simples curieux. Une journée entière est consacré
+ e à cet univers qui rassemble des jeux comme Magic\, Pokémon ou Yu-Gi-Oh
+ !.\n\nSource\: https://www.toulouse-tourisme.com/agenda/tcg-toulouse/
+LOCATION:Salle Barcelone\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/tcg-toulouse/?utm_source=ical&
+ utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:a69ec812-478a-4d94-921f-a619c6faacdc@news.lavillerose.com
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
@@ -30189,6 +30301,27 @@ DESCRIPTION:Un atelier pratique se tient à la Maison du Métro le 9 décem
 URL:https://www.toulouse-tourisme.com/agenda/comment-apporter-la-nature-dan
  s-son-jardin-balcon-et-la-preserver/?utm_source=ical&utm_medium=calendar&u
  tm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c59fa684-069f-4798-807f-175a73f5320f@news.lavillerose.com
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Rencontre Sophie Adenot – Cité de l'espace
+DESCRIPTION:L'astronaute française Sophie Adenot\, de retour sur Terre le 
+ 8 octobre 2026 après 230 jours à bord de l'ISS — un record européen 
+ —\, sera en visite à la Cité de l'espace de Toulouse le mercredi 9 dé
+ cembre de 16h à 19h. Elle reviendra sur sa mission « Epsilon » et ses t
+ rois sorties extravéhiculaires lors d'une rencontre itinérante en plusie
+ urs lieux du site. L'événement est gratuit et ouvert au grand public\, m
+ ais les places sont limitées : les inscriptions ouvrent le mercredi 2 dé
+ cembre à 15h sur \n\nSource\: https://actu.fr/occitanie/toulouse_31555/l-
+ astronaute-sophie-adenot-en-visite-a-la-cite-de-l-espace-de-toulouse-pour-
+ la-rencontrer-il-va-falloir-se-depecher_65126814.html
+LOCATION:espace de Toulouse le mercredi 9 décembre de 16h\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/l-astronaute-sophie-adenot-en-
+ visite-a-la-cite-de-l-espace-de-toulouse-pour-la-rencontrer-il-va-falloir-
+ se-depecher_65126814.html?utm_source=ical&utm_medium=calendar&utm_campaign
+ =toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:05ca7e33-1e4e-46a0-aafd-117b38dabeea@news.lavillerose.com
@@ -30388,17 +30521,19 @@ UID:cluster:9be41d10-01a7-49bd-a2d9-802f852146db@news.lavillerose.com
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché Gourmand d'Occitanie
-DESCRIPTION:Le Marché Gourmand d'Occitanie se tient au MEETT du 11 au 13 d
- écembre 2026\, réunissant plus de 200 exposants tous certifiés par un s
- igne officiel de qualité et d'origine régionale. L'événement propose u
- n programme d'animations varié : ateliers culinaires animés par des chef
- s\, conférences sur les filières agricoles et la qualité alimentaire\, 
- ainsi qu'une œnothèque dédiée aux accords mets et vins occitans. Des s
- oirées festives avec bandas viennent compléter l'expérience dans une am
- biance convivial\n\nSource\: https://www.toulouse-tourisme.com/agenda/marc
- he-gourmand-doccitanie/
-URL:https://www.toulouse-tourisme.com/agenda/marche-gourmand-doccitanie/?ut
- m_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+DESCRIPTION:Du 11 au 13 décembre 2026\, le Marché Gourmand d'Occitanie s'
+ installe pour la deuxième fois au MEETT\, fort du succès de sa première
+  édition qui avait attiré 21 000 visiteurs. Quelque 200 exposants y prop
+ oseront des produits régionaux labellisés — foie gras\, fromages\, vin
+ s\, chocolats\, liqueurs — idéaux pour préparer les fêtes de fin d'an
+ née. Parmi les nouveautés\, une ferme pédagogique avec poneys\, chèvre
+ s et volailles sera animée par l'association La patte sur le feel\, et un
+ e moissonneuse-batteuse\n\nSource\: https://www.toulouscope.fr/2026/12/02/
+ 200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-gourma
+ nd-doccitanie-13674689.php
+URL:https://www.toulouscope.fr/2026/12/02/200-producteurs-et-des-nouveautes
+ -au-meett-attendues-pour-le-marche-gourmand-doccitanie-13674689.php?utm_so
+ urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:e5832c62-1e78-489f-bef0-6e892b396ae2@news.lavillerose.com
@@ -32579,6 +32714,23 @@ URL:https://www.ticketmaster.fr/fr/manifestation/nick-mukoko-chronic-billet
  ampaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:f7ffffb3-bc84-4cd6-91ea-3a212ff16133@news.lavillerose.com
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270131
+SUMMARY:Festival Spirale #4
+DESCRIPTION:Le Festival Spirale revient pour sa quatrième édition du 7 ja
+ nvier au 30 janvier 2027\, à travers plusieurs lieux toulousains. L'évé
+ nement met à l'honneur des artistes talentueux mais peu connus du grand p
+ ublic\, dans des styles variés : rap\, jazz\, rock\, électro et danse. A
+ u programme\, une quinzaine d'artistes dont Amandine Bourgeois\, Billy Bat
+ s\, Rayon Vert ou encore Clara Schulz\, avec des représentations au centr
+ e commercial Saint-Simon\, au théâtre des Mazades\, au centre commercial
+  Ernest Renan\, \n\nSource\: https://www.toulouse-tourisme.com/agenda/fest
+ ival-spirale-4/
+URL:https://www.toulouse-tourisme.com/agenda/festival-spirale-4/?utm_source
+ =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:822bf47a-59c9-40b7-ad5a-8b3b7675bae7@news.lavillerose.com
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -32688,6 +32840,40 @@ URL:https://www.toulouse-tourisme.com/agenda/frames/?utm_source=ical&utm_me
  dium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:8ee8e4e2-d4f7-444d-a599-99117fb7d48c@news.lavillerose.com
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Salon du Mariage de Toulouse
+DESCRIPTION:Le Salon du Mariage de Toulouse se tient les 9 et 10 janvier 20
+ 27 au MEETT. Plus de 160 exposants y présentent leurs services\, et des d
+ éfilés quotidiens mettent en scène plus de 500 robes et costumes issus 
+ des nouvelles collections. Les visiteurs peuvent profiter d'essayages priv
+ és\, découvrir plus de 20 000 alliances avec offres spéciales\, et assi
+ ster à des animations culinaires avec bar à champagne. Des ventes privé
+ es Wedding Days proposent des réductions de 10 à 50 %\, et un village en
+ fants per\n\nSource\: https://www.toulouse-tourisme.com/agenda/salon-du-ma
+ riage-de-toulouse/
+URL:https://www.toulouse-tourisme.com/agenda/salon-du-mariage-de-toulouse/?
+ utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e6ddcbfc-59f1-41a1-8dcf-e37d7a6d0bdb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Samedis Percussions du Monde
+DESCRIPTION:Les Samedis Percussions du Monde sont des déambulations festiv
+ es en centre-ville de Toulouse\, conçues pour chasser la morosité hivern
+ ale et annoncer le retour du printemps. Les participants sont invités à 
+ se déguiser\, porter des masques et prendre part à des farandoles ou des
+  flash mobs dans un esprit carnavalesque populaire. L'événement est labe
+ llisé COCU\, référence internationale en matière de carnaval. La progr
+ ammation exacte reste à venir\, et ces samedis festifs servent de lanceme
+ nt au Carna\n\nSource\: https://www.toulouse-tourisme.com/agenda/les-samed
+ is-percussions-du-monde/
+URL:https://www.toulouse-tourisme.com/agenda/les-samedis-percussions-du-mon
+ de/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:89685ad6-8fb4-4e2f-80b9-7b59dc71e048@news.lavillerose.com
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -32788,6 +32974,23 @@ DESCRIPTION:Le musicien Jérôme Lorichon et l'illustrateur Émeric Guémas
  da/mojurzikong/
 URL:https://www.toulouse-tourisme.com/agenda/mojurzikong/?utm_source=ical&u
  tm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:af8b6dcb-c77d-40b7-a989-d65c976f44d1@news.lavillerose.com
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Les Tutomouves
+DESCRIPTION:« Les Tutomouves » est une installation artistique immersive 
+ signée Clédat & Petitpierre\, déployée sur 150 m² au Théâtre Garonn
+ e. L'espace\, recouvert d'une épaisse moquette et parsemé de 240 extensi
+ ons en mousse et Lycra aux couleurs vives\, invite les visiteurs à enleve
+ r leurs chaussures et à s'y aventurer librement. Des tutoriels de danse d
+ iffusés sur un moniteur guident les participants à travers des mouvement
+ s simples\, que l'on peut reproduire en enfilant les extensions prévues 
+ à cet effet — \n\nSource\: https://www.toulouse-tourisme.com/agenda/les
+ -tutomouves/
+URL:https://www.toulouse-tourisme.com/agenda/les-tutomouves/?utm_source=ica
+ l&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:3ad8d37b-df7b-414f-812d-ffe66b9fe315@news.lavillerose.com
@@ -32899,20 +33102,18 @@ BEGIN:VEVENT
 UID:cluster:12a0eb89-9146-404c-b516-7c2fe6f58ab0@news.lavillerose.com
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Trial Indoor Toulouse 2027
-DESCRIPTION:Le Trial Indoor International de Toulouse revient au Zénith To
- ulouse Métropole le 15 janvier 2027. Cette compétition de moto-trial ind
- oor rassemble les meilleurs pilotes internationaux dans une ambiance spect
- aculaire sous la grande salle du Zénith. Les deux sources Ticketmaster co
- uvrent le même événement : l'une propose un accès standard\, l'autre u
- n package comprenant vraisemblablement des options supplémentaires (type 
- VIP ou multi-entrées)\, bien que les détails du package ne soient pas pr
- écisés\n\nSource\: https://www.ticketmaster.fr/fr/pack/package-trial-ind
- oor-international-de-toulouse-billet/idpack/5812
-LOCATION:salle du Zénith\, Toulouse
-URL:https://www.ticketmaster.fr/fr/pack/package-trial-indoor-international-
- de-toulouse-billet/idpack/5812?utm_source=ical&utm_medium=calendar&utm_cam
- paign=toulouse-agenda
+SUMMARY:Trial Indoor International de Toulouse
+DESCRIPTION:Le Zénith Toulouse Métropole accueille le Trial Indoor Intern
+ ational de Toulouse\, une soirée de moto-trial réunissant les meilleurs 
+ pilotes mondiaux de la discipline. Ce sport spectaculaire consiste à fran
+ chir des zones d'obstacles complexes sans poser les pieds à terre\, allia
+ nt équilibre\, agilité\, précision et vitesse. Au programme : des obsta
+ cles XXL\, des sauts millimétrés et une lutte pour la victoire finale en
+ tre les champions du monde de la spécialité. Un événement sportif à l
+ a fois impress\n\nSource\: https://www.toulouse-tourisme.com/agenda/trial-
+ indoor-international-de-toulouse/
+URL:https://www.toulouse-tourisme.com/agenda/trial-indoor-international-de-
+ toulouse/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:c62d2649-1650-4cc5-9616-4ddad89d965e@news.lavillerose.com
@@ -33392,6 +33593,23 @@ URL:https://www.ticketmaster.fr/fr/manifestation/tango-passion-billet/idman
  =toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:c1074134-24cb-485d-823d-3807afc8aacb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270206
+SUMMARY:Festival Cuba Hoy
+DESCRIPTION:Le Festival Cuba Hoy fête sa 30e édition à Toulouse du 23 ja
+ nvier au 5 février 2027\, avec une programmation portée par l'associatio
+ n Terres de Rencontres. L'édition est placée sous le signe du vivre ense
+ mble\, de la joie et du partage. Au programme : concerts de salsa\, rumba\
+ , cumbia et percussions\, bals caribéens\, spectacles\, projections\, ate
+ liers participatifs et rencontres-débats. Les événements se déroulent 
+ dans différents lieux de la ville\, et le détail complet du programme es
+ t à retrouver su\n\nSource\: https://www.toulouse-tourisme.com/agenda/fes
+ tival-cuba-hoy/
+URL:https://www.toulouse-tourisme.com/agenda/festival-cuba-hoy/?utm_source=
+ ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:0e09cfe1-cce7-4911-b0f2-33786698ab9f@news.lavillerose.com
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -33444,6 +33662,22 @@ DESCRIPTION:Le Duo Mélis se produit à l'Auditorium Saint-Pierre-des-Cuisi
  lis-toulouse-guitare/
 URL:https://www.toulouse-tourisme.com/agenda/duo-melis-toulouse-guitare/?ut
  m_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:54bc08e9-8519-4322-b1a3-b7e50ecc3a94@news.lavillerose.com
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Nuits de la Lecture – L'Envol des Pionniers
+DESCRIPTION:Les Nuits de la Lecture se tiendront à L'Envol des Pionniers l
+ e 24 janvier 2027. L'événement est ouvert à tout public à partir de 6 
+ ans\, avec un accès gratuit sur inscription. La programmation détaillée
+  n'est pas encore disponible au moment de la publication. À noter : l'acc
+ ès aux expositions permanentes et temporaires du musée reste payant\, in
+ dépendamment de cet événement.\n\nSource\: https://www.toulouse-tourism
+ e.com/agenda/nuits-de-la-lecture-a-lenvol-des-pionniers/
+URL:https://www.toulouse-tourisme.com/agenda/nuits-de-la-lecture-a-lenvol-d
+ es-pionniers/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-ag
+ enda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:f0f21bc1-12eb-4675-b360-49132111b177@news.lavillerose.com
@@ -33696,6 +33930,24 @@ URL:https://actu.fr/occitanie/toulouse_31555/lovebirds-un-film-d-animation-
  made-in-toulouse-bientot-au-cinema-avec-les-voix-de-jonathan-cohen-et-alis
  on-wheeler_65053503.html?utm_source=ical&utm_medium=calendar&utm_campaign=
  toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:9cfd1e50-0ca2-4c1e-833e-440bfd9e62f0@news.lavillerose.com
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:L'Art de Vivre
+DESCRIPTION:Le duo artistique Clédat & Petitpierre investit le Théâtre G
+ aronne avec « L'Art de Vivre »\, un spectacle poético-burlesque où l'i
+ ntégralité de l'espace scénique — sol\, objets\, costumes — est rec
+ ouverte de faux bois\, créant un univers en trompe-l'œil aux accents mag
+ rittiens. Deux comédiens aux personnalités contrastées mais complices y
+  entretiennent un dialogue sinueux\, entre questions directes et réponses
+  élusives\, dans une veine Laurel & Hardy revisitée. Le spectacle convoq
+ ue l'iconographie de \n\nSource\: https://www.toulouse-tourisme.com/agenda
+ /lart-de-vivre/
+LOCATION:espace scénique — sol\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/lart-de-vivre/?utm_source=ical
+ &utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:150d8b3f-395b-415d-8ae4-a70b31f9066c@news.lavillerose.com
@@ -36472,6 +36724,25 @@ URL:https://www.ticketmaster.fr/fr/manifestation/collectif-la-liane-billet/
  mpaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:a18e0337-c1be-419d-8345-41503224414c@news.lavillerose.com
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ligne Aéroport
+DESCRIPTION:Tisséo a annoncé le 2 décembre 2026 que la Ligne Aéroport e
+ ntrera en service le samedi 13 mars 2027. Cette nouvelle ligne\, dotée de
+  rames cuivrées\, empruntera le tracé de l'ancien tram T2 et permettra d
+ e relier l'aéroport en environ 6 minutes depuis la future station Blagnac
+ -Jean-Maga. Au lancement\, une rame circulera toutes les 8 minutes 30\, av
+ ec une fréquence améliorée jusqu'à toutes les 5 minutes aux heures de 
+ pointe une fois la Ligne C également en service. Avant l'inauguration\, d
+ es essais t\n\nSource\: https://actu.fr/occitanie/toulouse_31555/avec-ses-
+ rames-cuivrees-la-ligne-aeroport-va-tres-vite-rentrer-en-service-a-toulous
+ e-voici-quand_65131169.html
+URL:https://actu.fr/occitanie/toulouse_31555/avec-ses-rames-cuivrees-la-lig
+ ne-aeroport-va-tres-vite-rentrer-en-service-a-toulouse-voici-quand_6513116
+ 9.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:0bb3ea81-93a3-41e0-904b-fb9f5d945a9d@news.lavillerose.com
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
@@ -38522,6 +38793,24 @@ URL:https://www.toulouse-tourisme.com/agenda/constantin-trinks-thibaut-garc
  ia/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:2f3cbc68-ad1c-4dc2-bcd7-2d6c9729f777@news.lavillerose.com
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:LESRAM
+DESCRIPTION:Le rappeur LESRAM se produira au Metronum\, salle de musiques a
+ ctuelles de Toulouse\, le 22 avril 2027. Il s'agit d'un concert de hip-hop
+ /rap\, genre dans lequel LESRAM s'est imposé comme une voix singulière d
+ e la scène francophone. L'événement est référencé sur Ticketmaster\,
+  où les billets sont disponibles à la vente. Les amateurs de rap frança
+ is toulousain et national sont directement concernés par cette date.\n\nS
+ ource\: https://www.ticketmaster.fr/fr/manifestation/lesram-billet/idmanif
+ /680282/idseance/4466700
+LOCATION:salle de musiques actuelles de Toulouse\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/lesram-billet/idmanif/6802
+ 82/idseance/4466700?utm_source=ical&utm_medium=calendar&utm_campaign=toulo
+ use-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:47731b43-e85c-421c-8b31-6e9ed5f36345@news.lavillerose.com
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
@@ -39176,6 +39465,23 @@ LOCATION:salle de spectacle toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/mado-bientot-tres-connu-bi
  llet/idmanif/679568/idseance/4463762?utm_source=ical&utm_medium=calendar&u
  tm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:76e1cc73-92a8-44ee-810d-5b46c8f8c46e@news.lavillerose.com
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Fusées
+DESCRIPTION:Le spectacle Fusées\, créé à Garonne en 2024 puis présent
+ é au Festival d'Avignon en 2025\, fait son retour à Toulouse au Théâtr
+ e de la Cité du 11 au 13 mai 2027. La pièce met en scène deux hommes pe
+ rdus dans le cosmos : l'un mélancolique\, l'autre dominateur\, dans une d
+ ynamique de forces opposées qualifiée de « comédie électrique ». Qua
+ tre acteur·ices racontent\, avec des moyens scéniques artisanaux et des 
+ accessoires détournés\, l'aventure absurde et humaine d'envoyer des êtr
+ es humains dans l'espace\n\nSource\: https://www.toulouse-tourisme.com/age
+ nda/fusees/
+URL:https://www.toulouse-tourisme.com/agenda/fusees/?utm_source=ical&utm_me
+ dium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:caea10b8-2688-44a8-be51-c10854612f1b@news.lavillerose.com
@@ -40903,6 +41209,24 @@ URL:https://www.ticketmaster.fr/fr/manifestation/nordine-ganso-billet/idman
  n=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:f5873abd-28b6-4482-9bf7-dfad607d0729@news.lavillerose.com
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Arnaud Tsamere
+DESCRIPTION:Le comédien et humoriste Arnaud Tsamere se produira au Casino 
+ Barrière de Toulouse le 10 novembre 2027. Ce spectacle de comédie s'insc
+ rit dans la catégorie Arts & Théâtre\, et sera accueilli dans la salle 
+ de spectacles de cet établissement toulousain. Arnaud Tsamere est connu d
+ u grand public notamment grâce à ses passages télévisés et ses one-ma
+ n-shows. Les amateurs d'humour pourront réserver leurs places via Ticketm
+ aster.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/arnaud-tsa
+ mere-billet/idmanif/644821/idtier/18864121
+LOCATION:salle de spectacles de cet établissement toulousain\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/arnaud-tsamere-billet/idma
+ nif/644821/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaig
+ n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:7c1efb33-f0d8-4ded-87ad-153c0b042472@news.lavillerose.com
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
@@ -41621,6 +41945,23 @@ LOCATION:parc de spectacles vendéen\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/mousquetaire-une-creation-
  du-puy-du-fou-billet/idmanif/644540/idtier/18864121?utm_source=ical&utm_me
  dium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:da7f1015-f149-4e11-b6df-7cc974c1d0a6@news.lavillerose.com
+DTSTART;VALUE=DATE:20280412
+DTEND;VALUE=DATE:20280413
+SUMMARY:Nora Hamzawi
+DESCRIPTION:La comédienne et humoriste Nora Hamzawi se produira au Casino 
+ Barrière de Toulouse le 12 avril 2028. Connue pour son humour incisif et 
+ ses one-woman-shows acclamés\, elle propose un spectacle de stand-up dans
+  la catégorie Arts & Théâtre / Comédie. Les billets sont disponibles v
+ ia Ticketmaster. Les amateurs d'humour francophone toulousains peuvent d'o
+ res et déjà réserver leurs places pour cet événement.\n\nSource\: htt
+ ps://www.ticketmaster.fr/fr/manifestation/nora-hamzawi-billet/idmanif/6802
+ 65/idseance/4466419
+URL:https://www.ticketmaster.fr/fr/manifestation/nora-hamzawi-billet/idmani
+ f/680265/idseance/4466419?utm_source=ical&utm_medium=calendar&utm_campaign
+ =toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:0d55e1f9-9eeb-4fd5-a8bd-6b49178bba30@news.lavillerose.com
