@@ -1,0 +1,83 @@
+{
+  "type": "weekend_carousel",
+  "saturday": "2026-12-05",
+  "sunday": "2026-12-06",
+  "slides": [
+    {
+      "file": "weekend_cover.jpg",
+      "type": "cover"
+    },
+    {
+      "file": "weekend_event_01.jpg",
+      "type": "event",
+      "cluster_id": "cluster:62ed6036-c710-4f47-ab03-fc89ce02e06d",
+      "title": "Visites guidées en costume dans le quartier Saint-Étienne",
+      "img_width": 860,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_02.jpg",
+      "type": "event",
+      "cluster_id": "cluster:2418df6a-d520-480b-8e6f-68244a6e3038",
+      "title": "Convention TCG de jeux de cartes à collectionner, Salle Barcelone",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_03.jpg",
+      "type": "event",
+      "cluster_id": "cluster:b08bdb13-4efd-461a-afd5-b139314be895",
+      "title": "Exposition Białowieża à la Bibliothèque du Muséum de Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_04.jpg",
+      "type": "event",
+      "cluster_id": "cluster:aa6a9234-f0b9-4b6e-8e27-e50d47659ac8",
+      "title": "Journée gratuite dans les musées et monuments de Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_05.jpg",
+      "type": "event",
+      "cluster_id": "cluster:ac44d84a-eee5-4ef3-8861-ecfa38a1490d",
+      "title": "L'Île des Rêves Perdus au Théâtre Musical de Pibrac",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_06.jpg",
+      "type": "event",
+      "cluster_id": "cluster:eba63f3c-401d-42bf-8612-c2547d2dbbd4",
+      "title": "Noël avec Britten à la Halle aux Grains : cinquantenaire et double anniversaire",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_07.jpg",
+      "type": "event",
+      "cluster_id": "cluster:243b05df-357b-4076-a82f-036980a4783d",
+      "title": "Oldelaf en concert au Bascala de Bruguières en décembre",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_08.jpg",
+      "type": "event",
+      "cluster_id": "cluster:bfffd4d8-7557-4012-a2bb-b5d6efcb5b81",
+      "title": "Concert de Jeanne au Rex de Toulouse en décembre",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_09.jpg",
+      "type": "event",
+      "cluster_id": "cluster:d3c7fb83-6d89-4cb0-ae5d-8ef0b5837dd8",
+      "title": "Petites Histoires de Quartier : balade guidée rue Ozenne",
+      "img_width": 810,
+      "img_height": 650
+    }
+  ]
+}

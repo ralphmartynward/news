@@ -48,24 +48,6 @@ URL:https://www.toulouscope.fr/2026/11/28/cet-artiste-embarque-toulouse-dan
  ource=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
-DTSTART;VALUE=DATE:20251127
-DTEND;VALUE=DATE:20261228
-SUMMARY:Marchés de Noël de Toulouse
-DESCRIPTION:Les marchés de Noël de Toulouse ont officiellement ouvert le 
- vendredi 27 novembre 2026 avec un spectacle son et lumière et une grande 
- parade poétique « Gueules d'ours » de la compagnie Remue Ménage\, reli
- ant les Ramblas à la place du Capitole. Cette édition 2026\, gérée par
-  l'entreprise nantaise 2A Organisation\, compte 150 chalets répartis plac
- e du Capitole\, square Charles-de-Gaulle\, cour Henri IV et allées Jean-J
- aurès\, avec 57 % de nouveaux commerçants. La patinoire de 260 m² en gl
- ace naturelle r\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
- 2026-11-26#56486
-LOCATION:place du Capitole\, Toulouse
-URL:https://www.lessentiel.fr/newsletter/toulouse/2026-11-26#56486?utm_sour
- ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:62b6754f-953a-4b71-b3c8-bbb7948af810@news.lavillerose.com
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20260927
@@ -1219,21 +1201,6 @@ DESCRIPTION:La 4e édition du Faire Festival se tient du 28 au 30 mai au Ro
 LOCATION:avenue Louis Bréguet\, Toulouse
 URL:https://www.lessentiel.fr/newsletter/toulouse/2026-05-28#41502?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:254c8208-7384-420c-acb1-1496140457d9@news.lavillerose.com
-DTSTART;VALUE=DATE:20260528
-DTEND;VALUE=DATE:20260531
-SUMMARY:Faire Festival
-DESCRIPTION:Le Faire Festival se tient du 28 au 30 mai à Toulouse\, avec p
- our thèmes la collaboration\, le réemploi et un avenir durable. La Cité
-  et le RoseLab se transforment en un grand atelier ouvert au public : atel
- iers\, machines\, expositions et rencontres sont au programme. La journée
-  et la soirée sont gratuites ou à prix libre\, avant une clôture festiv
- e au musée des Abattoirs. L'événement s'adresse à tous les publics.\n\
- nSource\: https://www.clutchmag.fr/evenements#2026-05-28-jeudi-28-mai
-URL:https://www.clutchmag.fr/evenements#2026-05-28-jeudi-28-mai?utm_source=
- ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:c9fd2ef7-ec85-48e2-8a1c-08d892bc2100@news.lavillerose.com
@@ -27581,6 +27548,24 @@ URL:https://actu.fr/occitanie/toulouse_31555/caches-derriere-des-masques-d-
  agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261228
+SUMMARY:Marché de Noël de Toulouse
+DESCRIPTION:Les festivités de Noël ont officiellement démarré à Toulou
+ se le vendredi 27 novembre avec l'illumination de la ville\, une grande pa
+ rade poétique « Gueules d'ours » de la compagnie Remue Ménage des Ramb
+ las jusqu'au Capitole\, et l'inauguration du marché de Noël place du Cap
+ itole. Cette année\, c'est une entreprise nantaise\, 2A Organisation\, qu
+ i gère le marché avec 95 exposants\, des allées élargies\, une patinoi
+ re légèrement déplacée et davantage de mange-debout. Le samedi 28 nove
+ mbre\, malgré des man\n\nSource\: https://www.lessentiel.fr/newsletter/to
+ ulouse/2026-11-27#56630
+LOCATION:place du Capitole\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-11-27#56630?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:54e6f22e-84ad-4493-9acb-fd84115b230a@news.lavillerose.com
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261129
@@ -28597,16 +28582,16 @@ UID:cluster:2695d59d-bc3c-425c-a801-81b1c57ac6cb@news.lavillerose.com
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261207
 SUMMARY:Mondiaux petit bassin Pékin
-DESCRIPTION:Léon Marchand\, le nageur toulousain quadruple champion olympi
- que\, vient de remporter son tout premier titre mondial en petit bassin (2
- 5 m) lors des Championnats du monde à Pékin. En finale du 200 m quatre n
- ages\, il a pulvérisé son propre record du monde en 1'46"98\, soit près
-  de trois secondes devant le deuxième\, le Hongrois Hubert Kos. C'est la 
- première grande compétition en petit bassin pour Marchand\, format qu'il
-  avoue moins maîtriser que le grand bassin. Il reste encore plusieurs ép
- reuves au \n\nSource\: https://actu.fr/occitanie/toulouse_31555/leon-march
- and-decouvre-les-mondiaux-en-petit-bassin-voici-les-tres-jeunes-nageurs-qu
- i-pourraient-le-battre-en-chine_65117901.html
+DESCRIPTION:Le nageur toulousain Léon Marchand réalise un début de Champ
+ ionnats du monde en petit bassin (25 m) à Pékin absolument époustouflan
+ t. Dès le 1er décembre 2026\, il remporte le 200 m quatre nages en 1'46"
+ 98\, pulvérisant son propre record du monde de près de deux secondes. De
+ ux jours plus tard\, le 3 décembre\, il récidive sur le 200 m papillon a
+ vec un nouveau record mondial en 1'46"30\, détrônant au passage la lége
+ nde Michael Phelps dans le même « Cube d'eau » des JO 2008. Il lui rest
+ e encore le 200 \n\nSource\: https://actu.fr/occitanie/toulouse_31555/leon
+ -marchand-decouvre-les-mondiaux-en-petit-bassin-voici-les-tres-jeunes-nage
+ urs-qui-pourraient-le-battre-en-chine_65117901.html
 URL:https://actu.fr/occitanie/toulouse_31555/leon-marchand-decouvre-les-mon
  diaux-en-petit-bassin-voici-les-tres-jeunes-nageurs-qui-pourraient-le-batt
  re-en-chine_65117901.html?utm_source=ical&utm_medium=calendar&utm_campaign
@@ -28990,6 +28975,23 @@ URL:https://actu.fr/occitanie/toulouse_31555/c-est-l-un-des-axes-majeurs-de
  =toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:254c8208-7384-420c-acb1-1496140457d9@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Sélection de sorties à Toulouse du 3 au 10 décembre
+DESCRIPTION:Clutch propose une sélection de concerts\, marchés et événe
+ ments culturels à Toulouse et ses environs pour la première semaine de d
+ écembre. On y trouve notamment de la folk/soul avec Alma Rechtman au Musi
+ cbox\, du rap avec JWles au Rex\, une soirée électro avec Joachim Pastor
+  au club Interference\, et un marché de créateurs gratuit au Grand Rond 
+ les 5-6 puis 19-20 décembre. Le week-end se clôture avec un loto de Noë
+ l gratuit au Bikini\, le spectacle de Sara Charrier au Centre Culturel Bon
+ nefoy les 10\n\nSource\: https://www.clutchmag.fr/evenements#2026-12-03-je
+ udi-3-decembre-0
+URL:https://www.clutchmag.fr/evenements#2026-12-03-jeudi-3-decembre-0?utm_s
+ ource=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:b42dbbdb-b427-46dc-b7b6-5ed74005d77c@news.lavillerose.com
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
@@ -29242,16 +29244,16 @@ UID:cluster:cddfc27d-c847-4dcb-9dd5-8cf7a8011647@news.lavillerose.com
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
 SUMMARY:Téléthon 2026
-DESCRIPTION:Du jeudi 3 au dimanche 6 décembre\, le Téléthon mobilise Tou
- louse et ses environs pour ses 40 ans\, avec de nombreuses initiatives ass
- ociatives et locales. À Saint-Simon\, le centre culturel propose trois jo
- urs de spectacles en entrée libre (théâtre\, musique\, chorale\, improv
- isation)\, tandis qu'à Tournefeuille une marche solidaire est organisée 
- place de la Mairie. Dans un registre plus festif\, le bar Chez Tonton Past
- is Ô Maître place Saint-Pierre lance le « Télétonton » les 4 et 5 d
- écembre : une cou\n\nSource\: https://www.toulouscope.fr/2026/11/30/telet
- hon-2026-ou-participer-aux-animations-solidaires-cette-semaine-a-toulouse-
- 13678666.php
+DESCRIPTION:La 40e édition du Téléthon mobilise Toulouse et la Haute-Gar
+ onne du 3 au 6 décembre 2026\, avec environ 185 organisations participant
+  à travers le département. En Haute-Garonne\, plus de 1\,7 million d'eur
+ os avaient été collectés lors de la précédente édition\, faisant du 
+ département l'un des plus gros contributeurs nationaux. Parmi les temps f
+ orts : scènes ouvertes au centre culturel de Saint-Simon (du 4 au 6 déce
+ mbre)\, une marche solidaire à Tournefeuille le vendredi 4\, et le « Té
+ létonton » organi\n\nSource\: https://www.toulouscope.fr/2026/11/30/tele
+ thon-2026-ou-participer-aux-animations-solidaires-cette-semaine-a-toulouse
+ -13678666.php
 URL:https://www.toulouscope.fr/2026/11/30/telethon-2026-ou-participer-aux-a
  nimations-solidaires-cette-semaine-a-toulouse-13678666.php?utm_source=ical
  &utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -29332,6 +29334,26 @@ DESCRIPTION:La Cinémathèque de Toulouse lance simultanément deux cycles
  use/2026-12-03#57134
 URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-03#57134?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:bfff9b44-9e86-49e5-8935-dec429ac4309@news.lavillerose.com
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270101
+SUMMARY:Le Chalet d'Ernest
+DESCRIPTION:Le Stade Toulousain transforme les terrasses de son Club-House\
+ , sur le parvis d'Ernest-Wallon\, en un chalet d'hiver baptisé Le Chalet 
+ d'Ernest\, ouvert depuis début décembre et jusqu'au 31 décembre 2026. L
+ a décoration montagnarde — guirlandes\, sapins\, nappes à carreaux\, p
+ eaux lainées — accompagne une carte de plats réconfortants : fondue\, 
+ tartiflette\, cassoulet\, saucisse aligot. L'établissement est ouvert sep
+ t jours sur sept\, midi et soir\, et l'après-midi pour chocolats chauds e
+ t gaufres\, se posi\n\nSource\: https://actu.fr/occitanie/toulouse_31555/f
+ ondue-tartiflette-cassoulet-le-stade-toulousain-passe-en-mode-hiver-et-ouv
+ re-le-chalet-d-ernest_65132945.html
+LOCATION:Stade Toulousain transforme les terrasses de son Clu\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/fondue-tartiflette-cassoulet-l
+ e-stade-toulousain-passe-en-mode-hiver-et-ouvre-le-chalet-d-ernest_6513294
+ 5.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf@news.lavillerose.com
@@ -29517,19 +29539,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cluster:9828fa41-83d5-44d5-9d5d-79ff4a64ed3e@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Grand Cirque de Noël de Toulouse
-DESCRIPTION:Le Grand Cirque de Noël de Toulouse revient à l'Hippodrome de
-  la Cépière à partir du 4 décembre 2026 avec un tout nouveau spectacle
- . La production réunit une brochette d'artistes internationaux : acrobate
- s japonais\, clown allemand Berty Balder\, duo aérien en tissus\, jongleu
- r bulgare Ivan Radev et la spectaculaire Roue de la Mort des Acosta Brothe
- rs. On retrouve également la Face Team hongroise qui mêle basketball et 
- acrobaties\, le Duo Niuman pour des lancers de couteaux\, et le Duo Extrav
- aganza a\n\nSource\: https://www.toulouse-tourisme.com/agenda/grand-cirque
- -de-noel-de-toulouse/
-URL:https://www.toulouse-tourisme.com/agenda/grand-cirque-de-noel-de-toulou
- se/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cirque de Noël de Toulouse
+DESCRIPTION:Deux rendez-vous circassiens marquent la fin d'année à Toulou
+ se avec des programmes très distincts. Le Cirque de Noël installe son ch
+ apiteau à l'hippodrome de la Cépière à partir du vendredi 4 décembre 
+ jusqu'au 10 janvier 2027\, avec des artistes venus du monde entier : acrob
+ ates japonais\, clown allemand\, jongleur bulgare\, antipodiste hongroise 
+ et la spectaculaire Roue de la Mort des Acosta Brothers vénézuéliens. L
+ 'ensemble est accompagné en direct par l'Orchestre Jean Ribul de Toulouse
+ . Pendant \n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/2026-
+ 12-04#57141
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-04#57141?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:7e991cff-13f3-4ba2-8eea-fd14b63b5c38@news.lavillerose.com
@@ -29689,6 +29711,25 @@ LOCATION:jardin du Barry\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/cepiere-beauregard-petits-quar
  tiers-grandes-histoires/?utm_source=ical&utm_medium=calendar&utm_campaign=
  toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:02440cd8-7cb4-4fb0-9c8d-d8ec6ae52655@news.lavillerose.com
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:La police municipale toulousaine va s'équiper de 10 nouveaux LBD
+DESCRIPTION:Le conseil municipal de Toulouse du 4 décembre 2026 doit voter
+  l'achat de 10 nouveaux lanceurs de balles de défense (LBD) pour la polic
+ e municipale\, qui en possède déjà 25 depuis mars 2025. L'opposition\, 
+ via le groupe Demain Toulouse\, dénonce un « surarmement » et entend d
+ époser un vœu pour recentrer la police municipale sur ses missions tradi
+ tionnelles. L'élu Salah Amokrane pointe notamment le déploiement de poli
+ ciers municipaux lors de manifestations aux côtés de CRS\, qu'il juge co
+ ntraire à le\n\nSource\: https://actu.fr/occitanie/toulouse_31555/la-poli
+ ce-municipale-de-toulouse-va-recevoir-de-nouveaux-lbd-l-opposition-denonce
+ -un-surarmement_65134760.html
+URL:https://actu.fr/occitanie/toulouse_31555/la-police-municipale-de-toulou
+ se-va-recevoir-de-nouveaux-lbd-l-opposition-denonce-un-surarmement_6513476
+ 0.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a2bfb256-4262-4577-acf9-f6cb4833ce0f@news.lavillerose.com
@@ -30933,6 +30974,41 @@ URL:https://www.toulouscope.fr/2026/11/29/echos-et-merveilles-le-festival-e
  utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:273516db-4a25-41db-8ff3-c98fff057723@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Yaourt
+DESCRIPTION:L'humoriste Thomas Poitevin\, connu pour ses vidéos virales po
+ stées sur Instagram pendant le confinement\, présente son tout nouveau s
+ pectacle solo « Yaourt » à L'Aria de Cornebarrieu\, à 25 minutes de To
+ ulouse. Après trois ans de tournée avec « Thomas et ses perruques »\, 
+ ce nouveau one-man-show explore nos tics de langage et nos façons de parl
+ er approximatives — d'où le titre\, référence à l'expression « fair
+ e du yaourt ». Le spectacle a été écrit début octobre 2026 et a déj
+ à été bien reçu au Théât\n\nSource\: https://www.toulouscope.fr/2026
+ /12/03/a-laria-le-seul-en-scene-hilarant-de-thomas-poitevin-samuse-de-nos-
+ facons-de-parler-13680882.php
+URL:https://www.toulouscope.fr/2026/12/03/a-laria-le-seul-en-scene-hilarant
+ -de-thomas-poitevin-samuse-de-nos-facons-de-parler-13680882.php?utm_source
+ =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c8e1e2d4-2f11-42ec-91d4-d243ca5ce368@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Noël en Lumières
+DESCRIPTION:L'événement « Noël en Lumières » invite les Toulousains 
+ à une déambulation nocturne sous les illuminations de la ville le 12 dé
+ cembre 2026. Les participants pourront découvrir petites et grandes histo
+ ires cachées derrière les jeux de couleurs et de lumières. L'événemen
+ t mise sur une atmosphère festive et poétique\, propice à une sortie en
+  famille ou entre amis. Une occasion de redécouvrir les rues de Toulouse 
+ sous un angle enchanteur à l'approche des fêtes.\n\nSource\: https://www
+ .toulouse-tourisme.com/agenda/noel-en-lumieres/
+URL:https://www.toulouse-tourisme.com/agenda/noel-en-lumieres/?utm_source=i
+ cal&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:37a245d9-5d1f-4135-ac75-107760557883@news.lavillerose.com
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -31122,6 +31198,24 @@ DESCRIPTION:L'événement « La Danse pour la Jeunesse » se tiendra à l'E
 LOCATION:Espace Roguet le 14 décembre 2026\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/la-danse-pour-la-jeunesse/?utm
  _source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:ca6440ac-2168-4c58-9f83-e924c4895e96@news.lavillerose.com
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Promenade Musicale Jean Ferrat
+DESCRIPTION:Le Centre Culturel des Minimes accueille le 14 décembre 2026 u
+ ne promenade musicale dédiée à l'œuvre de Jean Ferrat\, portée par Gi
+ selle Grange\, admiratrice et interprète de l'artiste. Le spectacle rend 
+ hommage à la force poétique\, à l'engagement et à l'humanisme qui cara
+ ctérisent l'univers de Ferrat. L'interprétation se veut sobre et incarn
+ ée\, offrant une approche sensible et intime de ce répertoire. L'événe
+ ment s'adresse aux amateurs de chanson française et aux publics sensibles
+  à la poésie eng\n\nSource\: https://www.toulouse-tourisme.com/agenda/pr
+ omenade-musicale-avec-jean-ferrat-par-la-replique/
+URL:https://www.toulouse-tourisme.com/agenda/promenade-musicale-avec-jean-f
+ errat-par-la-replique/?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:1cd915e3-c581-4275-9919-b08db67d1d67@news.lavillerose.com
@@ -31432,16 +31526,17 @@ BEGIN:VEVENT
 UID:cluster:0accea84-065c-43a9-80ec-9f4b6fb3f54b@news.lavillerose.com
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:On est tous portés sur la question
-DESCRIPTION:Le spectacle comique « On est tous portés sur la question » 
- sera présenté au Théâtre des 3T à Toulouse le 17 décembre 2026. Il s
- 'agit d'un spectacle de comédie classé dans la catégorie Arts & Théât
- re. Les informations disponibles restent succinctes : ni le nom du comédi
- en ou de la compagnie\, ni le contenu précis du spectacle ne sont précis
- és dans la source. Les amateurs de comédie toulousains pourront réserve
- r leurs places via Ticketmaster.\n\nSource\: https://www.ticketmaster.fr/f
- r/manifestation/on-est-tous-portes-sur-la-question-billet/idmanif/664118/i
- dtier/18864121
+SUMMARY:Deux comédies au programme du Théâtre des 3T en décembre
+DESCRIPTION:Le Théâtre des 3T accueille deux spectacles comiques distinct
+ s en décembre 2026. Le 17 décembre\, « On est tous portés sur la quest
+ ion » est programmé sur la scène du Théâtre des 3T\, tandis que le 19
+  décembre\, « Toc Toc » prend l'affiche au Grand Théâtre 3T. Ces deux
+  pièces de comédie s'adressent aux amateurs de théâtre humoristique à
+  Toulouse en fin d'année. Les informations de billetterie sont disponible
+ s via Ticketmaster\, sans détail supplémentaire sur les distributions ou
+  les tarifs dans les \n\nSource\: https://www.ticketmaster.fr/fr/manifesta
+ tion/on-est-tous-portes-sur-la-question-billet/idmanif/664118/idtier/18864
+ 121
 URL:https://www.ticketmaster.fr/fr/manifestation/on-est-tous-portes-sur-la-
  question-billet/idmanif/664118/idtier/18864121?utm_source=ical&utm_medium=
  calendar&utm_campaign=toulouse-agenda
@@ -32108,6 +32203,25 @@ DESCRIPTION:Le Musée Saint-Raymond\, musée d'archéologie de Toulouse\, p
  /chaux-must-go-on/
 URL:https://www.toulouse-tourisme.com/agenda/chaux-must-go-on/?utm_source=i
  cal&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:4514acdb-0048-4d7d-8327-2f56cc8e7b43@news.lavillerose.com
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Un Putain de Conte de Fée
+DESCRIPTION:Le spectacle « Un Putain de Conte de Fée » est programmé le
+  30 décembre 2026 au 3T d'À Côté\, salle de spectacle toulousaine. Il 
+ s'agit d'une création relevant des arts de la scène dans la catégorie c
+ omédie. Peu de détails supplémentaires sont disponibles via la fiche Ti
+ cketmaster\, qui ne précise ni la durée ni le contenu exact du spectacle
+ . Les amateurs de théâtre comique à Toulouse pourront se renseigner et 
+ réserver directement sur la plateforme.\n\nSource\: https://www.ticketmas
+ ter.fr/fr/manifestation/un-putain-de-conte-de-fee-billet/idmanif/664148/id
+ tier/18864121
+LOCATION:salle de spectacle toulousaine\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/un-putain-de-conte-de-fee-
+ billet/idmanif/664148/idtier/18864121?utm_source=ical&utm_medium=calendar&
+ utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a7b5d286-dea6-4fe5-8d33-0b6aab24c24d@news.lavillerose.com
@@ -34479,6 +34593,25 @@ URL:https://www.toulouse-tourisme.com/agenda/yvan-cujious-louis-winsberg/?u
  tm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:0e3d2f73-cbc5-4151-a333-281d3a1269b4@news.lavillerose.com
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deux soirées comiques à La Petite Comédie de Toulouse
+DESCRIPTION:La Petite Comédie de Toulouse accueille deux spectacles d'humo
+ ur distincts : Morgane Berling se produira le 3 février 2027\, et Morgan 
+ Poitrot montera sur scène le 29 mai 2027. Ces deux représentations indé
+ pendantes s'inscrivent dans la programmation comédie de cette salle toulo
+ usaine dédiée aux arts de la scène. Les dates étant espacées de plusi
+ eurs mois\, il s'agit bien de deux événements séparés. Les amateurs de
+  stand-up et de comédie ont ainsi deux rendez-vous à noter dans leurs ag
+ endas.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/morgan-poi
+ trot-billet/idmanif/680361/idseance/4467370
+LOCATION:salle toulousaine dédiée aux arts\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/morgan-poitrot-billet/idma
+ nif/680361/idseance/4467370?utm_source=ical&utm_medium=calendar&utm_campai
+ gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:f10682e9-f49d-4b87-83ea-7eff0ae65923@news.lavillerose.com
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -36796,6 +36929,25 @@ URL:https://www.ticketmaster.fr/fr/manifestation/marine-billet/idmanif/6452
  se-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:53b33e4f-aa3f-42bf-8ea5-b9f2a027b208@news.lavillerose.com
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:5&10km du SATUC Records pour Elles
+DESCRIPTION:Le SATUC organise deux courses homologuées par la Fédération
+  française d'athlétisme aux abords du Stadium de Toulouse : un 10 km fes
+ tif le long des berges de l'Île du Ramier et un 5 km orienté performance
+ . L'événement se distingue par son volet solidaire « Records pour Elles
+  »\, avec des dossards dont les fonds récoltés bénéficient à La Mais
+ on des Femmes du CHU de Toulouse\, structure d'accueil et de soin pour les
+  femmes victimes de violences. Les dossards solidaires sont au même tarif
+  que les cla\n\nSource\: https://www.toulouse-tourisme.com/agenda/510km-du
+ -satuc-records-pour-elles/
+LOCATION:Stadium de Toulouse : un 10 km festif le long des berges\, Toulous
+ e
+URL:https://www.toulouse-tourisme.com/agenda/510km-du-satuc-records-pour-el
+ les/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:04e5cf9d-3e56-4a58-8b33-acb709206251@news.lavillerose.com
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
@@ -37785,6 +37937,23 @@ DESCRIPTION:Le groupe WAMEN se produira au Rex de Toulouse le 26 mars 2027
 URL:https://www.ticketmaster.fr/fr/manifestation/wamen-billet/idmanif/67726
  0/idseance/4449941?utm_source=ical&utm_medium=calendar&utm_campaign=toulou
  se-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:d24c2903-d483-432d-a250-594f535291c0@news.lavillerose.com
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270328
+SUMMARY:Christophe Guybet
+DESCRIPTION:Le comédien Christophe Guybet se produit à La Petite Comédie
+  de Toulouse les 26 et 27 mars 2027. Ces deux représentations consécutiv
+ es s'inscrivent dans un cadre comédie/arts de la scène. La salle\, dédi
+ ée aux spectacles d'humour et de one-man-show\, accueille ainsi l'artiste
+  pour un week-end. Les amateurs de comédie toulousains ont donc le choix 
+ entre deux soirées pour assister à sa performance.\n\nSource\: https://w
+ ww.ticketmaster.fr/fr/manifestation/christophe-guybet-billet/idmanif/68090
+ 7/idseance/4470599
+URL:https://www.ticketmaster.fr/fr/manifestation/christophe-guybet-billet/i
+ dmanif/680907/idseance/4470599?utm_source=ical&utm_medium=calendar&utm_cam
+ paign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:531d1a83-2d6b-4a83-b842-1f1083967a68@news.lavillerose.com
@@ -39505,14 +39674,16 @@ BEGIN:VEVENT
 UID:cluster:2cfa3429-07fa-499d-b3ee-7544663099c6@news.lavillerose.com
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
-SUMMARY:Paul Taylor
-DESCRIPTION:Le comédien britannique Paul Taylor se produit à la Comédie 
- de Toulouse le 12 mai 2027 dans un spectacle de stand-up. Connu pour son h
- umour décalé sur la vie d'un Anglais en France\, il s'est imposé comme 
- l'une des figures incontournables de la comédie francophone. La soirée s
- 'adresse aux amateurs d'humour anglophone et francophone confondus. Les bi
- llets sont disponibles via Ticketmaster.\n\nSource\: https://www.ticketmas
- ter.fr/fr/manifestation/paul-taylor-billet/idmanif/680360/idseance/4467369
+SUMMARY:Trois spectacles comiques à La Comédie de Toulouse en 2027
+DESCRIPTION:La Comédie de Toulouse accueille trois spectacles d'humour et 
+ de scène en 2027 : Paul Taylor le 12 mai\, Tony Saint Laurent le 9 octobr
+ e\, et Tareek le 15 octobre. Ces trois artistes\, bien connus du public fr
+ ancophone\, se produiront successivement dans cette salle toulousaine déd
+ iée au spectacle vivant. Les dates s'étalent sur plusieurs mois\, offran
+ t aux amateurs de comédie plusieurs occasions de sortie en 2027. Les bill
+ ets sont disponibles via Ticketmaster.\n\nSource\: https://www.ticketmaste
+ r.fr/fr/manifestation/paul-taylor-billet/idmanif/680360/idseance/4467369
+LOCATION:salle toulousaine dédiée au spectacle vivan\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/paul-taylor-billet/idmanif
  /680360/idseance/4467369?utm_source=ical&utm_medium=calendar&utm_campaign=
  toulouse-agenda
@@ -40225,23 +40396,6 @@ DESCRIPTION:La Stadium Run Experience propose une course à pied semi-noctu
 LOCATION:Stadium Run Experience propose une course\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/stadium-run-experience/?utm_so
  urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:0e3d2f73-cbc5-4151-a333-281d3a1269b4@news.lavillerose.com
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
-SUMMARY:Morgan Poitrot
-DESCRIPTION:Le comédien Morgan Poitrot se produit à La Petite Comédie de
-  Toulouse le 29 mai 2027. Il s'agit d'un spectacle de comédie standalone\
- , sans détails supplémentaires fournis sur le contenu ou la durée du sh
- ow. La Petite Comédie est une salle dédiée aux arts de la scène et à 
- l'humour à Toulouse. Les amateurs de stand-up et de comédie sont les pre
- miers concernés par cet événement.\n\nSource\: https://www.ticketmaster
- .fr/fr/manifestation/morgan-poitrot-billet/idmanif/680361/idseance/4467370
-LOCATION:salle dédiée aux arts de la scène\, Toulouse
-URL:https://www.ticketmaster.fr/fr/manifestation/morgan-poitrot-billet/idma
- nif/680361/idseance/4467370?utm_source=ical&utm_medium=calendar&utm_campai
- gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:efec1eb6-994c-44d6-a876-8e3faef65a41@news.lavillerose.com
@@ -41543,6 +41697,24 @@ URL:https://www.ticketmaster.fr/fr/manifestation/laurent-gerra-billet/idman
  n=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:f6413bf0-ffc3-4f03-821d-299443665e63@news.lavillerose.com
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Philippine Delaire & Tom Villa
+DESCRIPTION:Philippine Delaire et Tom Villa se produisent ensemble sur la s
+ cène de La Comédie de Toulouse le 10 décembre 2027. Les deux humoristes
+ \, chacun reconnu pour son univers comique singulier\, s'associent pour un
+  spectacle de comédie en commun. L'événement s'inscrit dans la programm
+ ation Arts & Théâtre de cette salle toulousaine dédiée au one-man-show
+  et à l'humour. Une soirée à destination des amateurs de stand-up et de
+  comédie en quête de rires en duo.\n\nSource\: https://www.ticketmaster.
+ fr/fr/manifestation/philippine-delaire-tom-villa-billet/idmanif/680465/ids
+ eance/4468113
+URL:https://www.ticketmaster.fr/fr/manifestation/philippine-delaire-tom-vil
+ la-billet/idmanif/680465/idseance/4468113?utm_source=ical&utm_medium=calen
+ dar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:50c93456-8e72-4d07-9ecb-2e2133b565aa@news.lavillerose.com
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
@@ -42014,6 +42186,24 @@ LOCATION:salle incontou\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/romeo-juliette-billet/idma
  nif/654498/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:92ecd798-f781-4654-a89a-24179cd776ac@news.lavillerose.com
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:Guillermo Guiz
+DESCRIPTION:Le comédien et humoriste Guillermo Guiz se produit au Casino B
+ arrière de Toulouse le 2 mai 2028. Connu pour son humour absurde et déca
+ lé\, il s'est imposé ces dernières années comme l'une des voix origina
+ les de la scène comique francophone. Le spectacle est classé dans la cat
+ égorie Arts & Théâtre / Comédie\, et les billets sont disponibles via 
+ Ticketmaster. Les amateurs d'humour décalé et les habitués du Casino Ba
+ rrière sont les premiers concernés par cet événement.\n\nSource\: http
+ s://www.ticketmaster.fr/fr/manifestation/guillermo-guiz-billet/idmanif/680
+ 677/idseance/4469038
+URL:https://www.ticketmaster.fr/fr/manifestation/guillermo-guiz-billet/idma
+ nif/680677/idseance/4469038?utm_source=ical&utm_medium=calendar&utm_campai
+ gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:d2769b4d-78b7-427c-981e-974aeec3a727@news.lavillerose.com
