@@ -1,0 +1,242 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:498c6435-2d9c-4e81-a899-f46af76f6cba",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Molière au Théâtre du Pavé : deux comédies en décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/pave.jpg",
+    "file": "cluster_498c6435-2d9c-4e81-a899-f46af76f6cba_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:bc92e7d0-6806-40e6-a4fc-0e09df633d3c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« À quoi bon les poètes ? » au Théâtre Le Fil à Plomb",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/A-QUOI-BON-LES-POETES.jpg",
+    "file": "cluster_bc92e7d0-6806-40e6-a4fc-0e09df633d3c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Brocante des Allées François-Verdier : 3 jours de chineurs",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Brocante-et-antiquites---Les-Allees---Remi-Deligeon--2--copie.jpg",
+    "file": "cluster_c69be383-9ab4-4ac9-870c-cbb9927dffcf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:58fc7470-8134-4bba-8cbe-cee9bd8fb826",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Karpatt en concert au Bijou les 4 et 5 décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/KARPATT.jpg",
+    "file": "cluster_58fc7470-8134-4bba-8cbe-cee9bd8fb826_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:7e991cff-13f3-4ba2-8eea-fd14b63b5c38",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché de Noël des créateurs au RoseLab à La Cité",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/IMG-7519-2-copie.jpg",
+    "file": "cluster_7e991cff-13f3-4ba2-8eea-fd14b63b5c38_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a6b056c4-ced3-45e9-88d9-401dab74086d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Un Grand Cri d'Amour » au Grenier Théâtre le 31 décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/UN-GRAND-CRI-D-AMOUR.jpg",
+    "file": "cluster_a6b056c4-ced3-45e9-88d9-401dab74086d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:56d2598d-d340-48b0-821f-0d20052f2bbf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché Solidaire de Noël chez Artisans du Monde Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Marche-artisanal-et-solidaire---Remi-Deligeon-copie-8.jpg",
+    "file": "cluster_56d2598d-d340-48b0-821f-0d20052f2bbf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a2bfb256-4262-4577-acf9-f6cb4833ce0f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle comique sur le couple au Café Théâtre Les 3T",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-MEILLEUR-DE-L-HOMME.jpg",
+    "file": "cluster_a2bfb256-4262-4577-acf9-f6cb4833ce0f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:01976ac9-f03a-443c-b1ba-477c81c0e288",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Quand j'étais petite je voterai » au Théâtre de la Cité",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/QUANS-J-ETAIS-PETITE-JE-VOTERAI.jpg",
+    "file": "cluster_01976ac9-f03a-443c-b1ba-477c81c0e288_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:26978464-b5e3-4817-8a63-f0af922b6e27",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Philippe Jaroussky et l'Ensemble Artaserse à la Halle aux Grains",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/P.-Jaroussky.jpg",
+    "file": "cluster_26978464-b5e3-4817-8a63-f0af922b6e27_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:49118024-d588-4414-8827-ad369eee02a8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Belle et la Bête à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-BELLE-ET-LA-BETE.jpg",
+    "file": "cluster_49118024-d588-4414-8827-ad369eee02a8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a7e041e7-4fab-4300-9379-564cf166039a",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Noël à Naples à l'Opéra National du Capitole",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/NOEL-A-NAPLES.jpg",
+    "file": "cluster_a7e041e7-4fab-4300-9379-564cf166039a_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6100ef6d-0a11-4586-bcc6-acf521e45cf8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Dîner : soirée impro théâtrale au Studio 55",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-DINER-3.jpg",
+    "file": "cluster_6100ef6d-0a11-4586-bcc6-acf521e45cf8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:3c2d9326-4c4b-450a-ad84-569908014e03",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Sandra Colombo en spectacle à La Petite Comédie de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_3c2d9326-4c4b-450a-ad84-569908014e03_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:d0a88f3e-bcc4-4a4d-a0d0-8b4efbf2025b",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Sergi Lopez en spectacle à Saint-Orens-de-Gameville en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_d0a88f3e-bcc4-4a4d-a0d0-8b4efbf2025b_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:4ebac025-f014-434d-af79-debbb4eff314",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Archi Footing sur le Canal du Midi au Jardin des Plantes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Canal-de-Brienne---Thieury---AdobeStock-copie.jpg",
+    "file": "cluster_4ebac025-f014-434d-af79-debbb4eff314_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:1e67e5f3-3076-475e-9c52-82ea94a775c3",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Il était une fois : Noël au Couvent des Jacobins",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/20251207---Noel-aux-Jacobins---Alexandre-Ollier-47-copie.jpg",
+    "file": "cluster_1e67e5f3-3076-475e-9c52-82ea94a775c3_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:851728c2-0327-4434-ad20-737b44b04a4f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée en espagnol au Couvent des Jacobins",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/JAC---Visites-guidee-ES---Aurelien-Ferreira---22.jpg",
+    "file": "cluster_851728c2-0327-4434-ad20-737b44b04a4f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:fc77eb62-ef97-4fb5-b3d6-f404bbb9395b",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« O Mon Pais » au Grand Théâtre 3T en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_fc77eb62-ef97-4fb5-b3d6-f404bbb9395b_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:4c4bb4e2-e4e8-43bf-b4b2-eba52ae40c4d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Dieux du Stade au Musée Saint-Raymond : sport et Antiquité",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/DIEUX-DU-STADE.jpg",
+    "file": "cluster_4c4bb4e2-e4e8-43bf-b4b2-eba52ae40c4d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:692b59d9-b161-45d3-97d8-45d732e85ad7",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Slim Paul & Mojo rendent hommage à Dr. John au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/SLIM-PAUL---MOJO---THE-SPIRIT-OF-DR-JOHN.jpg",
+    "file": "cluster_692b59d9-b161-45d3-97d8-45d732e85ad7_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
