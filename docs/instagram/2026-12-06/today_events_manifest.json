@@ -1,0 +1,154 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Brocante des Allées François-Verdier : 3 jours de chineurs",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Brocante-et-antiquites---Les-Allees---Remi-Deligeon--2--copie.jpg",
+    "file": "cluster_c69be383-9ab4-4ac9-870c-cbb9927dffcf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:56d2598d-d340-48b0-821f-0d20052f2bbf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché Solidaire de Noël chez Artisans du Monde Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Marche-artisanal-et-solidaire---Remi-Deligeon-copie-8.jpg",
+    "file": "cluster_56d2598d-d340-48b0-821f-0d20052f2bbf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:49118024-d588-4414-8827-ad369eee02a8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Belle et la Bête à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-BELLE-ET-LA-BETE.jpg",
+    "file": "cluster_49118024-d588-4414-8827-ad369eee02a8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:aa6a9234-f0b9-4b6e-8e27-e50d47659ac8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Journée gratuite dans les musées et monuments de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Musee-des-Augustins----Remi-Deligeon--1-.jpg",
+    "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:62ed6036-c710-4f47-ab03-fc89ce02e06d",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Visites guidées en costume dans le quartier Saint-Étienne",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Agenda-Toulouse-Visuel-site-internet--46--2.jpg",
+    "file": "cluster_62ed6036-c710-4f47-ab03-fc89ce02e06d_event_story.jpg",
+    "img_width": 860,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:ac44d84a-eee5-4ef3-8861-ecfa38a1490d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Île des Rêves Perdus au Théâtre Musical de Pibrac",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ILE-DES-REVES-PERDUS.jpg",
+    "file": "cluster_ac44d84a-eee5-4ef3-8861-ecfa38a1490d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:eba63f3c-401d-42bf-8612-c2547d2dbbd4",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Noël avec Britten à la Halle aux Grains : cinquantenaire et double anniversaire",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/NOEL-AVEC-BRITTEN.jpg",
+    "file": "cluster_eba63f3c-401d-42bf-8612-c2547d2dbbd4_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:243b05df-357b-4076-a82f-036980a4783d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Oldelaf en concert au Bascala de Bruguières en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_243b05df-357b-4076-a82f-036980a4783d_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:bfffd4d8-7557-4012-a2bb-b5d6efcb5b81",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert de Jeanne au Rex de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/0d2/1201f713-3288-4790-854a-ae42895450d2_105931_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_bfffd4d8-7557-4012-a2bb-b5d6efcb5b81_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:d3c7fb83-6d89-4cb0-ae5d-8ef0b5837dd8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Petites Histoires de Quartier : balade guidée rue Ozenne",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Hotel-Dahus---Remi-Deligeon-copie-3.jpg",
+    "file": "cluster_d3c7fb83-6d89-4cb0-ae5d-8ef0b5837dd8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6ed0ea91-9a99-46d0-9515-bd2b54c96d13",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Cantates de Bach sans filet à l'Église Saint-Exupère",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/26232400-1981718952091474-3243727010045889611-o-copie.jpg",
+    "file": "cluster_6ed0ea91-9a99-46d0-9515-bd2b54c96d13_event_story.jpg",
+    "img_width": 860,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:93b24b9c-99c0-49a2-b223-77af8ca0df88",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Shopping de Noël dans les boutiques du centre-ville de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Noel---Remi-Deligeon---Toulouse-Team--1--copie-2.jpg",
+    "file": "cluster_93b24b9c-99c0-49a2-b223-77af8ca0df88_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2418df6a-d520-480b-8e6f-68244a6e3038",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Convention TCG de jeux de cartes à collectionner, Salle Barcelone",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TCG-TOULOUSE.jpg",
+    "file": "cluster_2418df6a-d520-480b-8e6f-68244a6e3038_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]

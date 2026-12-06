@@ -28584,17 +28584,17 @@ BEGIN:VEVENT
 UID:cluster:2695d59d-bc3c-425c-a801-81b1c57ac6cb@news.lavillerose.com
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261207
-SUMMARY:Mondiaux petit bassin Pékin 2026
-DESCRIPTION:Le nageur toulousain Léon Marchand réalise une semaine except
- ionnelle aux Championnats du monde en petit bassin à Pékin (1er–6 déc
- embre 2026). Il décroche deux titres mondiaux — au 200 m quatre nages l
- e 1er décembre et au 200 m papillon le 3 décembre — en pulvérisant à
-  chaque fois le record du monde\, avant d'ajouter un troisième record per
- sonnel lors du relais 4×200 m le 4 décembre. Sur ce relais\, l'équipe d
- e France (Marchand\, Grousset\, Cristofini\, Fuchs) décroche l'argent der
- rière les États-Uni\n\nSource\: https://actu.fr/occitanie/toulouse_31555
- /leon-marchand-decouvre-les-mondiaux-en-petit-bassin-voici-les-tres-jeunes
- -nageurs-qui-pourraient-le-battre-en-chine_65117901.html
+SUMMARY:Mondiaux natation petit bassin
+DESCRIPTION:Le nageur toulousain Léon Marchand a réalisé une semaine his
+ torique aux Championnats du monde en petit bassin à Pékin (1er–6 déce
+ mbre 2026)\, remportant trois titres individuels et battant quatre records
+  du monde. Il s'est imposé sur le 200 m quatre nages (1'46"98)\, le 200 m
+  papillon (1'46"30) et le 400 m quatre nages (3'52"23)\, effaçant à chaq
+ ue fois les précédents records mondiaux. Sur le relais 4×200 m nage lib
+ re\, il a signé un nouveau record personnel en 1'38"42 et contribué à l
+ a médaille d'a\n\nSource\: https://actu.fr/occitanie/toulouse_31555/leon-
+ marchand-decouvre-les-mondiaux-en-petit-bassin-voici-les-tres-jeunes-nageu
+ rs-qui-pourraient-le-battre-en-chine_65117901.html
 URL:https://actu.fr/occitanie/toulouse_31555/leon-marchand-decouvre-les-mon
  diaux-en-petit-bassin-voici-les-tres-jeunes-nageurs-qui-pourraient-le-batt
  re-en-chine_65117901.html?utm_source=ical&utm_medium=calendar&utm_campaign
@@ -30208,6 +30208,26 @@ URL:https://www.toulouse-tourisme.com/agenda/tcg-toulouse/?utm_source=ical&
  utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:754372a3-6ffd-400e-93a7-3f8cb5460f73@news.lavillerose.com
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:DeVilmar – 2 ans
+DESCRIPTION:La boutique de cookies DeVilmar\, rue des Lois à Toulouse\, c
+ élèbre ses deux ans ce dimanche 6 décembre à partir de 14h en offrant 
+ un cookie gratuit à ses 100 premiers clients. L'opération est désormais
+  une tradition annuelle : l'an dernier\, la queue s'étendait jusqu'à la 
+ place du Capitole. Le concept de la boutique repose sur une seule recette 
+ — un cookie au chocolat noir\, pépites de chocolat au lait et cœur cou
+ lant au chocolat blanc — ce qui fait toute son identité. Pour les fête
+ s\, DeVilmar prop\n\nSource\: https://actu.fr/occitanie/toulouse_31555/les
+ -100-premiers-auront-un-cookie-gratuit-cette-boutique-toulousaine-fete-ses
+ -deux-ans-ce-week-end_65133987.html
+LOCATION:rue des Lois\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/les-100-premiers-auront-un-coo
+ kie-gratuit-cette-boutique-toulousaine-fete-ses-deux-ans-ce-week-end_65133
+ 987.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:a69ec812-478a-4d94-921f-a619c6faacdc@news.lavillerose.com
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
@@ -30297,6 +30317,26 @@ LOCATION:salle de spectacle d\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/laurent-voulzy-billet/idma
  nif/674814/idseance/4434663?utm_source=ical&utm_medium=calendar&utm_campai
  gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:9be41d10-01a7-49bd-a2d9-802f852146db@news.lavillerose.com
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:Marché Gourmand et Salon des Artisans : deux rendez-vous au MEETT 
+ en décembre
+DESCRIPTION:Le MEETT accueille deux grands événements en décembre 2026 p
+ our préparer les fêtes. Du 11 au 13 décembre\, le Marché Gourmand d'Oc
+ citanie réunit 200 producteurs et artisans autour des spécialités régi
+ onales — foie gras\, fromages\, vins\, chocolats — avec dégustations\
+ , ateliers et\, parmi les nouveautés\, une ferme pédagogique pour les fa
+ milles. En parallèle\, le Salon des Créateurs & Artisans d'Art de Toulou
+ se tient sa 45e édition du 9 au 13 décembre avec 170 exposants en bijoux
+ \, céramique\, ébénisteri\n\nSource\: https://www.toulouscope.fr/2026/1
+ 2/02/200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-g
+ ourmand-doccitanie-13674689.php
+URL:https://www.toulouscope.fr/2026/12/02/200-producteurs-et-des-nouveautes
+ -au-meett-attendues-pour-le-marche-gourmand-doccitanie-13674689.php?utm_so
+ urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:62ab82d5-e7f4-4344-9d8c-73e88935dede@news.lavillerose.com
@@ -30581,25 +30621,6 @@ DESCRIPTION:La pièce « J'aime beaucoup ce que vous faites » est programm
  m/agenda/jaime-beaucoup-ce-que-vous-faites/
 URL:https://www.toulouse-tourisme.com/agenda/jaime-beaucoup-ce-que-vous-fai
  tes/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:9be41d10-01a7-49bd-a2d9-802f852146db@news.lavillerose.com
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-SUMMARY:Marché Gourmand d'Occitanie
-DESCRIPTION:Du 11 au 13 décembre 2026\, le Marché Gourmand d'Occitanie s'
- installe pour la deuxième fois au MEETT\, fort du succès de sa première
-  édition qui avait attiré 21 000 visiteurs. Quelque 200 exposants y prop
- oseront des produits régionaux labellisés — foie gras\, fromages\, vin
- s\, chocolats\, liqueurs — idéaux pour préparer les fêtes de fin d'an
- née. Parmi les nouveautés\, une ferme pédagogique avec poneys\, chèvre
- s et volailles sera animée par l'association La patte sur le feel\, et un
- e moissonneuse-batteuse\n\nSource\: https://www.toulouscope.fr/2026/12/02/
- 200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-gourma
- nd-doccitanie-13674689.php
-URL:https://www.toulouscope.fr/2026/12/02/200-producteurs-et-des-nouveautes
- -au-meett-attendues-pour-le-marche-gourmand-doccitanie-13674689.php?utm_so
- urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:e5832c62-1e78-489f-bef0-6e892b396ae2@news.lavillerose.com
@@ -31551,17 +31572,17 @@ BEGIN:VEVENT
 UID:cluster:0accea84-065c-43a9-80ec-9f4b6fb3f54b@news.lavillerose.com
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Deux comédies au programme du Théâtre des 3T en décembre
-DESCRIPTION:Le Théâtre des 3T accueille deux spectacles comiques distinct
- s en décembre 2026. Le 17 décembre\, « On est tous portés sur la quest
- ion » est programmé sur la scène du Théâtre des 3T\, tandis que le 19
-  décembre\, « Toc Toc » prend l'affiche au Grand Théâtre 3T. Ces deux
-  pièces de comédie s'adressent aux amateurs de théâtre humoristique à
-  Toulouse en fin d'année. Les informations de billetterie sont disponible
- s via Ticketmaster\, sans détail supplémentaire sur les distributions ou
-  les tarifs dans les \n\nSource\: https://www.ticketmaster.fr/fr/manifesta
- tion/on-est-tous-portes-sur-la-question-billet/idmanif/664118/idtier/18864
- 121
+SUMMARY:Trois spectacles comiques en décembre au Théâtre des 3T
+DESCRIPTION:Le Théâtre des 3T propose trois spectacles de comédie en dé
+ cembre 2026. « On est tous portés sur la question » ouvre le programme 
+ le 17 décembre au Théâtre des 3T\, suivi de « Toc Toc » le 19 décemb
+ re et de « En toutes amitiés » le 22 décembre\, tous deux au Grand Th
+ éâtre 3T. Ces trois pièces comiques s'étalent sur une semaine avant le
+ s fêtes\, offrant plusieurs occasions de sortie en famille ou entre amis.
+  Les amateurs de théâtre humoristique auront l'embarras du choix pour ce
+ s soirées de fin d'an\n\nSource\: https://www.ticketmaster.fr/fr/manifest
+ ation/on-est-tous-portes-sur-la-question-billet/idmanif/664118/idtier/1886
+ 4121
 URL:https://www.ticketmaster.fr/fr/manifestation/on-est-tous-portes-sur-la-
  question-billet/idmanif/664118/idtier/18864121?utm_source=ical&utm_medium=
  calendar&utm_campaign=toulouse-agenda
@@ -32642,6 +32663,23 @@ DESCRIPTION:L'Orchestre Paris Classik se produit à l'Église Saint-Aubin d
  rt-classique-paris-classik/
 URL:https://www.toulouse-tourisme.com/agenda/concert-classique-paris-classi
  k/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e180ccfe-24d5-4065-92e7-b7bd70b939bb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Aéro Malgré Lui
+DESCRIPTION:Le spectacle « Aéro Malgré Lui » est programmé au Théâtr
+ e des 3T à Toulouse\, dans la catégorie Arts & Théâtre / Comédie. La 
+ représentation est prévue le 2 janvier 2027. L'information provient d'un
+ e fiche Ticketmaster et reste succincte : aucun détail sur la durée\, le
+  metteur en scène\, la distribution ou le tarif n'est disponible. Les ama
+ teurs de comédie théâtrale à Toulouse peuvent noter cette date dans le
+ ur agenda.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/aero-m
+ algre-lui-billet/idmanif/664125/idtier/18864121
+URL:https://www.ticketmaster.fr/fr/manifestation/aero-malgre-lui-billet/idm
+ anif/664125/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campai
+ gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:285dc86f-994f-49b1-a223-2f33499979eb@news.lavillerose.com
