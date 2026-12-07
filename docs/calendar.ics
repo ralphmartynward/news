@@ -20581,23 +20581,6 @@ URL:https://www.toulouse-tourisme.com/agenda/visite-contee/?utm_source=ical
  &utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:8e098944-f038-4c45-be8c-f9053f57101d@news.lavillerose.com
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Rencontre Horlogère
-DESCRIPTION:Le Musée des Arts Précieux Paul Dupuy accueille une Rencontre
-  Horlogère le 25 octobre 2026\, ouverte à tous dès 7 ans. L'événement
-  invite le public à découvrir à la loupe les mécanismes internes d'hor
- loges et de montres\, ainsi que les savoir-faire des artisans horlogers qu
- i en assurent l'entretien. La manifestation se tient en accès libre dans 
- l'auditorium du musée\, sans réservation ni billet requis. Un rendez-vou
- s accessible aux familles comme aux passionnés d'horlogerie et de patrimo
- ine artisan\n\nSource\: https://www.toulouse-tourisme.com/agenda/rencontre
- -horlogere/
-URL:https://www.toulouse-tourisme.com/agenda/rencontre-horlogere/?utm_sourc
- e=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:23702c1c-aba5-49b0-a0a8-ad8717c35d2a@news.lavillerose.com
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
@@ -27776,23 +27759,6 @@ URL:https://www.toulouse-tourisme.com/agenda/visite-guidee-des-carmelites/?
  utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:535e9182-7e18-404e-9b6f-f4280232ff87@news.lavillerose.com
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270104
-SUMMARY:INVISIBLE
-DESCRIPTION:L'église du Gésù accueille « INVISIBLE »\, une expérience
-  immersive de 40 minutes mêlant mapping vidéo\, théâtre\, jeux de lumi
- ère et effets 3D. Les visiteurs sont invités à accompagner deux personn
- ages\, Naora et Nokxi\, dans une quête à travers des mondes merveilleux 
- à sauvegarder. Le spectacle se tient du 27 novembre 2026 au 3 janvier 202
- 7\, dans ce lieu de culte classé du centre de Toulouse. Les billets sont 
- disponibles en ligne ainsi que dans les enseignes Fnac\, Cultura\, Leclerc
- \, Carrefour et Auc\n\nSource\: https://www.toulouse-tourisme.com/agenda/i
- nvisible/
-URL:https://www.toulouse-tourisme.com/agenda/invisible/?utm_source=ical&utm
- _medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:a06bb934-1dda-482a-878a-e8e611f6fb13@news.lavillerose.com
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261129
@@ -28177,26 +28143,6 @@ URL:https://actu.fr/occitanie/toulouse_31555/videos-3-300-manifestants-cort
  eges-sauvages-et-lacrymos-tous-azimuts-un-samedi-dans-la-confusion-a-toulo
  use_65084978.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulous
  e-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:09071bb7-8b4a-4977-ae60-2455023959d8@news.lavillerose.com
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261221
-SUMMARY:Les Patronnes – boutique éphémère Noël
-DESCRIPTION:Pour la 8e fois\, le collectif Les Patronnes installe son pop-u
- p de Noël rue des Paradoux (quartier Carmes-Esquirol) du 28 novembre au 2
- 0 décembre 2026. Dix-huit créatrices locales — dont quatre hors Occita
- nie — se relaieront pour proposer bijoux en vaisselle upcyclée\, sacs e
- n combinaisons de ski\, décorations murales et accessoires écoresponsabl
- es. Nouveauté cette année : deux artisanes proposeront des produits gour
- mands\, les tisanes d'Artemisia et les confitures et pestos de gingembre d
- e Gingery\n\nSource\: https://www.toulouscope.fr/2026/11/10/des-cadeaux-or
- iginaux-colores-et-upcycles-les-patronnes-ouvre-bientot-sa-boutique-epheme
- re-de-noel-13639292.php
-LOCATION:rue des Paradoux (quartier Carmes-Esquirol) du 28\, Toulouse
-URL:https://www.toulouscope.fr/2026/11/10/des-cadeaux-originaux-colores-et-
- upcycles-les-patronnes-ouvre-bientot-sa-boutique-ephemere-de-noel-13639292
- .php?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:d1122ee5-7884-4850-86fc-252a0d8921b3@news.lavillerose.com
@@ -30245,6 +30191,59 @@ URL:https://www.toulouse-tourisme.com/agenda/couleurs-de-boheme/?utm_source
  =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:09071bb7-8b4a-4977-ae60-2455023959d8@news.lavillerose.com
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pop-Up Toulousain
+DESCRIPTION:La 4e édition du Pop-Up de Noël s'installe à la Maison Olpé
+ \, rue de la Bourse\, jusqu'au 20 décembre. L'événement rassemble 27 cr
+ éatrices et artisanes d'Occitanie — quasi exclusivement toulousaines 
+ — proposant mode\, bijoux\, céramique\, maroquinerie\, design et objets
+  du quotidien. L'initiative est portée par deux créatrices\, Alexandra P
+ oisson (Blanche & Louise) et Émilie Cazin (Bleu Comète)\, rencontrées v
+ ia le Club Engagé\, un réseau d'entrepreneurs made in France. L'objectif
+  affiché est de donner d\n\nSource\: https://www.lessentiel.fr/newsletter
+ /toulouse/2026-12-07#57445
+LOCATION:rue de la Bourse\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-07#57445?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:19f10287-3b55-4480-8d92-1a4d4e58dc8a@news.lavillerose.com
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20260116
+SUMMARY:Mythologie(s)
+DESCRIPTION:La galerie L'Imagerie\, située à Toulouse dans le quartier Bo
+ nnefoy\, accueille une exposition collective intitulée « Mythologie(s) 
+ » réunissant sept artistes locaux et régionaux jusqu'au 15 janvier. Six
+  d'entre eux travaillent à Toulouse ou dans le Lauragais\, rejoints par l
+ e Lotois Thierry Carrier. L'exposition propose une relecture contemporaine
+  des anges\, des saints et de la mythologie païenne\, à travers des tech
+ niques variées : peinture à l'huile\, gouache et sérigraphie. Certaines
+  œuvres ont é\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
+ 2026-12-07#57448
+LOCATION:quartier Bonnefoy\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-07#57448?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:7cbd9f42-0bcc-45bb-8153-5b628e4eaf4b@news.lavillerose.com
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270217
+SUMMARY:Airbus veut construire une usine géante à Cornebarrieu
+DESCRIPTION:Airbus envisage d'implanter une nouvelle usine de 47\,2 hectare
+ s à Cornebarrieu\, en limite de Colomiers\, le long de la M63E\, face aux
+  entrepôts Airlog. Baptisé « Saint-Éloi du futur »\, le projet vise 
+ à fabriquer les pièces reliant les moteurs aux ailes\, en relais de l'us
+ ine historique des Minimes — ouverte en 1921 — qui ne peut plus s'éte
+ ndre au-delà de 2030. D'ici 2037\, le site pourrait accueillir jusqu'à 2
+ 60 000 m² de bâtiments\, un centre de R&D en propulsion\, et réunir 3 5
+ 00 personnes pour env\n\nSource\: https://www.lessentiel.fr/newsletter/tou
+ louse/2026-12-07#57449
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-07#57449?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:5b8a1cb3-340c-4d73-b181-bdb5290b2da5@news.lavillerose.com
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
@@ -30322,18 +30321,17 @@ BEGIN:VEVENT
 UID:cluster:9be41d10-01a7-49bd-a2d9-802f852146db@news.lavillerose.com
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261214
-SUMMARY:Marché Gourmand et Salon des Artisans : deux rendez-vous au MEETT 
- en décembre
-DESCRIPTION:Le MEETT accueille deux grands événements en décembre 2026 p
- our préparer les fêtes. Du 11 au 13 décembre\, le Marché Gourmand d'Oc
- citanie réunit 200 producteurs et artisans autour des spécialités régi
- onales — foie gras\, fromages\, vins\, chocolats — avec dégustations\
- , ateliers et\, parmi les nouveautés\, une ferme pédagogique pour les fa
- milles. En parallèle\, le Salon des Créateurs & Artisans d'Art de Toulou
- se tient sa 45e édition du 9 au 13 décembre avec 170 exposants en bijoux
- \, céramique\, ébénisteri\n\nSource\: https://www.toulouscope.fr/2026/1
- 2/02/200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-g
- ourmand-doccitanie-13674689.php
+SUMMARY:Marché Gourmand d'Occitanie
+DESCRIPTION:Le MEETT accueille deux événements complémentaires en décem
+ bre 2026 pour préparer les fêtes. Du 11 au 13 décembre\, le Marché Gou
+ rmand d'Occitanie réunit 200 producteurs autour de spécialités régiona
+ les — foie gras\, fromages\, vins\, chocolats — avec dégustations\, a
+ teliers et\, parmi les nouveautés\, une ferme pédagogique et une moisson
+ neuse-batteuse à explorer. Du 9 au 13 décembre se tient également le Sa
+ lon des Créateurs & Artisans d'Art pour sa 45e édition\, fort du patrona
+ ge de la Commission natio\n\nSource\: https://www.toulouscope.fr/2026/12/0
+ 2/200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-gour
+ mand-doccitanie-13674689.php
 URL:https://www.toulouscope.fr/2026/12/02/200-producteurs-et-des-nouveautes
  -au-meett-attendues-pour-le-marche-gourmand-doccitanie-13674689.php?utm_so
  urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -30354,23 +30352,6 @@ DESCRIPTION:Le 9 décembre 2026\, les enfants de 6 à 9 ans sont invités
  les-lutins-farceurs/
 URL:https://www.toulouse-tourisme.com/agenda/pudding-et-les-lutins-farceurs
  /?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:9f30d6f2-3849-427e-8394-773b3a9c91a2@news.lavillerose.com
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261214
-SUMMARY:Séquence Court-Métrage
-DESCRIPTION:Le festival Séquence Court-Métrage revient pour sa 35e éditi
- on du 9 au 13 décembre 2026\, proposant plus de 100 courts-métrages rép
- artis dans les cinémas\, théâtres\, centres culturels\, bibliothèques 
- et cafés de Toulouse. Au programme : compétitions\, programmes thématiq
- ues\, ateliers\, séances jeune public et événements spéciaux comme la 
- Nuit du Court et un ciné petit-déjeuner. Le festival met à l'honneur le
-  format court sous toutes ses formes — films drôles\, politiques\, inca
- ndescents ou émouvants — \n\nSource\: https://www.toulouse-tourisme.com
- /agenda/sequence-court-metrage/
-URL:https://www.toulouse-tourisme.com/agenda/sequence-court-metrage/?utm_so
- urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:6595ad0b-6e38-4561-b0fb-f7ace2ad4721@news.lavillerose.com
@@ -30516,23 +30497,6 @@ DESCRIPTION:La Comédie de la Roseraie accueille « Amour\, Poils & Beauté
  mour-poils-beaute/
 URL:https://www.toulouse-tourisme.com/agenda/amour-poils-beaute/?utm_source
  =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:c5784e08-ddb9-4e05-857b-46801be4fb4c@news.lavillerose.com
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Michèle Laroque et Kad Merad
-DESCRIPTION:Michèle Laroque et Kad Merad se produiront ensemble au Zénith
-  Toulouse Métropole le 10 décembre 2026\, dans un spectacle classé Arts
-  & Théâtre — Comédie. Cette rencontre de deux figures incontournables
-  du cinéma et de l'humour français promet une soirée grand public. Les 
- billets sont disponibles via Ticketmaster. L'événement s'adresse à tous
-  les amateurs de comédie et aux fans des deux artistes présents dans la 
- région toulousaine.\n\nSource\: https://www.ticketmaster.fr/fr/manifestat
- ion/michele-laroque-et-kad-merad-billet/idmanif/617339/idtier/18864121
-URL:https://www.ticketmaster.fr/fr/manifestation/michele-laroque-et-kad-mer
- ad-billet/idmanif/617339/idtier/18864121?utm_source=ical&utm_medium=calend
- ar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a4757e16-bca6-449f-85ad-d56f8e91a5b5@news.lavillerose.com

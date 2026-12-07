@@ -1,0 +1,55 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c5784e08-ddb9-4e05-857b-46801be4fb4c",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Michèle Laroque et Kad Merad jouent L'Âge bête au Zénith",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/le-zenith--nuit---ville-de-toulouse.jpeg?itok=We4YA4AE",
+    "file": "cluster_c5784e08-ddb9-4e05-857b-46801be4fb4c_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:535e9182-7e18-404e-9b6f-f4280232ff87",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Spectacle immersif \"Invisible\" à l'église du Gesù pour les familles",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/INVISIBLE-EXPERIENCE-IMMERSIVE.jpg",
+    "file": "cluster_535e9182-7e18-404e-9b6f-f4280232ff87_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:8e098944-f038-4c45-be8c-f9053f57101d",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Visite flash horlogerie au musée Paul-Dupuy ce lundi",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/RENCONTRE-HORLOGERE.jpg",
+    "file": "cluster_8e098944-f038-4c45-be8c-f9053f57101d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a69ec812-478a-4d94-921f-a619c6faacdc",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Couleurs de Bohême à l'Auditorium Saint-Pierre des Cuisines",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/COULEURS-DE-BOHEME.jpg",
+    "file": "cluster_a69ec812-478a-4d94-921f-a619c6faacdc_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
