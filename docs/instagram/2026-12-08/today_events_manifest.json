@@ -1,0 +1,77 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:5b8a1cb3-340c-4d73-b181-bdb5290b2da5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Chœur Accentus et Insula Orchestra à la Halle aux Grains",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CHOEUR-ACCENTUS.jpg",
+    "file": "cluster_5b8a1cb3-340c-4d73-b181-bdb5290b2da5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:9b40f330-e21c-4b0b-bf8f-855657b6d11d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "LEBONCOIN DU FEU au Théâtre du Pavé : enquête sur un arnaqueur",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LEBONCOIN-DU-FEU.jpg",
+    "file": "cluster_9b40f330-e21c-4b0b-bf8f-855657b6d11d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:3f7a1396-5262-4332-b94d-725c0bb587f2",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Axel Bauer en concert au Bikini en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_3f7a1396-5262-4332-b94d-725c0bb587f2_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:4351f286-82b9-4208-9f05-e3d379383298",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Tisséo récompense les employeurs écomobiles rue Croix-Baragnon",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/laureat_aeroport-toulouse-blagnac_trophees-ecomobilite-2025_2.jpg?itok=73514ZF8",
+    "file": "cluster_4351f286-82b9-4208-9f05-e3d379383298_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:cbe1ae79-7af4-4360-b3ff-58354a88266c",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Le Bon Coin du Feu : enquête autobiographique au Théâtre du Pavé",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/capture-d-ecran--le-2026-12-07-a-12.29.06.png?itok=eIm9FEMS",
+    "file": "cluster_cbe1ae79-7af4-4360-b3ff-58354a88266c_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:f1b4eb5a-8327-44ab-9c3a-85c7a6c16d03",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Le collectif MIRAGE vend des créations locales galerie Saint-Étienne",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/5c9b5cb0760b904caa7fb0e27794ea902912b6528d191ed2-1178281-1200-0.webp?itok=pJb5-aBS",
+    "file": "cluster_f1b4eb5a-8327-44ab-9c3a-85c7a6c16d03_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]
