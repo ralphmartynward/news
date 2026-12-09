@@ -1,0 +1,99 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:9be41d10-01a7-49bd-a2d9-802f852146db",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Salon des Créateurs & Artisans d'Art au MEETT : patronage UNESCO pour la 45e édition",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b09a6fdecc0fb3b110cb5de/hd/image.png?v=5",
+    "file": "cluster_9be41d10-01a7-49bd-a2d9-802f852146db_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:62ab82d5-e7f4-4344-9d8c-73e88935dede",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Chasse aux lutins au Marché de Noël avec Pudding",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/PUDDING-LE-LUTIN.jpg",
+    "file": "cluster_62ab82d5-e7f4-4344-9d8c-73e88935dede_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6595ad0b-6e38-4561-b0fb-f7ace2ad4721",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "PSY SEX AND FUN au 3T D'À CÔTÉ le 9 décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_6595ad0b-6e38-4561-b0fb-f7ace2ad4721_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:db516311-c861-4a19-8beb-4461e6d536a5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Atelier biodiversité urbaine à la Maison du Métro",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TISSEO-6.jpg",
+    "file": "cluster_db516311-c861-4a19-8beb-4461e6d536a5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:56f56e93-0fe3-43d7-bfe9-aff7ac92aa80",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "La Nuit du Trail : soirée ciné aventure et dépassement de soi",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b1289059ad351633f044163/hd/image.jpg?v=1",
+    "file": "cluster_56f56e93-0fe3-43d7-bfe9-aff7ac92aa80_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 675
+  },
+  {
+    "cluster_id": "cluster:17fdbcb2-9d57-4bcc-8ed2-39a9c9991929",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "De bouche-à-oreille : contes du Sénégal avec Boubacar Ndiaye",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/50d2782fa0ce410ea3cb7a4b45c662ec.full_.image_.jpg.webp?itok=nOvEvV8J",
+    "file": "cluster_17fdbcb2-9d57-4bcc-8ed2-39a9c9991929_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:2d6659b8-c6e8-442d-a771-0c67eed0aad5",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Ciné-concert de films muets de Kirsanoff à L'Escale, Tournefeuille",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/oct-2024-03-25-saint-pierre-des-cuisines-055-3-2-c.jpg.webp?h=0ddeb60c&itok=4YPp-RjS",
+    "file": "cluster_2d6659b8-c6e8-442d-a771-0c67eed0aad5_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:da4cf07d-7054-4f01-b713-5d83a7189f18",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Lectures sur la forêt pour les enfants au Muséum de Toulouse",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/foret-sous-la-neige.jpeg?itok=xiT9Gt8C",
+    "file": "cluster_da4cf07d-7054-4f01-b713-5d83a7189f18_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]

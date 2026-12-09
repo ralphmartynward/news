@@ -29579,6 +29579,28 @@ URL:https://actu.fr/occitanie/toulouse_31555/vous-parlez-de-courage-nos-col
  ouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:4187b5e6-6d6a-4725-b343-6377691d85fa@news.lavillerose.com
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261225
+SUMMARY:Décembre festif aux Halles de la Cartoucherie : marchés\, expos e
+ t spectacles
+DESCRIPTION:Les Halles de la Cartoucherie proposent un mois de décembre ch
+ argé avec plusieurs marchés\, animations et une exposition. Du 4 au 6 d
+ écembre\, le Piou Piou Market investit La Cabane avec plus de 30 exposant
+ s de vêtements vintage\, bijoux et décoration — entrée gratuite sur i
+ nscription. Les week-ends suivants accueillent Cartoucirc (12-13 décembre
+ ) puis le grand marché de Noël des Halles (19-20 décembre). En parallè
+ le\, l'artiste toulousaine Stéphanie Ledoux expose ses portraits colorés
+  inspirés de s\n\nSource\: https://www.toulouscope.fr/2026/12/08/marches-
+ de-noel-spectacles-exposition-les-halles-de-la-cartoucherie-sortent-le-gra
+ nd-jeu-en-decembre-13684502.php
+LOCATION:Halles de la Cartoucherie proposent un mois de décembre\, Toulous
+ e
+URL:https://www.toulouscope.fr/2026/12/08/marches-de-noel-spectacles-exposi
+ tion-les-halles-de-la-cartoucherie-sortent-le-grand-jeu-en-decembre-136845
+ 02.php?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:a2bfb256-4262-4577-acf9-f6cb4833ce0f@news.lavillerose.com
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
@@ -30221,17 +30243,17 @@ BEGIN:VEVENT
 UID:cluster:9be41d10-01a7-49bd-a2d9-802f852146db@news.lavillerose.com
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261214
-SUMMARY:Marché Gourmand d'Occitanie
-DESCRIPTION:Le MEETT accueille deux événements complémentaires en décem
- bre 2026 pour préparer les fêtes. Du 11 au 13 décembre\, le Marché Gou
- rmand d'Occitanie réunit 200 producteurs autour de spécialités régiona
- les — foie gras\, fromages\, vins\, chocolats — avec dégustations\, a
- teliers et\, parmi les nouveautés\, une ferme pédagogique et une moisson
- neuse-batteuse à explorer. Du 9 au 13 décembre se tient également le Sa
- lon des Créateurs & Artisans d'Art pour sa 45e édition\, fort du patrona
- ge de la Commission natio\n\nSource\: https://www.toulouscope.fr/2026/12/0
- 2/200-producteurs-et-des-nouveautes-au-meett-attendues-pour-le-marche-gour
- mand-doccitanie-13674689.php
+SUMMARY:Salon des Créateurs & Artisans d'Art
+DESCRIPTION:Le Salon des Créateurs & Artisans d'Art de Toulouse tient sa 4
+ 5e édition du 9 au 13 décembre 2026 au MEETT\, réunissant 170 exposants
+  dans des domaines allant de la bijouterie à l'ébénisterie en passant p
+ ar la céramique et la maroquinerie. Grande nouveauté de cette édition :
+  le salon a obtenu le patronage de la Commission nationale française pour
+  l'UNESCO\, qui salue son engagement envers la transmission des savoir-fai
+ re et la préservation du patrimoine vivant. Parmi les pièces à voir\, u
+ ne reconst\n\nSource\: https://www.toulouscope.fr/2026/12/02/200-producteu
+ rs-et-des-nouveautes-au-meett-attendues-pour-le-marche-gourmand-doccitanie
+ -13674689.php
 URL:https://www.toulouscope.fr/2026/12/02/200-producteurs-et-des-nouveautes
  -au-meett-attendues-pour-le-marche-gourmand-doccitanie-13674689.php?utm_so
  urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -30680,6 +30702,25 @@ DESCRIPTION:TRAXXx est un spectacle de cirque contemporain proposé par la
  irkvost/
 URL:https://www.toulouse-tourisme.com/agenda/traxxx-cirkvost/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:a9975fb4-d492-402b-bbea-ba365da36fac@news.lavillerose.com
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Toulouse en décembre : illuminations\, marchés de Noël et expo M
+ iró
+DESCRIPTION:En décembre\, Toulouse se pare de guirlandes et de lumières d
+ e Noël\, invitant à la flânerie dans les rues parfumées de marrons gri
+ llés et de vin chaud. Les marchés de Noël se déploient du Capitole au 
+ square Charles-de-Gaulle\, en passant par les allées Jean-Jaurès et Jule
+ s-Guesde\, chacun avec sa propre ambiance. Aux Abattoirs\, une exposition 
+ consacrée à Joan Miró rassemble près de 200 œuvres — peintures\, sc
+ ulptures\, tapisseries et films — pour montrer comment la guerre d'Espag
+ ne et la dictature fr\n\nSource\: http://cdt31.tourinsoft.com/view.ashx?em
+ ail=94e9895c-0c77-464b-a118-36c4d9eba7b3
+LOCATION:rues parfumées de marrons grillés\, Toulouse
+URL:http://cdt31.tourinsoft.com/view.ashx?email=94e9895c-0c77-464b-a118-36c
+ 4d9eba7b3?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:190fcf95-8941-4f0f-af88-abf1d7c22bf9@news.lavillerose.com
@@ -33062,17 +33103,17 @@ BEGIN:VEVENT
 UID:cluster:ae933eda-4c78-469c-8570-9967718490c9@news.lavillerose.com
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270314
-SUMMARY:Visites guidées de Toulouse à l'Office de Tourisme : secrets et e
- ssentiels
+SUMMARY:Visites guidées insolites et accessibles à l'Office de Tourisme d
+ e Toulouse
 DESCRIPTION:L'Office de Tourisme de Toulouse propose plusieurs formules de 
- visites guidées de la ville rose\, disponibles à différentes dates en 2
- 027. La formule « Toulouse Secrète » mise sur la surprise et la spontan
- éité : la destination est choisie par l'humeur du guide\, dévoilant ane
- cdotes insolites\, détails cachés et trésors méconnus à chaque balade
- . La formule « Toulouse l'Essentiel » s'adresse aux primo-visiteurs\, av
- ec un parcours couvrant la place du Capitole\, le couvent des Jacobins\, l
- es hôtels parti\n\nSource\: https://www.toulouse-tourisme.com/agenda/toul
- ouse-secrete-ou-la-ville-meconnue-journee-internationale-des-guides/
+ visites guidées à pied pour découvrir la ville autrement : « Toulouse 
+ Secrète »\, « Toulouse l'Essentiel »\, « Petit Tour dans les Cours »
+  et des visites en Langue des Signes Française (LSF) pour les personnes s
+ ourdes et malentendantes. Les parcours sont pensés pour surprendre aussi 
+ bien les habitants que les visiteurs\, avec des itinéraires volontairemen
+ t aléatoires laissés à la discrétion du guide. Certaines visites s'ins
+ crivent dans \n\nSource\: https://www.toulouse-tourisme.com/agenda/toulous
+ e-secrete-ou-la-ville-meconnue-journee-internationale-des-guides/
 URL:https://www.toulouse-tourisme.com/agenda/toulouse-secrete-ou-la-ville-m
  econnue-journee-internationale-des-guides/?utm_source=ical&utm_medium=cale
  ndar&utm_campaign=toulouse-agenda
@@ -37364,16 +37405,16 @@ UID:cluster:a18e0337-c1be-419d-8345-41503224414c@news.lavillerose.com
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Ligne Aéroport
-DESCRIPTION:La future Ligne Aéroport de Toulouse\, exploitée par Tisséo\
- , entrera officiellement en service le samedi 13 mars 2027. Elle permettra
-  de relier l'aéroport de Toulouse-Blagnac en environ 6 à 7 minutes depui
- s la station Blagnac-Jean-Maga\, sur le tracé de l'ancien tram T2 fermé 
- en 2023. Ses rames distinctives à la livrée cuivrée — directement ins
- pirées des codes graphiques de la navette aéroport — circulent depuis 
- le lundi 7 décembre 2026 sur la ligne T1 existante dans le cadre d'une «
-  marche à blan\n\nSource\: https://actu.fr/occitanie/toulouse_31555/avec-
- ses-rames-cuivrees-la-ligne-aeroport-va-tres-vite-rentrer-en-service-a-tou
- louse-voici-quand_65131169.html
+DESCRIPTION:Tisséo a annoncé le 2 décembre 2026 que la future Ligne Aér
+ oport entrera officiellement en service le samedi 13 mars 2027\, permettan
+ t de rejoindre l'aéroport de Toulouse-Blagnac en environ 6 à 7 minutes d
+ epuis la station Blagnac-Jean-Maga. Les nouvelles rames à livrée cuivré
+ e — conçues pour être immédiatement reconnaissables — circulent dep
+ uis le lundi 7 décembre en marche à blanc sur la ligne T1 existante\, af
+ in de vérifier le matériel roulant en conditions réelles avant l'inaugu
+ ration. À terme\,\n\nSource\: https://actu.fr/occitanie/toulouse_31555/av
+ ec-ses-rames-cuivrees-la-ligne-aeroport-va-tres-vite-rentrer-en-service-a-
+ toulouse-voici-quand_65131169.html
 URL:https://actu.fr/occitanie/toulouse_31555/avec-ses-rames-cuivrees-la-lig
  ne-aeroport-va-tres-vite-rentrer-en-service-a-toulouse-voici-quand_6513116
  9.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -38751,23 +38792,6 @@ DESCRIPTION:Le comédien Thomas Poitevin se produira au Théâtre des Mazad
 URL:https://www.ticketmaster.fr/fr/manifestation/thomas-poitevin-billet/idm
  anif/671529/idseance/4405935?utm_source=ical&utm_medium=calendar&utm_campa
  ign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:6c141f18-c50a-47ff-abb8-eaac5acfb3f9@news.lavillerose.com
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:MC Solaar et SDM en concert au Zénith de Toulouse
-DESCRIPTION:Deux concerts de hip-hop/rap sont programmés au Zénith Toulou
- se Métropole : SDM s'y produira le 31 mars 2027\, et MC Solaar y sera en 
- tournée le 26 janvier 2028. Ces deux rendez-vous confirment le Zénith co
- mme scène incontournable du rap français à Toulouse. Les billets sont d
- isponibles sur Ticketmaster. Les amateurs de rap français ont ainsi deux 
- événements à anticiper à des horizons distincts.\n\nSource\: https://w
- ww.ticketmaster.fr/fr/manifestation/mc-solaar-billet/idmanif/676784/idsean
- ce/4445151
-URL:https://www.ticketmaster.fr/fr/manifestation/mc-solaar-billet/idmanif/6
- 76784/idseance/4445151?utm_source=ical&utm_medium=calendar&utm_campaign=to
- ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:34d885c7-5981-4c9e-ae92-ec3dea5454da@news.lavillerose.com
@@ -40281,6 +40305,23 @@ URL:https://www.ticketmaster.fr/fr/manifestation/clara-yse-billet/idmanif/6
  ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:1b32d899-1c60-444a-b4d4-33660a0b2a58@news.lavillerose.com
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:La Chorale fait son Show
+DESCRIPTION:Le Bascala accueille un grand concert choral mettant à l'honne
+ ur les plus grands airs de comédie musicale : West Side Story\, Grease\, 
+ Starmania\, Le Roi Lion\, Mamma Mia et bien d'autres. Pas moins de 200 cho
+ ristes — issus du collège des Ponts-Jumeaux et du lycée Pierre de Ferm
+ at — monteront sur scène aux côtés de 10 musiciens professionnels. L'
+ entrée se fait sur réservation uniquement\, avec placement libre et ouve
+ rture des portes à 20h. Un événement à ne pas manquer pour les amateur
+ s de comédies m\n\nSource\: https://www.toulouse-tourisme.com/agenda/la-c
+ horale-fait-son-show/
+URL:https://www.toulouse-tourisme.com/agenda/la-chorale-fait-son-show/?utm_
+ source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:ded77636-2ad2-4477-84f7-e440fca9aa8f@news.lavillerose.com
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270515
@@ -41354,6 +41395,22 @@ DESCRIPTION:La comédie musicale Le Roi Soleil sera jouée au Zénith Toulo
 URL:https://www.ticketmaster.fr/fr/manifestation/le-roi-soleil-billet/idman
  if/654853/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaign
  =toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:578b2b80-0b45-4a01-825b-a7d42e2dd96a@news.lavillerose.com
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Blandine Lehout
+DESCRIPTION:La comédienne Blandine Lehout se produit au Casino Barrière d
+ e Toulouse le 17 juin 2027 dans un spectacle de comédie. L'événement es
+ t référencé sur Ticketmaster dans la catégorie Arts & Théâtre — Co
+ médie. Peu de détails supplémentaires sont disponibles sur le contenu o
+ u la durée du spectacle. Les amateurs de one-woman show et d'humour sont 
+ les principaux concernés.\n\nSource\: https://www.ticketmaster.fr/fr/mani
+ festation/blandine-lehout-billet/idmanif/640286/idseance/4191402
+URL:https://www.ticketmaster.fr/fr/manifestation/blandine-lehout-billet/idm
+ anif/640286/idseance/4191402?utm_source=ical&utm_medium=calendar&utm_campa
+ ign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:1f3a9b23-564a-452d-be8c-ef6f2a9ce8a6@news.lavillerose.com
@@ -42570,6 +42627,23 @@ DESCRIPTION:Le spectacle « Forever »\, hommage musical à Michael Jackson
 URL:https://www.ticketmaster.fr/fr/manifestation/forever-tribute-to-michael
  -jackson-billet/idmanif/674979/idseance/4436375?utm_source=ical&utm_medium
  =calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:6c141f18-c50a-47ff-abb8-eaac5acfb3f9@news.lavillerose.com
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:MC Solaar 2028
+DESCRIPTION:Le rappeur MC Solaar se produira au Zénith Toulouse Métropole
+  le 26 janvier 2028\, dans le cadre de sa tournée MC Solaar 2028. Figure 
+ emblématique du hip-hop francophone\, l'artiste revient sur scène pour c
+ e qui s'annonce comme un événement majeur pour les amateurs du genre à 
+ Toulouse. Les billets sont disponibles via Ticketmaster. Les fans toulousa
+ ins ont ainsi largement le temps d'anticiper cet événement très attendu
+ .\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/mc-solaar-bille
+ t/idmanif/676784/idseance/4445151
+URL:https://www.ticketmaster.fr/fr/manifestation/mc-solaar-billet/idmanif/6
+ 76784/idseance/4445151?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:e45c0a13-dcfc-4a9f-8e80-df847aaa81ac@news.lavillerose.com
