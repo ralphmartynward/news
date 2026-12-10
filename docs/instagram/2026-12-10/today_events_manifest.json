@@ -1,0 +1,121 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:9be41d10-01a7-49bd-a2d9-802f852146db",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Salon des Créateurs & Artisans d'Art au MEETT : patronage UNESCO pour la 45e édition",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b09a6fdecc0fb3b110cb5de/hd/image.png?v=5",
+    "file": "cluster_9be41d10-01a7-49bd-a2d9-802f852146db_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:05ca7e33-1e4e-46a0-aafd-117b38dabeea",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les femmes de la mythologie prennent la parole au Fil à Plomb",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LES-FEMMES-DE-LA-MYTHOLOGIE-N-ONT-PAS-BONNE-PRESSE.jpg",
+    "file": "cluster_05ca7e33-1e4e-46a0-aafd-117b38dabeea_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:440a3571-3632-4112-8128-6632632c568e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Orphée et Eurydice au Théâtre Sorano : transes mythologiques",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ORPHEE-ET-EURYDICE-SORANO.jpg",
+    "file": "cluster_440a3571-3632-4112-8128-6632632c568e_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:59123154-45c1-47aa-9675-a1d96ebd6ebb",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Elsa & Serge Lopez en concert au Bijou le 10 décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ESLA---SERGE-LOPEZ.jpg",
+    "file": "cluster_59123154-45c1-47aa-9675-a1d96ebd6ebb_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:8ad6bb7f-7c7f-453c-8df5-41496a8c739a",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Mayer et Beethoven à la Halle aux Grains avec Tsujii",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/c69a2ff576ee47448e4d1ac87c781d7c.base_.image__0.webp?itok=FA_H2IMA",
+    "file": "cluster_8ad6bb7f-7c7f-453c-8df5-41496a8c739a_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:f69fa529-5409-4193-bee9-33b2129aac8f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Comédie piquante « Amour, Poils & Beauté » à la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/AMOUR-POILS---BEAUTE.jpg",
+    "file": "cluster_f69fa529-5409-4193-bee9-33b2129aac8f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a4757e16-bca6-449f-85ad-d56f8e91a5b5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Ave Tolosa : visite guidée de la Toulouse antique et du musée Saint-Raymond",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/VISITE-GUIDEE-AVE-TOLOSA.jpg",
+    "file": "cluster_a4757e16-bca6-449f-85ad-d56f8e91a5b5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2bfa381c-19c3-4a39-bd28-98e9c126dab5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Old School Funky Family en concert au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/OLD-SCHOOL-FUNKY-FAMILY.jpg",
+    "file": "cluster_2bfa381c-19c3-4a39-bd28-98e9c126dab5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:3d29f9cd-1035-482d-88dc-90cd0fdcc4b3",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Conférence géologie de la couleur à l'auditorium du Muséum",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/5a879998ac924db3b34cff46858be664.full_.image_.jpg.webp?itok=3PmPiiNo",
+    "file": "cluster_3d29f9cd-1035-482d-88dc-90cd0fdcc4b3_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:61c9dba4-7f6c-480a-986e-32d99c24663f",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Grand-Colossal Théâtre joue Batman vs Robespierre à l'ENAC",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/0105_batman_contre_robespierre_-_rouen_-_31_07_22__97___caroline_bazin_-scaled--1-.jpg?itok=B36ElOg8",
+    "file": "cluster_61c9dba4-7f6c-480a-986e-32d99c24663f_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  }
+]
