@@ -1,0 +1,83 @@
+{
+  "type": "weekend_carousel",
+  "saturday": "2026-12-12",
+  "sunday": "2026-12-13",
+  "slides": [
+    {
+      "file": "weekend_cover.jpg",
+      "type": "cover"
+    },
+    {
+      "file": "weekend_event_01.jpg",
+      "type": "event",
+      "cluster_id": "cluster:33031949-861e-4dc7-8fb2-ab9272c5205a",
+      "title": "Balade nocturne à vélo de Noël depuis la Basilique Saint-Sernin",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_02.jpg",
+      "type": "event",
+      "cluster_id": "cluster:37a245d9-5d1f-4135-ac75-107760557883",
+      "title": "Deux spectacles comiques à La Comédie de Toulouse",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_03.jpg",
+      "type": "event",
+      "cluster_id": "cluster:fae3d4d3-b63a-460e-96c8-549831131b42",
+      "title": "L'Orchestre H2O en concert à Cornebarrieu en décembre",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_04.jpg",
+      "type": "event",
+      "cluster_id": "cluster:06212142-b40d-4754-9f8f-b9956c7bf3b6",
+      "title": "Visite guidée du quartier des Minimes un dimanche",
+      "img_width": 860,
+      "img_height": 542
+    },
+    {
+      "file": "weekend_event_05.jpg",
+      "type": "event",
+      "cluster_id": "cluster:10ca0190-4e0b-44f2-a78c-ad13bd5712a3",
+      "title": "Xavier Constantine : spectacle de magie I.A. au Bascala de Bruguières",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_06.jpg",
+      "type": "event",
+      "cluster_id": "cluster:eb00bb17-459a-42a0-b789-b630241d5b0d",
+      "title": "Soirée contes, poésies et slams à la Maison de l'Occitanie",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_07.jpg",
+      "type": "event",
+      "cluster_id": "cluster:a96f98ef-b02f-454f-aaf9-0e8770ba5f3f",
+      "title": "Corrida de Noël : course et marche place de la Daurade",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_08.jpg",
+      "type": "event",
+      "cluster_id": "cluster:f5f01fd1-cf6e-41c1-8ee4-b04ff3845e16",
+      "title": "Le Chœur du Collegium chante Noël à l'église Saint-Vincent-de-Paul",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_09.jpg",
+      "type": "event",
+      "cluster_id": "cluster:190fcf95-8941-4f0f-af88-abf1d7c22bf9",
+      "title": "Le Noël de Patapon à la Comédie de la Roseraie",
+      "img_width": 810,
+      "img_height": 650
+    }
+  ]
+}

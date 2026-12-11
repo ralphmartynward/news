@@ -84,17 +84,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cluster:677a1adc-95d0-4cb4-bc55-17d57c50ba4d@news.lavillerose.com
 DTSTART;VALUE=DATE:20251210
-DTEND;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251215
 SUMMARY:Festival Humanophones
-DESCRIPTION:Le Festival Humanophones investit la MJC Pont-des-Demoiselles p
- our célébrer les 13 ans de la Compagnie des Humanophones\, fondée en 20
- 13 par Rémi Leclerc. Le principe : faire de la musique uniquement avec le
-  corps — voix\, mains\, pieds — sans aucun instrument. Jeudi 10 décem
- bre\, les portes ouvrent à 18h pour une soirée débutant par le quartet 
- féminin Récif (voix a cappella et percussions corporelles en français\,
-  créole et occitan)\, suivie de Corpus\, le spectacle phare joué plus de
-  250 fois dans le\n\nSource\: https://www.lessentiel.fr/newsletter/toulous
- e/2026-12-10#57900
+DESCRIPTION:Le Festival Humanophones investit la MJC Pont-des-Demoiselles d
+ u jeudi 10 décembre jusqu'à dimanche pour quatre jours de musique corpor
+ elle. Fondée en 2013 par Rémi Leclerc\, la Compagnie des Humanophones fa
+ it du corps le seul instrument — voix\, mains\, pieds — et a joué son
+  spectacle Corpus plus de 250 fois dans le monde. Au programme : trois soi
+ rées de concerts avec des créations comme Corpus\, Antropus\, Le Dilemme
+  du hérisson et Human'Orchestra\, des scènes ouvertes\, des jams\, et tr
+ ois journées d\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
+ 2026-12-10#57900
 URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-10#57900?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
@@ -1506,23 +1506,6 @@ URL:https://www.toulouscope.fr/2026/05/22/des-balades-architecturales-pour-
  explorer-gratuitement-des-batiments-et-les-grands-courants-architecturaux-
  qui-faconnent-toulouse-13379018.php?utm_source=ical&utm_medium=calendar&ut
  m_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster:31c49f70-edc2-4a15-a8d0-44e83ad220bc@news.lavillerose.com
-DTSTART;VALUE=DATE:20260530
-DTEND;VALUE=DATE:20260601
-SUMMARY:Plans Clutch Week-end
-DESCRIPTION:Clutch propose une sélection de sorties pour le week-end des 3
- 0 et 31 mai. Samedi\, la Fête de l'Huma 31 à Pechbonnieu mêle débats e
- t concerts dès 11h (gratuit pour les moins de 12 ans\, 15 € sinon)\, ta
- ndis que le Bikini accueille une soirée électro CTRL+F avec Himra\, Pich
- e et Dakeez à partir de 17h (29 €)\, et le Flashback Café propose une 
- nuit techno avec Chat Beat Records et Underground Alliance à 22h (5 €).
-  Dimanche\, la Halle de La Machine programme un concert classique avec Min
- o Malan et Sébas\n\nSource\: https://www.clutchmag.fr/evenements#2026-05-
- 28-samedi-30-mai
-URL:https://www.clutchmag.fr/evenements#2026-05-28-samedi-30-mai?utm_source
- =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:5b8ab674-14e0-40a9-b0fe-ae2d0eaf6b4f@news.lavillerose.com
@@ -20511,23 +20494,6 @@ URL:https://actu.fr/occitanie/toulouse_31555/a-la-decouverte-des-tresors-du
  gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:c3742950-c79b-459e-9321-c4761b3ad1ec@news.lavillerose.com
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Visite Contée
-DESCRIPTION:La Fondation Bemberg propose une visite contée spécialement c
- onçue pour les plus petits\, animée par la conteuse Michela Orio. Les en
- fants et leurs accompagnants explorent la Collection Bemberg de façon lud
- ique et poétique\, au fil de récits\, légendes et anecdotes liés aux 
- œuvres. Le parcours fait naître des personnages imaginaires — dragon\,
-  lion\, princesse\, roi — directement inspirés des tableaux et objets e
- xposés. Une sortie idéale pour initier les jeunes visiteurs à l'art dan
- s un cadre accessib\n\nSource\: https://www.toulouse-tourisme.com/agenda/v
- isite-contee/
-URL:https://www.toulouse-tourisme.com/agenda/visite-contee/?utm_source=ical
- &utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:23702c1c-aba5-49b0-a0a8-ad8717c35d2a@news.lavillerose.com
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
@@ -27858,25 +27824,6 @@ URL:https://www.toulouse-tourisme.com/agenda/le-prenom/?utm_source=ical&utm
  _medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:8814a3c4-138b-4039-be8e-92b1ab4fe5ff@news.lavillerose.com
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261224
-SUMMARY:Marchés et animations de Noël à Toulouse : trois rendez-vous
-DESCRIPTION:Toulouse accueille cet hiver plusieurs marchés de Noël aux fo
- rmats et lieux distincts. Le marché ESS « Les Allées Enchantées » inv
- estit les allées Jules Guesde pour sa 19e édition\, du 28 novembre au 23
-  décembre\, avec artisans\, produits du terroir\, nocturnes les vendredis
-  et samedis soirs et une guinguette d'hiver. Place Antonin Froidure\, une 
- animation de quartier est prévue le 16 décembre avec un spectacle de bul
- les de savon\, une mini ferme pédagogique\, la visite du père Noël et d
- es lectures de \n\nSource\: https://www.toulouse-tourisme.com/agenda/march
- e-de-noel-2/
-LOCATION:Allées Enchantées » investit les allées Jules Guesde\, Toulous
- e
-URL:https://www.toulouse-tourisme.com/agenda/marche-de-noel-2/?utm_source=i
- cal&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:e00c73cd-495e-47fa-b107-36d2ac9ec001@news.lavillerose.com
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
@@ -29617,20 +29564,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cluster:4187b5e6-6d6a-4725-b343-6377691d85fa@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261225
-SUMMARY:Décembre festif aux Halles de la Cartoucherie : marchés\, expos e
- t spectacles
-DESCRIPTION:Les Halles de la Cartoucherie proposent un mois de décembre ch
- argé avec plusieurs marchés\, animations et une exposition. Du 4 au 6 d
- écembre\, le Piou Piou Market investit La Cabane avec plus de 30 exposant
- s de vêtements vintage\, bijoux et décoration — entrée gratuite sur i
- nscription. Les week-ends suivants accueillent Cartoucirc (12-13 décembre
- ) puis le grand marché de Noël des Halles (19-20 décembre). En parallè
- le\, l'artiste toulousaine Stéphanie Ledoux expose ses portraits colorés
-  inspirés de s\n\nSource\: https://www.toulouscope.fr/2026/12/08/marches-
- de-noel-spectacles-exposition-les-halles-de-la-cartoucherie-sortent-le-gra
- nd-jeu-en-decembre-13684502.php
-LOCATION:Halles de la Cartoucherie proposent un mois de décembre\, Toulous
+DTEND;VALUE=DATE:20261231
+SUMMARY:Marchés de Noël et animations festives à Toulouse en décembre
+DESCRIPTION:Plusieurs marchés de Noël et animations festives animent Toul
+ ouse et sa métropole tout au long de décembre. Les Halles de la Cartouch
+ erie proposent un programme chargé : le Piou Piou Market (vêtements vint
+ age\, 30 exposants) les 4-6 décembre\, puis Cartoucirc les 12-13 décembr
+ e\, et le grand marché de Noël des Halles les 19-20 décembre\, accompag
+ nés d'une exposition de l'illustratrice toulousaine Stéphanie Ledoux du 
+ 4 au 24 décembre. Place Saint-Georges accueille un tout nouveau marché d
+ u 11 au 30 d\n\nSource\: https://www.toulouscope.fr/2026/12/08/marches-de-
+ noel-spectacles-exposition-les-halles-de-la-cartoucherie-sortent-le-grand-
+ jeu-en-decembre-13684502.php
+LOCATION:Halles de la Cartoucherie proposent un programme chargé\, Toulous
  e
 URL:https://www.toulouscope.fr/2026/12/08/marches-de-noel-spectacles-exposi
  tion-les-halles-de-la-cartoucherie-sortent-le-grand-jeu-en-decembre-136845
@@ -30408,6 +30354,24 @@ URL:https://www.toulouscope.fr/2026/12/09/a-toulouse-les-travaux-continuent
  rce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:31c49f70-edc2-4a15-a8d0-44e83ad220bc@news.lavillerose.com
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sélection de sorties musicales à Toulouse du 10 au 13 décembre
+DESCRIPTION:Du jeudi 10 au dimanche 13 décembre\, Toulouse propose une sé
+ rie de concerts et événements culturels variés dans plusieurs salles de
+  la ville. On y retrouve la release party d'Enotri (dream pop\, rock psych
+ édélique) chez Nuance Records\, la soirée électronique After Now avec 
+ Henrik Schwarz à La Cabane\, ou encore la fête des 20 ans de l'Ostal d'O
+ ccitania avec performances et musiques occitanes. Les styles couverts vont
+  du gnawa fusion à la house/techno en passant par le metal\, le dub\, le 
+ folk et la \n\nSource\: https://www.clutchmag.fr/evenements#2026-12-10-jeu
+ di-10-decembre-0
+LOCATION:salles de la ville\, Toulouse
+URL:https://www.clutchmag.fr/evenements#2026-12-10-jeudi-10-decembre-0?utm_
+ source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:05ca7e33-1e4e-46a0-aafd-117b38dabeea@news.lavillerose.com
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261213
@@ -30780,6 +30744,61 @@ URL:http://cdt31.tourinsoft.com/view.ashx?email=94e9895c-0c77-464b-a118-36c
  4d9eba7b3?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:85a1f923-1493-4059-ba3e-85e479849d2c@news.lavillerose.com
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20260106
+SUMMARY:Quinzaine du Japon – Musée Paul-Dupuy
+DESCRIPTION:Dans le cadre de la Quinzaine du Japon en Occitanie\, le musée
+  des Arts précieux Paul-Dupuy accueille une horloge japonaise Wadokei du 
+ XVIIIᵉ siècle\, une pièce rare prêtée par le musée Georges-Labit. L
+ 'exposition est visible jusqu'au 5 janvier. Des visites commentées de 30 
+ minutes permettent de comprendre ce système de mesure du temps particulie
+ r\, conçu pour s'adapter aux variations saisonnières. L'événement s'in
+ scrit dans une programmation culturelle régionale autour du Japon et s'ad
+ resse à un p\n\nSource\: https://newsletter.lessentiel.fr/ltlc/v1/XczyqzV
+ qDHkLi957Ul6fYNgbx/71cc8fa2341883463caebe98806c8455/31Zk5q86ZJPVE9C9_R2IYB
+ ycEqVcxAQwyQhkWaQCXk?st=1796965982
+URL:https://newsletter.lessentiel.fr/ltlc/v1/XczyqzVqDHkLi957Ul6fYNgbx/71cc
+ 8fa2341883463caebe98806c8455/31Zk5q86ZJPVE9C9_R2IYBycEqVcxAQwyQhkWaQCXk?st
+ =1796965982?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agen
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c406b1a6-03b1-4434-b825-9f3e7c669286@news.lavillerose.com
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20260104
+SUMMARY:Invisible
+DESCRIPTION:Jusqu'au 3 janvier\, l'église du Gesù (rue des Fleurs) accuei
+ lle « Invisible »\, un spectacle immersif de 40 minutes conçu pour les 
+ familles par La Maison Production. Le show suit Naora\, 17 ans\, et son co
+ mpagnon lumineux Nokxi à travers six mondes fantastiques inspirés de Miy
+ azaki et Final Fantasy\, portés sur scène par une comédienne. Le public
+  est invité à jouer un rôle actif en tant que « Veilleurs »\, et des 
+ lunettes 3D sont distribuées à certains moments pour révéler des élé
+ ments invisibles à l\n\nSource\: https://www.lessentiel.fr/newsletter/tou
+ louse/2026-12-11#58089
+LOCATION:rue des Fleurs) accueille « Invisible »\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-11#58089?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c92f944d-062b-4dad-8c71-40710cde7de8@news.lavillerose.com
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Marché Gourmand d'Occitanie
+DESCRIPTION:Le Marché Gourmand d'Occitanie revient au MEETT du 11 au 13 d
+ écembre pour trois jours de découvertes gastronomiques régionales. Apr
+ ès une première édition couronnée de succès avec 21 000 visiteurs\, l
+ 'événement rassemble cette fois 200 exposants\, tous titulaires d'une ap
+ pellation qualité. On y trouvera aussi bien les grands classiques des fê
+ tes que des producteurs plus insolites\, comme la Ferme du Rougeolle et se
+ s saveurs médiévales\, La Rouge d'Oc et ses jus de grenade\, ou encore H
+ idden Distiller\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
+ 2026-12-11#58087
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-11#58087?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:190fcf95-8941-4f0f-af88-abf1d7c22bf9@news.lavillerose.com
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
@@ -30811,6 +30830,24 @@ DESCRIPTION:Croquette est un spectacle jeunesse présenté au Théâtre des
  //www.toulouse-tourisme.com/agenda/croquette/
 URL:https://www.toulouse-tourisme.com/agenda/croquette/?utm_source=ical&utm
  _medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:8814a3c4-138b-4039-be8e-92b1ab4fe5ff@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Agenda du week-end à Toulouse : créations\, fêtes et découverte
+ s
+DESCRIPTION:La Toulouse Métropole propose un agenda chargé pour le week-e
+ nd des 12 et 13 décembre\, avec une sélection d'événements variés all
+ ant du salon de créateurs et artisans (jusqu'au 13 décembre\, 160 exposa
+ nts) au marché gourmand d'Occitanie. Les amateurs de cinéma peuvent prof
+ iter du festival Sequence court-métrage\, tandis que le festival Humanoph
+ ones invite à explorer le corps comme instrument jusqu'au 13 décembre. L
+ e samedi 12\, plusieurs concerts sont au programme : Echos & Merveilles (f
+ olk\, celtiq\n\nSource\: http://cdt31.tourinsoft.com/view.ashx?email=3ab89
+ 711-a897-4614-8555-384f4d8c35aa
+URL:http://cdt31.tourinsoft.com/view.ashx?email=3ab89711-a897-4614-8555-384
+ f4d8c35aa?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:dbe97284-59ff-42bb-9fa4-19a42592d3c2@news.lavillerose.com
@@ -31068,6 +31105,25 @@ DESCRIPTION:Le 12 décembre 2026\, une balade nocturne à vélo sur le thè
  /agenda/balade-nocturne-a-velo-noel/
 URL:https://www.toulouse-tourisme.com/agenda/balade-nocturne-a-velo-noel/?u
  tm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:51f32dff-5d12-461a-bc00-e4a4291d7e5a@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Agenda sportif du week-end à Toulouse : foot\, rugby\, boxe et hoc
+ key
+DESCRIPTION:Ce week-end est chargé en sport à Toulouse et ses environs\, 
+ avec plusieurs rendez-vous à ne pas manquer. En rugby Pro D2\, Colomiers 
+ reçoit Montauban vendredi soir au stade Michel-Bendichou\, cherchant à s
+ e relancer après une série difficile. En football féminin\, le TFC accu
+ eille le PSG samedi au Stadium dans le cadre de l'Arkema Première Ligue\,
+  un défi de taille pour les Violettes en lutte pour le maintien. Le Stade
+  Toulousain féminin\, leader de l'Élite 1\, reçoit le Stade Rochelais d
+ imanche\, tand\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/2
+ 026-12-11#58113
+LOCATION:stade Michel-Bendichou\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-11#58113?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:37a245d9-5d1f-4135-ac75-107760557883@news.lavillerose.com
@@ -32056,6 +32112,22 @@ URL:https://www.toulouse-tourisme.com/agenda/le-circuit-enigme/?utm_source=
  ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:c3742950-c79b-459e-9321-c4761b3ad1ec@news.lavillerose.com
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Visite contée
+DESCRIPTION:La Fondation Bemberg propose une visite contée destinée aux e
+ nfants\, animée par la conteuse Michela Orio. Les jeunes visiteurs parten
+ t à la découverte des collections du musée à travers des récits mêla
+ nt dragons\, lions\, princesses et rois. L'expérience se veut interactive
+  et poétique\, faisant appel aux sens\, à l'observation et à l'imaginai
+ re. Un rendez-vous idéal pour initier les enfants à l'art d'une manière
+  originale et engageante.\n\nSource\: https://www.toulouse-tourisme.com/ag
+ enda/visite-contee/
+URL:https://www.toulouse-tourisme.com/agenda/visite-contee/?utm_source=ical
+ &utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:a5bdc581-32de-46a1-a2c6-386e769365d1@news.lavillerose.com
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -32146,6 +32218,24 @@ URL:https://www.toulouse-tourisme.com/agenda/le-kalinka-fete-noel/?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:b34f4b4a-a8cb-43b6-8bf1-c49e651fa128@news.lavillerose.com
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261230
+SUMMARY:Mes Vacances au Musée
+DESCRIPTION:La Fondation Bemberg propose deux types d'animations pour les f
+ amilles durant les vacances de fin d'année. Du 24 au 27 décembre\, des p
+ uzzles\, coloriages et activités manuelles sont disponibles en accès lib
+ re\, sans réservation\, sur présentation d'un billet d'entrée. Le 29 d
+ écembre\, une visite guidée spécialement conçue pour les familles invi
+ te parents et enfants à partir à la recherche des animaux représentés 
+ dans les collections\, à travers jeux d'observation et activités ludique
+ s. Ces animations\n\nSource\: https://www.toulouse-tourisme.com/agenda/mes
+ -vacances-au-musee-activites-creatives-en-famille/
+URL:https://www.toulouse-tourisme.com/agenda/mes-vacances-au-musee-activite
+ s-creatives-en-famille/?utm_source=ical&utm_medium=calendar&utm_campaign=t
+ oulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:aeb9eed7-4f5d-419d-9d03-80f106d72bcd@news.lavillerose.com
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
@@ -32215,6 +32305,23 @@ DESCRIPTION:Le spectacle d'humour « Trop Parfaite » est programmé au Th
 URL:https://www.ticketmaster.fr/fr/manifestation/trop-parfaite-billet/idman
  if/664123/idseance/4363793?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:81d0cd47-f593-446c-bb44-ab18f54e5434@news.lavillerose.com
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Trio Reflecto
+DESCRIPTION:Le Trio Reflecto\, ensemble fondé il y a un an par trois ancie
+ ns élèves du CRR de Toulouse\, se produit à l'Église Saint-Pierre des 
+ Chartreux le 29 décembre 2026. Les trois musiciens — Sixtine Le Goff (a
+ lto)\, Adam Seczek (violon) et Noé Donadio (violoncelle) — poursuivent 
+ aujourd'hui leur formation dans de prestigieux établissements à Paris et
+  Genève. Au programme : des œuvres de Beethoven\, Purcell et Dohnányi\,
+  dans l'écrin acoustique d'une église toulousaine. Un rendez-vous à ne 
+ pas manquer pour \n\nSource\: https://www.toulouse-tourisme.com/agenda/tri
+ o-reflecto/
+URL:https://www.toulouse-tourisme.com/agenda/trio-reflecto/?utm_source=ical
+ &utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:780ec7b4-cee2-42ab-a7d6-ec5749c200ad@news.lavillerose.com
@@ -33440,6 +33547,25 @@ URL:https://www.ticketmaster.fr/fr/manifestation/patrice-ortega-billet/idma
  gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:f2614883-ce5a-4848-bb9c-0145a838d8b5@news.lavillerose.com
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Un Moment Délicieux
+DESCRIPTION:Le 3T d'À Côté\, salle de spectacle toulousaine\, programme 
+ deux pièces comiques début 2027. « Un Moment Délicieux » se joue troi
+ s soirs de suite les 14\, 15 et 16 janvier 2027\, offrant ainsi plusieurs 
+ créneaux pour voir ce spectacle. « Le Prénom »\, autre comédie au pro
+ gramme\, est à l'affiche le 20 février 2027. Les amateurs de théâtre c
+ omique à Toulouse ont donc rendez-vous avec deux productions distinctes s
+ ur cette même scène en début d'année.\n\nSource\: https://www.ticketma
+ ster.fr/fr/manifestation/un-moment-delicieux-billet/idmanif/681901/idseanc
+ e/4482634
+LOCATION:salle de spectacle toulousaine\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/un-moment-delicieux-billet
+ /idmanif/681901/idseance/4482634?utm_source=ical&utm_medium=calendar&utm_c
+ ampaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:12a0eb89-9146-404c-b516-7c2fe6f58ab0@news.lavillerose.com
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -33559,6 +33685,23 @@ DESCRIPTION:Le spectacle « 30 Impro en 60 minutes » propose un format ori
  nSource\: https://www.toulouse-tourisme.com/agenda/30-impro-en-60-minutes/
 URL:https://www.toulouse-tourisme.com/agenda/30-impro-en-60-minutes/?utm_so
  urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:03e5847c-9275-41c1-be41-85ea4d567c4e@news.lavillerose.com
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cinéma Japonais
+DESCRIPTION:Le Cinéma Jean Marais propose une après-midi dédiée au cin
+ éma japonais avec deux rendez-vous distincts. À 15h\, le Quintette à co
+ rdes Yama interprète les mélodies emblématiques des jeux vidéo\, des S
+ tudios Ghibli et des grands classiques du cinéma asiatique. À 16h30\, le
+  film d'animation culte de Miyazaki\, Le Château dans le ciel (Laputa)\, 
+ est projeté\, suivant l'aventure de Sheeta et Pazu à la recherche de l'
+ île légendaire flottante. Les deux événements sont à réserver sépar
+ ément\, le concert sur Fe\n\nSource\: https://www.toulouse-tourisme.com/a
+ genda/cinema-japonais/
+URL:https://www.toulouse-tourisme.com/agenda/cinema-japonais/?utm_source=ic
+ al&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:105cdfa9-a5ba-46cd-a72a-87d8ea659ca0@news.lavillerose.com
@@ -37496,25 +37639,6 @@ URL:https://www.ticketmaster.fr/fr/manifestation/collectif-la-liane-billet/
  mpaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:a18e0337-c1be-419d-8345-41503224414c@news.lavillerose.com
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:Ligne Aéroport
-DESCRIPTION:Tisséo a annoncé le 2 décembre 2026 que la future Ligne Aér
- oport entrera officiellement en service le samedi 13 mars 2027\, permettan
- t de rejoindre l'aéroport de Toulouse-Blagnac en environ 6 à 7 minutes d
- epuis la station Blagnac-Jean-Maga. Les nouvelles rames à livrée cuivré
- e — conçues pour être immédiatement reconnaissables — circulent dep
- uis le lundi 7 décembre en marche à blanc sur la ligne T1 existante\, af
- in de vérifier le matériel roulant en conditions réelles avant l'inaugu
- ration. À terme\,\n\nSource\: https://actu.fr/occitanie/toulouse_31555/av
- ec-ses-rames-cuivrees-la-ligne-aeroport-va-tres-vite-rentrer-en-service-a-
- toulouse-voici-quand_65131169.html
-URL:https://actu.fr/occitanie/toulouse_31555/avec-ses-rames-cuivrees-la-lig
- ne-aeroport-va-tres-vite-rentrer-en-service-a-toulouse-voici-quand_6513116
- 9.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:0bb3ea81-93a3-41e0-904b-fb9f5d945a9d@news.lavillerose.com
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
@@ -39815,6 +39939,40 @@ DESCRIPTION:Le comédien Coco Makmak se produira à La Comédie de Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/coco-makmak-billet/idmanif
  /675235/idseance/4437830?utm_source=ical&utm_medium=calendar&utm_campaign=
  toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:4314fa75-3959-4f23-aa2e-2e82645f871e@news.lavillerose.com
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:LÉMOFIL
+DESCRIPTION:LÉMOFIL se produit au Rex à Toulouse le 23 avril 2027\, dans 
+ le cadre d'une tournée qui accompagne la sortie de son premier album\, En
+ tre les anges et les chauves-souris\, paru le 29 janvier 2027. L'artiste a
+  déjà une trajectoire remarquable : tremplins vers Lollapalooza et le Z
+ énith de Paris\, premières parties de Feu! Chatterton et d'Asaf Avidan\,
+  et des salles comme Les Étoiles et La Maroquinerie remplies en tête d'a
+ ffiche. L'album explore le retour dans le village de son enfance\, sur les
+  traces d\n\nSource\: https://www.toulouse-tourisme.com/agenda/lemofil/
+URL:https://www.toulouse-tourisme.com/agenda/lemofil/?utm_source=ical&utm_m
+ edium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:f9af21c0-b781-4165-9363-4e27f162f873@news.lavillerose.com
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:LEMOFIL
+DESCRIPTION:L'artiste LEMOFIL se produira au Rex de Toulouse le 23 avril 20
+ 27 dans le cadre d'un concert hip-hop/rap. La salle emblématique du Rex a
+ ccueille cet événement musical dans l'une des salles de concert incontou
+ rnables de la ville. L'information provient d'une fiche Ticketmaster\, ce 
+ qui laisse peu de détails sur le programme ou le contexte artistique de l
+ 'artiste. Les amateurs de hip-hop et de rap toulousains sont les premiers 
+ concernés par cette date.\n\nSource\: https://www.ticketmaster.fr/fr/mani
+ festation/lemofil-billet/idmanif/681836/idseance/4482167
+LOCATION:salle emblématique du Rex accueille cet événement mu\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/lemofil-billet/idmanif/681
+ 836/idseance/4482167?utm_source=ical&utm_medium=calendar&utm_campaign=toul
+ ouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:b4a8d8bb-9cf7-4344-91d0-5d46bb9225c3@news.lavillerose.com

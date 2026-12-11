@@ -1,0 +1,198 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:9be41d10-01a7-49bd-a2d9-802f852146db",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Salon des Créateurs & Artisans d'Art au MEETT : patronage UNESCO pour la 45e édition",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b09a6fdecc0fb3b110cb5de/hd/image.png?v=5",
+    "file": "cluster_9be41d10-01a7-49bd-a2d9-802f852146db_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:05ca7e33-1e4e-46a0-aafd-117b38dabeea",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les femmes de la mythologie prennent la parole au Fil à Plomb",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LES-FEMMES-DE-LA-MYTHOLOGIE-N-ONT-PAS-BONNE-PRESSE.jpg",
+    "file": "cluster_05ca7e33-1e4e-46a0-aafd-117b38dabeea_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:440a3571-3632-4112-8128-6632632c568e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Orphée et Eurydice au Théâtre Sorano : transes mythologiques",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ORPHEE-ET-EURYDICE-SORANO.jpg",
+    "file": "cluster_440a3571-3632-4112-8128-6632632c568e_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2bfa381c-19c3-4a39-bd28-98e9c126dab5",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Old School Funky Family en concert au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/OLD-SCHOOL-FUNKY-FAMILY.jpg",
+    "file": "cluster_2bfa381c-19c3-4a39-bd28-98e9c126dab5_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:51db56cb-c361-4d5e-af1a-9c82ade32027",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« J'aime beaucoup ce que vous faites » au Café Théâtre Les 3T",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Design-sans-titre---2025-06-27T104339.570---copie.jpg",
+    "file": "cluster_51db56cb-c361-4d5e-af1a-9c82ade32027_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:e5832c62-1e78-489f-bef0-6e892b396ae2",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée « Sur les pas de Carlos Gardel » à Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/thumbnail-Solange-chante-a-l-oreille-de-Gardel-copie.jpg",
+    "file": "cluster_e5832c62-1e78-489f-bef0-6e892b396ae2_event_story.jpg",
+    "img_width": 860,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:0c2fa33c-4bb0-477d-8a74-dd2cc8ed7bb8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Onda Mix : Applause Show au Metronum avec Artem, Mabradaa et Lorkestra",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ONDA-MIX-2.jpg",
+    "file": "cluster_0c2fa33c-4bb0-477d-8a74-dd2cc8ed7bb8_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:80272936-2c46-48d9-a26a-d76458d70261",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "The Dire Straits Experience au Zénith de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/a/07f/0e54ac4a-6408-4beb-a62d-dbf4046a407f_SOURCE",
+    "file": "cluster_80272936-2c46-48d9-a26a-d76458d70261_event_story.jpg",
+    "img_width": 2100,
+    "img_height": 1399
+  },
+  {
+    "cluster_id": "cluster:e58e1d29-3d51-4532-acd5-3ddc4f50d3d8",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Fatals Picards en concert au Bikini en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/0d2/1201f713-3288-4790-854a-ae42895450d2_105931_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_e58e1d29-3d51-4532-acd5-3ddc4f50d3d8_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:419f02f6-2fe4-4162-9a8c-fe6f238e0c54",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Soirées Belle Époque au Couvent des Jacobins : bal et danses d'antan",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/BAGH-810x650px1.jpg",
+    "file": "cluster_419f02f6-2fe4-4162-9a8c-fe6f238e0c54_event_story.jpg",
+    "img_width": 3375,
+    "img_height": 2708
+  },
+  {
+    "cluster_id": "cluster:ba456641-db0b-4852-8395-86674c191319",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Esthesis en concert au Rex le 11 décembre 2026",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ESTHESIS.jpg",
+    "file": "cluster_ba456641-db0b-4852-8395-86674c191319_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:416f2eb8-10e3-4e3c-be98-83c9edb3f9bc",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Grand Hôtel, spectacle de comédie au 3T d'à Côté",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_416f2eb8-10e3-4e3c-be98-83c9edb3f9bc_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:0d343454-5af1-45d4-a575-c3ab5c599f6e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché de Noël d'Aucamville au Parc Les Jardins de l'Europe",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARCHE-DE-NOEL-AUCAMVILLE.jpg",
+    "file": "cluster_0d343454-5af1-45d4-a575-c3ab5c599f6e_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:fd62af9c-0e1c-4193-a3b6-f0e1c7864692",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Maison Cabos, quatre générations de pruneaux au Marché Gourmand d'Occitanie",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b008d5a108d007d6c03d74b/hd/image.png?v=10",
+    "file": "cluster_fd62af9c-0e1c-4193-a3b6-f0e1c7864692_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:f5c51208-7a01-4ad9-ab5a-901839588652",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "TRAXXx CirkVost : exploration acrobatique à La Grainerie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TRAXXX-GRAINERIE.jpg",
+    "file": "cluster_f5c51208-7a01-4ad9-ab5a-901839588652_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6086742c-dfcd-4199-92c5-19f33d58682e",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Festi'Couleurs célèbre les 70 ans des clubs UNESCO à Toulouse",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/image.webp?itok=eDXJwdl8",
+    "file": "cluster_6086742c-dfcd-4199-92c5-19f33d58682e_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:b5efe98a-3795-40c2-a7aa-5dd5b408405e",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Journée de la montagne au Refuge : tapas, éleveurs et documentaire",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/capture-d-ecran--le-2026-12-10-a-18.56.18.png?itok=Dln2FjPr",
+    "file": "cluster_b5efe98a-3795-40c2-a7aa-5dd5b408405e_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  }
+]
