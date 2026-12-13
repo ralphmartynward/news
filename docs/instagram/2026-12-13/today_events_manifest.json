@@ -1,0 +1,143 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:9be41d10-01a7-49bd-a2d9-802f852146db",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Salon des Créateurs & Artisans d'Art au MEETT : patronage UNESCO pour la 45e édition",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b09a6fdecc0fb3b110cb5de/hd/image.png?v=5",
+    "file": "cluster_9be41d10-01a7-49bd-a2d9-802f852146db_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:0d343454-5af1-45d4-a575-c3ab5c599f6e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché de Noël d'Aucamville au Parc Les Jardins de l'Europe",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARCHE-DE-NOEL-AUCAMVILLE.jpg",
+    "file": "cluster_0d343454-5af1-45d4-a575-c3ab5c599f6e_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:fd62af9c-0e1c-4193-a3b6-f0e1c7864692",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Maison Cabos, quatre générations de pruneaux au Marché Gourmand d'Occitanie",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b008d5a108d007d6c03d74b/hd/image.png?v=10",
+    "file": "cluster_fd62af9c-0e1c-4193-a3b6-f0e1c7864692_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  },
+  {
+    "cluster_id": "cluster:190fcf95-8941-4f0f-af88-abf1d7c22bf9",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Noël de Patapon à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-NOEL-DE-PATAPON.jpg",
+    "file": "cluster_190fcf95-8941-4f0f-af88-abf1d7c22bf9_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:c3f17ef8-9347-49f3-b572-47384ff81fff",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Deux concerts de Noël à Toulouse : Saint-Étienne et Saint-Nicolas",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-DE-NOEL-2.jpg",
+    "file": "cluster_c3f17ef8-9347-49f3-b572-47384ff81fff_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:37a245d9-5d1f-4135-ac75-107760557883",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Deux spectacles comiques à La Comédie de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_37a245d9-5d1f-4135-ac75-107760557883_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:fae3d4d3-b63a-460e-96c8-549831131b42",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Orchestre H2O en concert à Cornebarrieu en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_fae3d4d3-b63a-460e-96c8-549831131b42_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:06212142-b40d-4754-9f8f-b9956c7bf3b6",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée du quartier des Minimes un dimanche",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Visite-guidee-quartier-Minimes.jpg",
+    "file": "cluster_06212142-b40d-4754-9f8f-b9956c7bf3b6_event_story.jpg",
+    "img_width": 860,
+    "img_height": 542
+  },
+  {
+    "cluster_id": "cluster:10ca0190-4e0b-44f2-a78c-ad13bd5712a3",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Xavier Constantine : spectacle de magie I.A. au Bascala de Bruguières",
+    "image_url": "https://s1.ticketm.net/dam/c/049/f462b273-38a7-4d3d-b31a-af1b1e7c3049_105611_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_10ca0190-4e0b-44f2-a78c-ad13bd5712a3_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:eb00bb17-459a-42a0-b789-b630241d5b0d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Soirée contes, poésies et slams à la Maison de l'Occitanie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/festival-de-contes-toulouse.jpg",
+    "file": "cluster_eb00bb17-459a-42a0-b789-b630241d5b0d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a96f98ef-b02f-454f-aaf9-0e8770ba5f3f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Corrida de Noël : course et marche place de la Daurade",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/B--5000-m--12--copie.jpg",
+    "file": "cluster_a96f98ef-b02f-454f-aaf9-0e8770ba5f3f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:f5f01fd1-cf6e-41c1-8ee4-b04ff3845e16",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Chœur du Collegium chante Noël à l'église Saint-Vincent-de-Paul",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-DE-NOEL-9.jpg",
+    "file": "cluster_f5f01fd1-cf6e-41c1-8ee4-b04ff3845e16_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]

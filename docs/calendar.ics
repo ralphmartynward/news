@@ -101,6 +101,25 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-10#57901?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:3a4d1bc8-2491-43b8-ad4e-1b627edf9906@news.lavillerose.com
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:Marathon Seigneur des Anneaux
+DESCRIPTION:Le cinéma Véo Muret propose un marathon de la trilogie du Sei
+ gneur des Anneaux en version longue le 31 décembre\, à partir de 13h. Le
+ s trois films — La Communauté de l'Anneau\, Les Deux Tours et Le Retour
+  du Roi — se succèdent jusqu'à tard dans la nuit\, avec un quiz et des
+  lots à gagner entre les séances. Un « Pass Hobbit » à 40 euros (rés
+ ervable uniquement en ligne) inclut les trois projections ainsi que des co
+ llations salées et gourmandes pour tenir le coup. Les billets à l'unité
+  sont à 7\,50 €\, \n\nSource\: https://www.toulouscope.fr/2026/12/12/po
+ ur-le-reveillon-ce-cinema-organise-un-marathon-seigneur-des-anneaux-136939
+ 61.php
+URL:https://www.toulouscope.fr/2026/12/12/pour-le-reveillon-ce-cinema-organ
+ ise-un-marathon-seigneur-des-anneaux-13693961.php?utm_source=ical&utm_medi
+ um=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:2730fec0-39df-475d-a436-90541709ceb4@news.lavillerose.com
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
@@ -29585,7 +29604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cluster:44959be3-a06d-4fc8-8070-0fde5e1ed69c@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20261205
 SUMMARY:L'Art malgré tout
 DESCRIPTION:Le Musée Départemental de la Résistance et de la Déportatio
  n de Toulouse accueille l'exposition « L'Art malgré tout. 1936-1939\, fr
