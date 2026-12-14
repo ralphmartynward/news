@@ -1,0 +1,99 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:7ceac093-c557-41ad-82d3-689200b917f7",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Blindtest années 80 au Café Théâtre Les 3T",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/blindtest-des-3T.jpg",
+    "file": "cluster_7ceac093-c557-41ad-82d3-689200b917f7_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:54c57057-02c3-476e-8ed3-f89c0195ed0d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Florent Pagny en concert au Zénith de Toulouse, deux soirs",
+    "image_url": "https://s1.ticketm.net/dam/a/95b/61665760-6ee7-4f22-8b50-3add55d8295b_SOURCE",
+    "file": "cluster_54c57057-02c3-476e-8ed3-f89c0195ed0d_event_story.jpg",
+    "img_width": 2500,
+    "img_height": 3751
+  },
+  {
+    "cluster_id": "cluster:037b56f8-ed1f-43ab-9d5b-37bd269db254",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Dernière chance de visiter Layup – Mondes Parallèles à Terra Nova",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-10/09-10-26-layup-saison-6---elodie-pages.jpeg?itok=XN3SxA4A",
+    "file": "cluster_037b56f8-ed1f-43ab-9d5b-37bd269db254_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:52725728-fd73-45a0-b769-bf8705c110ef",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Blind Test années 80 au Grand Théâtre 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_52725728-fd73-45a0-b769-bf8705c110ef_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:05497062-e203-4579-bccd-a108266da32d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Danse pour la Jeunesse à l'Espace Roguet",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-DANSE-POUR-LA-JEUNESSE.jpg",
+    "file": "cluster_05497062-e203-4579-bccd-a108266da32d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:ca6440ac-2168-4c58-9f83-e924c4895e96",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Promenade musicale autour de Jean Ferrat au Centre Culturel des Minimes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/PROMENA-MUSICALE-MINIMES.jpg",
+    "file": "cluster_ca6440ac-2168-4c58-9f83-e924c4895e96_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:0437126a-d3ce-4cb8-8b59-1976ee248dfb",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Des chiens anti-stress à la résidence Maryse-Bastié pour les étudiants",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/adobestock_341735545--1-.jpeg?itok=GdMY9WEA",
+    "file": "cluster_0437126a-d3ce-4cb8-8b59-1976ee248dfb_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:bf5066b9-e75c-49e7-9ba4-dd04fdeca164",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Chamayou et Hannigan réunis à la Halle aux Grains pour un concert Ravel-Gershwin",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/adobestock_214658340--1-.jpeg?itok=SII7vJSb",
+    "file": "cluster_bf5066b9-e75c-49e7-9ba4-dd04fdeca164_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  }
+]
