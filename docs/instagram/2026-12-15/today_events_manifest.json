@@ -1,0 +1,88 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:54c57057-02c3-476e-8ed3-f89c0195ed0d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Florent Pagny en concert au Zénith de Toulouse, deux soirs",
+    "image_url": "https://s1.ticketm.net/dam/a/95b/61665760-6ee7-4f22-8b50-3add55d8295b_SOURCE",
+    "file": "cluster_54c57057-02c3-476e-8ed3-f89c0195ed0d_event_story.jpg",
+    "img_width": 2500,
+    "img_height": 3751
+  },
+  {
+    "cluster_id": "cluster:1cd915e3-c581-4275-9919-b08db67d1d67",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "La Rêveuse joue « Le Concert champêtre » à l'église Saint-Jérôme",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/photo-2026-12-14-19-50-15.jpg?h=b05a6541&itok=Vy30_39e",
+    "file": "cluster_1cd915e3-c581-4275-9919-b08db67d1d67_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Chute de Camus au Théâtre du Pont Neuf",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-CHUTE-SORANO.jpg",
+    "file": "cluster_e3cfba9a-8ba3-4df4-9bc6-382c73b7283f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2c8ed925-2ef0-4dde-b23a-1aa5e346daa0",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Tout doit disparaître : spectacle intime au Théâtre Garonne",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TOUT-DOIT-DISPARAITRE-THEATRE-GARONNE.jpg",
+    "file": "cluster_2c8ed925-2ef0-4dde-b23a-1aa5e346daa0_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:02a9efb4-6c2b-43d0-8d04-f17dbabff638",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Secret(s) Medical en spectacle au Casino Barrière de Toulouse",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_02a9efb4-6c2b-43d0-8d04-f17dbabff638_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:d7b1922b-e289-43a6-86e5-8c9bbc6beb1e",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Atelier participatif sur l'eau et le changement climatique à Toulouse",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/adobestock_2152772235.jpeg?itok=UQcOJd_m",
+    "file": "cluster_d7b1922b-e289-43a6-86e5-8c9bbc6beb1e_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:eb542fdc-dc53-4bce-977b-58aebb24eee3",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Soirée consommation responsable au RoseLab ce mardi",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/soiree_404_-_roselab-2-37e83.jpg?itok=PpvTvaA6",
+    "file": "cluster_eb542fdc-dc53-4bce-977b-58aebb24eee3_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]

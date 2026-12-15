@@ -82,23 +82,6 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-01#56981?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:677a1adc-95d0-4cb4-bc55-17d57c50ba4d@news.lavillerose.com
-DTSTART;VALUE=DATE:20251210
-DTEND;VALUE=DATE:20251211
-SUMMARY:Festival Humanophones
-DESCRIPTION:Le Festival Humanophones investit la MJC Pont-des-Demoiselles d
- u jeudi 10 décembre jusqu'à dimanche pour quatre jours de musique corpor
- elle. Fondée en 2013 par Rémi Leclerc\, la Compagnie des Humanophones fa
- it du corps le seul instrument — voix\, mains\, pieds — et a joué son
-  spectacle Corpus plus de 250 fois dans le monde. Au programme : trois soi
- rées de concerts avec des créations comme Corpus\, Antropus\, Le Dilemme
-  du hérisson et Human'Orchestra\, des scènes ouvertes\, des jams\, et tr
- ois journées d\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
- 2026-12-10#57900
-URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-10#57900?utm_sour
- ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:40f2afba-d987-497b-a986-9e98f13c476c@news.lavillerose.com
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
@@ -31443,22 +31426,45 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-14#58217?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:1cd915e3-c581-4275-9919-b08db67d1d67@news.lavillerose.com
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Ensemble La Rêveuse
-DESCRIPTION:L'Ensemble La Rêveuse se produit à l'Auditorium Saint-Pierre-
- des-Cuisines le 15 décembre 2026 dans le cadre des Arts Renaissants. Le p
- rogramme explore l'univers pastoral du XVIIIe siècle à travers des œuvr
- es de Rameau\, Couperin et Boismortier\, qui célébraient la nature et le
- s bergers amoureux dans leur musique. Des instruments populaires de l'épo
- que\, comme la vielle à roue et la musette\, seront mis à l'honneur. Ce 
- concert s'adresse aux amateurs de musique ancienne et baroque en quête d'
- un progra\n\nSource\: https://www.toulouse-tourisme.com/agenda/ensemble-la
- -reveuse-les-arts-renaissants/
-URL:https://www.toulouse-tourisme.com/agenda/ensemble-la-reveuse-les-arts-r
- enaissants/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agen
- da
+UID:cluster:845253d0-8e7b-43d2-85fa-cfeec904ea15@news.lavillerose.com
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:La fresque des Halles de la Cartoucherie en lice pour un prix natio
+ nal
+DESCRIPTION:La fresque murale "Geometric Landscape"\, installée depuis 202
+ 4 sur les façades des Halles de la Cartoucherie\, est présélectionnée 
+ parmi cinq œuvres pour le Prix du public "1 immeuble\, 1 œuvre 2027"\, l
+ ancé par le ministère de la Culture. Cette création de 41 mètres de lo
+ ng sur près de 10 mètres de haut est signée par deux artistes : Speedy 
+ Graphito\, pionnier du street art français\, et Lady-M\, venue de l'archi
+ tecture intérieure et de la scénographie. Il s'agit de leur première œ
+ uvre réalisée en co\n\nSource\: https://www.toulouscope.fr/2026/12/14/ce
+ tte-fresque-des-halles-de-la-cartoucherie-est-en-lice-pour-un-prix-nationa
+ l-13694060.php
+LOCATION:allée depuis 2024 sur les façades des Halles de la C\, Toulouse
+URL:https://www.toulouscope.fr/2026/12/14/cette-fresque-des-halles-de-la-ca
+ rtoucherie-est-en-lice-pour-un-prix-national-13694060.php?utm_source=ical&
+ utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:bedbd333-fd29-4968-a8f4-c6a05c8c356e@news.lavillerose.com
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261230
+SUMMARY:Ligne POLT Toulouse-Paris à l'arrêt jusqu'au 29 décembre
+DESCRIPTION:Suite au déraillement d'une rame Oxygène lors d'un essai sans
+  voyageurs entre Montauban et Cahors le 10 décembre\, la partie sud de la
+  ligne POLT est totalement interrompue. La SNCF\, qui avait initialement p
+ révu une reprise le 14 décembre\, a repoussé la date au mardi 29 décem
+ bre au matin\, soit 15 jours supplémentaires sans trains à Matabiau. Les
+  équipes sont sur place pour réparer les installations endommagées\, et
+  des suppressions sont prévues sur les trains encore en circulation dans 
+ le secteur.\n\nSource\: https://actu.fr/occitanie/toulouse_31555/mauvaise-
+ nouvelle-pour-les-fetes-de-noel-jusqu-a-quand-cette-ligne-de-train-entre-t
+ oulouse-et-paris-est-a-l-arret_65176557.html
+URL:https://actu.fr/occitanie/toulouse_31555/mauvaise-nouvelle-pour-les-fet
+ es-de-noel-jusqu-a-quand-cette-ligne-de-train-entre-toulouse-et-paris-est-
+ a-l-arret_65176557.html?utm_source=ical&utm_medium=calendar&utm_campaign=t
+ oulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f@news.lavillerose.com
@@ -31509,6 +31515,23 @@ DESCRIPTION:Le spectacle comique Secret(s) Medical sera joué au Casino Bar
 URL:https://www.ticketmaster.fr/fr/manifestation/secret-s-medical-billet/id
  manif/643408/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campa
  ign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:afdc72f3-9da5-4116-95fe-94d0ae31514e@news.lavillerose.com
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270101
+SUMMARY:Mardis de l'art – Médiathèque Cabanis
+DESCRIPTION:La peintre muraliste toulousaine Miadana Randriamorasata est in
+ vitée ce soir à la médiathèque José-Cabanis pour un Mardi de l'art\, 
+ de 18h à 19h au 3e étage. Elle y présentera son parcours et échangera 
+ directement avec le public dans un format de rencontre informelle\, loin d
+ u vernissage classique. Son exposition au pôle Arts\, visible jusqu'à fi
+ n décembre\, présente six tirages grand format de fresques réalisées 
+ à travers le monde\, accompagnés de ses croquis et outils. Native de Tou
+ louse\, elle a ab\n\nSource\: https://www.lessentiel.fr/newsletter/toulous
+ e/2026-12-15#58368
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-15#58368?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:7c6b8ef3-1504-4e11-927a-2872a7de3922@news.lavillerose.com
@@ -32536,6 +32559,23 @@ LOCATION:salle de spectacle toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/un-putain-de-conte-de-fee-
  billet/idmanif/664148/idtier/18864121?utm_source=ical&utm_medium=calendar&
  utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:89cac5ea-30f3-478e-90e1-1adc0c0f142c@news.lavillerose.com
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Les Femmes ont toujours raison
+DESCRIPTION:Le spectacle comique « Les Femmes ont toujours raison » sera 
+ joué au Grand Théâtre 3T à Toulouse le 30 décembre 2026. Il s'agit d'
+ une comédie théâtrale\, genre populaire pour les sorties en fin d'anné
+ e. L'événement est référencé sur Ticketmaster\, ce qui laisse suppose
+ r que la billetterie est ouverte en ligne. Les amateurs de comédie et de 
+ théâtre à Toulouse auront l'occasion de terminer l'année 2026 en riant
+ .\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/les-femmes-ont-
+ toujours-raison-billet/idmanif/664161/idseance/4364047
+URL:https://www.ticketmaster.fr/fr/manifestation/les-femmes-ont-toujours-ra
+ ison-billet/idmanif/664161/idseance/4364047?utm_source=ical&utm_medium=cal
+ endar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a7b5d286-dea6-4fe5-8d33-0b6aab24c24d@news.lavillerose.com
@@ -35697,6 +35737,25 @@ URL:https://www.toulouse-tourisme.com/agenda/la-ville-a-velo/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:650aa533-c476-4954-b578-a32582614495@news.lavillerose.com
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Joséphine Baker – Le Musical
+DESCRIPTION:Le spectacle musical consacré à Joséphine Baker sera présen
+ té au Casino Barrière de Toulouse le 17 février 2027. Ce musical de th
+ éâtre retrace la vie de l'icône franco-américaine\, chanteuse\, danseu
+ se et résistante. L'événement s'inscrit dans la catégorie Arts & Thé
+ âtre et se tient dans une salle de spectacle déjà bien connue des Toulo
+ usains. Les amateurs de comédies musicales et d'histoire culturelle sont 
+ particulièrement visés par cette programmation.\n\nSource\: https://www.
+ ticketmaster.fr/fr/manifestation/josephine-baker-le-musical-billet/idmanif
+ /682207/idseance/4483885
+LOCATION:salle de\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/josephine-baker-le-musical
+ -billet/idmanif/682207/idseance/4483885?utm_source=ical&utm_medium=calenda
+ r&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:2262c34d-da56-4e11-b44b-6f1ad4ba1d07@news.lavillerose.com
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
@@ -37140,6 +37199,42 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-02#57082?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:7c458032-d025-4c26-8c4d-e9d31cea7c69@news.lavillerose.com
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Clément Corbiat
+DESCRIPTION:Le comique Clément Corbiat se produit à La Petite Comédie de
+  Toulouse pour deux représentations consécutives\, les 5 et 6 mars 2027.
+  Le spectacle est classé dans la catégorie Arts & Théâtre — Comédie
+ . Ces deux dates constituent une mini-résidence dans cette salle toulousa
+ ine dédiée aux one-man-shows et spectacles d'humour. Les amateurs de com
+ édie stand-up ont ainsi deux occasions de découvrir ou retrouver cet art
+ iste.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/clement-cor
+ biat-billet/idmanif/682011/idseance/4483025
+LOCATION:salle toulousaine dédiée aux one-man-shows\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/clement-corbiat-billet/idm
+ anif/682011/idseance/4483025?utm_source=ical&utm_medium=calendar&utm_campa
+ ign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:82dc5334-6eb7-4211-ae54-d93bd7e2a68b@news.lavillerose.com
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Laurent Voulzy
+DESCRIPTION:Laurent Voulzy se produira au Casino Barrière de Toulouse le 5
+  mars 2027 dans le cadre d'un concert de chanson française. L'artiste\, f
+ igure emblématique de la variété et de la pop française\, est connu po
+ ur des titres comme « Rockollection » ou « Belle-Île-en-Mer ». Le Cas
+ ino Barrière constitue une salle de spectacle à taille humaine\, propice
+  aux concerts intimistes. L'événement s'adresse aux amateurs de chanson 
+ française et aux fans de longue date de l'artiste.\n\nSource\: https://ww
+ w.ticketmaster.fr/fr/manifestation/laurent-voulzy-billet/idmanif/674814/id
+ seance/4434663
+URL:https://www.ticketmaster.fr/fr/manifestation/laurent-voulzy-billet/idma
+ nif/674814/idseance/4434663?utm_source=ical&utm_medium=calendar&utm_campai
+ gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:c9e22315-dd77-4a76-bd73-f9e4e7ba4f6e@news.lavillerose.com
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
@@ -37674,6 +37769,22 @@ DESCRIPTION:La comédienne Yoanna Sallese se produit à La Petite Comédie
 URL:https://www.ticketmaster.fr/fr/manifestation/yoanna-sallese-billet/idma
  nif/677527/idseance/4452154?utm_source=ical&utm_medium=calendar&utm_campai
  gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e56e6336-45c7-4a0c-bac0-e2406fb89028@news.lavillerose.com
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:ZAEF
+DESCRIPTION:L'humoriste ZAEF se produit à La Petite Comédie de Toulouse s
+ ur deux soirs consécutifs\, les 12 et 13 mars 2027. Le spectacle est clas
+ sé dans la catégorie Arts & Théâtre / Comédie. Deux représentations 
+ sont proposées\, offrant ainsi aux Toulousains deux occasions de voir le 
+ show. Les billets sont disponibles via Ticketmaster.\n\nSource\: https://w
+ ww.ticketmaster.fr/fr/manifestation/zaef-billet/idmanif/682010/idseance/44
+ 83023
+URL:https://www.ticketmaster.fr/fr/manifestation/zaef-billet/idmanif/682010
+ /idseance/4483023?utm_source=ical&utm_medium=calendar&utm_campaign=toulous
+ e-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:52bb99f6-ea9e-4719-b592-24da13dfcddb@news.lavillerose.com
@@ -38489,6 +38600,26 @@ LOCATION:Halle aux Grains de Toulouse le 20 mars 2027 dans le\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/daoud-billet/idmanif/67641
  1/idseance/4443901?utm_source=ical&utm_medium=calendar&utm_campaign=toulou
  se-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:cb1f0807-fdb2-4cfd-9390-45fef042eae5@news.lavillerose.com
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Funérailles en scène
+DESCRIPTION:L'association La Neuvième planète lance « Funérailles en sc
+ ène »\, un concours décrit comme « joyeux\, léger et créatif » dans
+  lequel des équipes de toute la France sont invitées à concevoir une c
+ érémonie de funérailles fictive idéale. Les participants peuvent imagi
+ ner leurs propres obsèques\, celles d'un personnage inventé\, l'enterrem
+ ent d'un projet professionnel ou même du climat — aucune expérience de
+  comédien n'est requise. C'est une première en France pour ce type de co
+ ncours. Les inscriptions\n\nSource\: https://actu.fr/occitanie/toulouse_31
+ 555/on-peut-etre-joyeux-et-parler-de-la-mort-un-concours-de-funerailles-la
+ nce-a-toulouse-une-premiere-en-france_65158008.html
+URL:https://actu.fr/occitanie/toulouse_31555/on-peut-etre-joyeux-et-parler-
+ de-la-mort-un-concours-de-funerailles-lance-a-toulouse-une-premiere-en-fra
+ nce_65158008.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulous
+ e-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:0e71157e-76fc-4ab5-9299-41116178ff36@news.lavillerose.com
@@ -41830,6 +41961,26 @@ URL:https://www.ticketmaster.fr/fr/manifestation/sophie-loustalot-en-famill
  ar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:0d6dfa56-fc4c-4699-8193-f8c05f01161a@news.lavillerose.com
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270614
+SUMMARY:Rio Loco – Noctiluca
+DESCRIPTION:Le festival Rio Loco\, dont la 32e édition se tiendra du 9 au 
+ 13 juin 2027 sous le nom « Noctiluca »\, annonce une hausse significativ
+ e de ses tarifs à la journée. Le billet journalier passera de 15 à 21 e
+ uros\, et le tarif réduit de 10-12 à 18 euros\, soit des augmentations d
+ e l'ordre de 40 à 50 %. Les organisateurs invoquent le coût croissant de
+ s artistes et l'inflation générale pour justifier ces ajustements. L'opp
+ osition municipale\, par la voix de Salah Amokrane (Demain Toulouse)\, s'e
+ st insurgée\n\nSource\: https://actu.fr/occitanie/toulouse_31555/cout-des
+ -artistes-et-inflation-vers-une-grosse-hausse-des-tarifs-du-festival-rio-l
+ oco-des-2027-a-toulouse_65152155.html
+URL:https://actu.fr/occitanie/toulouse_31555/cout-des-artistes-et-inflation
+ -vers-une-grosse-hausse-des-tarifs-du-festival-rio-loco-des-2027-a-toulous
+ e_65152155.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-
+ agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:20119f00-884f-4e9a-b199-2ec45d440dc8@news.lavillerose.com
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
@@ -42058,6 +42209,23 @@ URL:https://www.toulouse-tourisme.com/agenda/les-aventures-doctave-et-melo-
  use-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:eac5a9d7-71c0-4c65-af2f-6e35c452560c@news.lavillerose.com
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Beth Hart
+DESCRIPTION:La chanteuse américaine Beth Hart\, figure incontournable du b
+ lues et du rock\, se produira au Zénith Toulouse Métropole le 28 juin 20
+ 27. Connue pour sa voix puissante et ses performances scéniques intenses\
+ , elle attire un public fidèle à travers toute l'Europe. Ce concert s'in
+ scrit dans une tournée internationale et représente une rare occasion de
+  la voir sur scène à Toulouse. Les amateurs de blues et de rock soul son
+ t particulièrement concernés.\n\nSource\: https://www.ticketmaster.fr/fr
+ /manifestation/beth-hart-billet/idmanif/682165/idseance/4483719
+URL:https://www.ticketmaster.fr/fr/manifestation/beth-hart-billet/idmanif/6
+ 82165/idseance/4483719?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:2c10226e-acc7-440b-8ce1-c1d8cceb9b0e@news.lavillerose.com
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270712
@@ -42225,6 +42393,24 @@ URL:https://www.ticketmaster.fr/fr/manifestation/vincent-seroussi-en-appare
  ndar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:14f07d97-2c4f-4f8a-87d0-0257b81ce3d4@news.lavillerose.com
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Hexagone MMA Winamax
+DESCRIPTION:Un événement de MMA (arts martiaux mixtes) organisé sous la 
+ bannière Hexagone MMA Winamax est programmé au Zénith Toulouse Métropo
+ le le 24 septembre 2027. Ce type de soirée de combat réunit des combatta
+ nts professionnels dans plusieurs catégories de poids\, devant un public 
+ en salle. Le Zénith\, l'une des plus grandes salles de spectacle de Toulo
+ use\, accueille régulièrement des événements sportifs de grande enverg
+ ure. Les amateurs de MMA et de sports de combat de la région sont le publ
+ ic cible de \n\nSource\: https://www.ticketmaster.fr/fr/manifestation/hexa
+ gone-mma-winamax-billet/idmanif/682452/idseance/4485830
+URL:https://www.ticketmaster.fr/fr/manifestation/hexagone-mma-winamax-bille
+ t/idmanif/682452/idseance/4485830?utm_source=ical&utm_medium=calendar&utm_
+ campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:0c888255-161f-4d08-9199-cc08db0fe5cb@news.lavillerose.com
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
@@ -42329,6 +42515,24 @@ LOCATION:salle de spectacle établie\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/sergio-cortes-billet/idman
  if/673082/idseance/4425647?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:16ff3529-b21f-4c1f-b726-184cca9ca9f9@news.lavillerose.com
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Theodora
+DESCRIPTION:L'artiste Theodora se produira au Zénith Toulouse Métropole l
+ e 14 octobre 2027 dans le cadre d'un concert hip-hop/rap. Le Zénith\, gra
+ nde salle de spectacle toulousaine\, accueillera cet événement musical. 
+ Les amateurs de hip-hop et de rap toulousains sont directement concernés 
+ par cette date. Aucune information complémentaire sur les billets ou les 
+ premières parties n'est disponible dans la source.\n\nSource\: https://ww
+ w.ticketmaster.fr/fr/manifestation/theodora-billet/idmanif/681815/idseance
+ /4482032
+LOCATION:salle de spectacle toulousaine\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/theodora-billet/idmanif/68
+ 1815/idseance/4482032?utm_source=ical&utm_medium=calendar&utm_campaign=tou
+ louse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:a547d27c-ca22-4c7c-895a-7e62fcdff969@news.lavillerose.com
@@ -42496,6 +42700,23 @@ LOCATION:Halle aux Grains de Toulouse le 30 octobre 2027\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/jesse-billet/idmanif/67576
  1/idseance/4440686?utm_source=ical&utm_medium=calendar&utm_campaign=toulou
  se-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:b8c2d45a-5a8d-4db7-ba7a-3e75aa496722@news.lavillerose.com
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271101
+SUMMARY:La Traviata
+DESCRIPTION:L'opéra de Verdi La Traviata sera représenté au Casino Barri
+ ère de Toulouse les 30 et 31 octobre 2027. Cet ouvrage lyrique classique\
+ , l'un des plus célèbres du répertoire\, s'invite ainsi dans un lieu de
+  spectacle atypique pour deux soirées consécutives. Les deux sources Tic
+ ketmaster correspondent à des dates distinctes mais au même lieu et pour
+  le même spectacle. Les amateurs d'opéra et de musique classique à Toul
+ ouse sont directement concernés.\n\nSource\: https://www.ticketmaster.fr/
+ fr/manifestation/la-traviata-billet/idmanif/682253/idseance/4484985
+URL:https://www.ticketmaster.fr/fr/manifestation/la-traviata-billet/idmanif
+ /682253/idseance/4484985?utm_source=ical&utm_medium=calendar&utm_campaign=
+ toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:d37484ec-722d-42fc-815a-57964a94ef4b@news.lavillerose.com
@@ -43024,6 +43245,24 @@ URL:https://actu.fr/occitanie/toulouse_31555/une-annonce-difficile-et-qui-m
  -attriste-beaucoup-pourquoi-gims-reporte-son-concert-au-zenith-de-toulouse
  -en-2027_64979367.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
  ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:21aaf3a0-8500-4be8-8760-ba6d5da67921@news.lavillerose.com
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Ronisia
+DESCRIPTION:La chanteuse Ronisia se produira au Bikini\, à Ramonville-Sain
+ t-Agne\, le 14 décembre 2027. L'événement est classé dans la catégori
+ e R&B. Le Bikini est l'une des salles de concert incontournables de l'aggl
+ omération toulousaine\, réputée pour sa programmation variée. Les amat
+ eurs de R&B et de pop urbaine seront donc à leur place pour cette soirée
+ .\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/ronisia-billet/
+ idmanif/682527/idseance/4486147
+LOCATION:salles de concert incontournables de l'agglomération tou\, Toulou
+ se
+URL:https://www.ticketmaster.fr/fr/manifestation/ronisia-billet/idmanif/682
+ 527/idseance/4486147?utm_source=ical&utm_medium=calendar&utm_campaign=toul
+ ouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:4a144999-56c3-4636-b73c-ebf1864950e5@news.lavillerose.com
@@ -43567,6 +43806,22 @@ LOCATION:salle de spectacle du Casino Barrière\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/david-castello-lopes-bille
  t/idmanif/681601/idseance/4480002?utm_source=ical&utm_medium=calendar&utm_
  campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:798b043c-610a-4cfc-9d90-a73dbaa1e464@news.lavillerose.com
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Guillaume Guisset
+DESCRIPTION:Le comédien Guillaume Guisset se produira au Casino Barrière 
+ de Toulouse le 1er juin 2028. Le spectacle est classé dans la catégorie 
+ Arts & Théâtre / Comédie\, ce qui laisse supposer un one-man-show ou sp
+ ectacle humoristique. Les billets sont disponibles via Ticketmaster. Les a
+ mateurs de comédie toulousains ont ainsi rendez-vous dans cette salle de 
+ spectacle emblématique.\n\nSource\: https://www.ticketmaster.fr/fr/manife
+ station/guillaume-guisset-billet/idmanif/682415/idseance/4485652
+URL:https://www.ticketmaster.fr/fr/manifestation/guillaume-guisset-billet/i
+ dmanif/682415/idseance/4485652?utm_source=ical&utm_medium=calendar&utm_cam
+ paign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:693fc4c2-8434-4ee1-bacd-a9e8663f09d8@news.lavillerose.com
