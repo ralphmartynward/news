@@ -19065,23 +19065,6 @@ URL:https://www.toulouse-tourisme.com/agenda/joyeuse-jungle/?utm_source=ica
  l&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:e65508a6-811d-4491-8f15-731ecb209bb7@news.lavillerose.com
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20270104
-SUMMARY:Exposition Saint-Exupéry – L'Envol des Pionniers
-DESCRIPTION:Il y a cent ans\, le 14 octobre 1926\, Antoine de Saint-Exupér
- y était embauché par Didier Daurat sur le terrain d'aviation de Toulouse
- -Montaudran\, marquant le début d'une aventure qui allait nourrir toute s
- on œuvre littéraire. Pour célébrer cet anniversaire\, le musée L'Envo
- l des Pionniers ouvre une exposition éphémère du 17 octobre 2026 au 3 j
- anvier 2027. Elle s'articule autour de trois moments clés : l'embauche\, 
- l'expérience à l'Aéropostale\, et les rencontres avec des pilotes comme
-  Henri Guillaum\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
- 2026-10-14#52877
-URL:https://www.lessentiel.fr/newsletter/toulouse/2026-10-14#52877?utm_sour
- ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:2aa493e5-e7a4-4926-80e5-b072bfa68ec8@news.lavillerose.com
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
@@ -28131,23 +28114,6 @@ URL:https://www.toulouse-tourisme.com/agenda/concert-el-maquis-docu-sonore-
  ijatz/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:eedcf250-398d-4818-9710-d2900f63c903@news.lavillerose.com
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Croisière de Noël
-DESCRIPTION:Les Bateaux Toulousains proposent une croisière de Noël famil
- iale de 40 minutes sur le Canal du Midi\, au départ du Port Saint-Sauveur
- \, les 28 et 29 novembre 2026. À bord d'une gabare décorée aux couleurs
-  de Noël\, les familles retrouvent le Père Noël en personne\, accompagn
- é de musiques festives et d'un livret de jeux pour les enfants. Chaque en
- fant reçoit un sachet surprise remis directement par le Père Noël\, et 
- les poussettes sont acceptées à bord (pliées). La réservation est obli
- gatoire \; le ba\n\nSource\: https://www.toulouse-tourisme.com/agenda/croi
- siere-de-noel/
-URL:https://www.toulouse-tourisme.com/agenda/croisiere-de-noel/?utm_source=
- ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:8328a770-c0c1-4def-b618-87e39b0ad311@news.lavillerose.com
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
@@ -31200,6 +31166,27 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-11#58113?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:3ef22390-b631-42b8-bcea-f4e6d6793522@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270101
+SUMMARY:Chalet d'Ernest
+DESCRIPTION:Le Club House du Stade Toulousain s'est transformé en chalet d
+ e montagne éphémère depuis le 1er décembre et jusqu'au 31 décembre\, 
+ sous le nom « Chalet d'Ernest ». Le concept\, imaginé par les équipes 
+ de restauration du club\, vise à occuper en hiver un espace habituellemen
+ t réservé à l'été\, dans un secteur où les offres de restauration é
+ phémère hivernale sont rares à Toulouse. La décoration montagnarde —
+  sapins\, guirlandes\, nappes à carreaux — a été réalisée par Jenni
+ fer Cros\, ancienne joueuse et \n\nSource\: https://actu.fr/occitanie/toul
+ ouse_31555/tartiflette-geante-et-desserts-xxl-on-a-teste-le-chalet-dernest
+ -le-restaurant-ephemere-du-stade-toulousain_65167911.html
+LOCATION:Stade Toulousain s'est transformé en chalet de monta\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/tartiflette-geante-et-desserts
+ -xxl-on-a-teste-le-chalet-dernest-le-restaurant-ephemere-du-stade-toulousa
+ in_65167911.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse
+ -agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:37a245d9-5d1f-4135-ac75-107760557883@news.lavillerose.com
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -31534,6 +31521,26 @@ URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-15#58368?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:dd04eabe-8f70-4e75-9a4a-3e01ccb97d64@news.lavillerose.com
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Hollande à Toulouse pour l'hommage à Jospin\, évoque 2027
+DESCRIPTION:Une cérémonie d'hommage départementale en mémoire de l'anci
+ en Premier ministre Lionel Jospin\, décédé le 22 mars 2026\, s'est tenu
+ e ce mardi 15 décembre à l'Hôtel du Département à Toulouse. Organisé
+ e par le Conseil départemental de Haute-Garonne\, elle a réuni notamment
+  le président Sébastien Vincini\, le maire Jean-Luc Moudenc et l'ancien 
+ président François Hollande. En marge de la cérémonie\, Hollande a ét
+ é interrogé sur la présidentielle 2027 et a déclaré qu'il était « t
+ rop tôt pour se prononcer »\n\nSource\: https://actu.fr/occitanie/toulou
+ se_31555/il-n-a-jamais-ete-facile-de-diriger-les-socialistes-a-toulouse-fr
+ ancois-hollande-rend-hommage-a-lionel-jospin_65184449.html
+URL:https://actu.fr/occitanie/toulouse_31555/il-n-a-jamais-ete-facile-de-di
+ riger-les-socialistes-a-toulouse-francois-hollande-rend-hommage-a-lionel-j
+ ospin_65184449.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulo
+ use-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:7c6b8ef3-1504-4e11-927a-2872a7de3922@news.lavillerose.com
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -31616,6 +31623,23 @@ DESCRIPTION:La Chapelle de la Grave accueille une visite guidée thématiqu
  -peste-et-les-remedes/
 URL:https://www.toulouse-tourisme.com/agenda/la-peste-et-les-remedes/?utm_s
  ource=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e65508a6-811d-4491-8f15-731ecb209bb7@news.lavillerose.com
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270104
+SUMMARY:Exposition Saint-Exupéry – L'Envol des Pionniers
+DESCRIPTION:Une exposition à L'Envol des Pionniers retrace les débuts tou
+ lousains d'Antoine de Saint-Exupéry\, à l'occasion du centenaire de son 
+ recrutement par les Lignes Aériennes Latécoère. C'est le 14 octobre 192
+ 6 que le jeune aviateur de 26 ans rencontre Didier Daurat à Montaudran\, 
+ grâce à la recommandation d'un ancien professeur\, avec un carnet de vol
+  jugé bien mince. Avant de piloter\, il est envoyé aux ateliers mécaniq
+ ues pour comprendre les machines — une pratique révélatrice de la rigu
+ eur de l'époqu\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
+ 2026-12-16#58503
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-16#58503?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:756bc308-b075-4604-af23-289e309717bb@news.lavillerose.com
@@ -32160,6 +32184,43 @@ DESCRIPTION:L'Envol des Pionniers accueille la 3ᵉ édition de son Noël t
  -noel-de-lenvol-des-pionniers/
 URL:https://www.toulouse-tourisme.com/agenda/le-noel-de-lenvol-des-pionnier
  s/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:100aafe1-988f-432c-9d81-73afd5052d6d@news.lavillerose.com
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:US Castanet – Olympique de Marseille
+DESCRIPTION:L'US Castanet\, club local évoluant en National 2\, accueille 
+ l'Olympique de Marseille dans le cadre de la Coupe de France\, le 20 déce
+ mbre à 14h45 au Stadium de Toulouse. C'est un véritable choc des catégo
+ ries pour ce club castanéen qui rêvait de cette affiche dès le tirage a
+ u sort. Les billets sont disponibles en ligne via la billetterie du TFC\, 
+ et une vente en présentiel est prévue le 16 décembre de 14h à 16h à l
+ a salle du Lac. Un match à fort enjeu symbolique pour les joueurs locaux 
+ face à un c\n\nSource\: https://www.toulouse-tourisme.com/agenda/coupe-de
+ -france-de-football-us-castanet-olympique-de-marseille/
+LOCATION:Stadium de Toulouse\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/coupe-de-france-de-football-us
+ -castanet-olympique-de-marseille/?utm_source=ical&utm_medium=calendar&utm_
+ campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c324136a-f668-40d3-9ffa-e0ff0961e1f7@news.lavillerose.com
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Brocante de Noël
+DESCRIPTION:Une brocante de Noël spéciale se tient le 20 décembre sur le
+ s Allées François Verdier\, avec 35 marchands professionnels proposant o
+ bjets rares et curiosités pour tous les budgets. L'événement est pensé
+  comme une occasion idéale pour dénicher des cadeaux originaux à glisse
+ r sous le sapin. Au programme : visite du Père Noël\, vin chaud\, chocol
+ ats offerts aux enfants\, et un food truck avec plats chauds et huîtres (
+ sur réservation). L'ambiance se veut conviviale et festive\, sur une jour
+ née unique.\n\nSource\: https://www.toulouse-tourisme.com/agenda/brocante
+ -de-noel/
+LOCATION:Allées François Verdier\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/brocante-de-noel/?utm_source=i
+ cal&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:0ad406be-3937-493d-ab0d-f9ac95011184@news.lavillerose.com
@@ -33485,6 +33546,21 @@ URL:https://www.toulouse-tourisme.com/agenda/toulouse-secrete-ou-la-ville-m
  ndar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:cf48fd13-1499-49ab-bf74-3a4cfc2061bc@news.lavillerose.com
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Pierre Diot
+DESCRIPTION:Le comédien Pierre Diot se produit à La Comédie de Toulouse 
+ le 9 janvier 2027. Le spectacle est classé dans la catégorie Arts & Thé
+ âtre / Comédie. La source (Ticketmaster) propose la billetterie en ligne
+  pour cet événement. Les amateurs de comédie toulousains peuvent d'ores
+  et déjà réserver leurs places.\n\nSource\: https://www.ticketmaster.fr
+ /fr/manifestation/pierre-diot-billet/idmanif/682578/idseance/4486247
+URL:https://www.ticketmaster.fr/fr/manifestation/pierre-diot-billet/idmanif
+ /682578/idseance/4486247?utm_source=ical&utm_medium=calendar&utm_campaign=
+ toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:89685ad6-8fb4-4e2f-80b9-7b59dc71e048@news.lavillerose.com
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -33533,6 +33609,26 @@ DESCRIPTION:La violoniste toulousaine Manon Galy\, « révélation » aux V
  ique-a-vienne/
 URL:https://www.toulouse-tourisme.com/agenda/musique-a-vienne/?utm_source=i
  cal&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c9aa61c4-acdb-4114-a738-62206661cb93@news.lavillerose.com
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270127
+SUMMARY:Les bibliothèques de Toulouse ferment deux semaines pour migration
+  informatique
+DESCRIPTION:Les 21 bibliothèques du réseau de lecture publique de Toulous
+ e fermeront leurs portes du lundi 11 au mardi 26 janvier 2027\, soit envir
+ on deux semaines. Cette fermeture est motivée par la migration vers un no
+ uveau logiciel documentaire et le lancement de MaBM\, le catalogue numéri
+ que unifié de Toulouse Métropole. Pendant cette période\, aucun prêt n
+ i retour de document ne sera possible\, y compris dans les boîtes de reto
+ ur extérieures. Seule la bibliothèque d'étude et du patrimoine restera 
+ ouverte\, \n\nSource\: https://actu.fr/occitanie/toulouse_31555/les-biblio
+ theques-de-toulouse-vont-bientot-fermer-voici-pendant-combien-de-temps-et-
+ pourquoi_65177154.html
+URL:https://actu.fr/occitanie/toulouse_31555/les-bibliotheques-de-toulouse-
+ vont-bientot-fermer-voici-pendant-combien-de-temps-et-pourquoi_65177154.ht
+ ml?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:21683f25-1153-4bff-9f83-dd11b782662e@news.lavillerose.com
@@ -33884,6 +33980,24 @@ DESCRIPTION:Le Cinéma Jean Marais propose une après-midi dédiée au cin
  genda/cinema-japonais/
 URL:https://www.toulouse-tourisme.com/agenda/cinema-japonais/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e7443b72-0021-4edf-937c-e79362c5743c@news.lavillerose.com
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ABY
+DESCRIPTION:Le spectacle ABY est programmé à La Petite Comédie de Toulou
+ se\, salle dédiée aux arts de la scène et à la comédie. La représent
+ ation est catégorisée dans le registre Arts & Théâtre – Comédie. L'
+ information provient d'une fiche Ticketmaster\, ce qui laisse peu de déta
+ ils sur le contenu précis du spectacle ou l'identité de l'artiste. Les a
+ mateurs de comédie toulousains ont rendez-vous le 16 janvier 2027 dans ce
+ tte salle incontournable du centre-ville.\n\nSource\: https://www.ticketma
+ ster.fr/fr/manifestation/aby-billet/idmanif/682574/idseance/4486243
+LOCATION:salle dédiée aux arts de la scène\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/aby-billet/idmanif/682574/
+ idseance/4486243?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse
+ -agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:105cdfa9-a5ba-46cd-a72a-87d8ea659ca0@news.lavillerose.com
@@ -37787,6 +37901,24 @@ URL:https://www.ticketmaster.fr/fr/manifestation/zaef-billet/idmanif/682010
  e-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:d5beb061-85fd-4896-a1b2-d21d05c32a3d@news.lavillerose.com
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Marie Bo – Marie B?
+DESCRIPTION:La comédienne Marie Bo se produit à La Comédie de Toulouse a
+ vec son spectacle intitulé « Marie B? ». L'événement s'inscrit dans l
+ a programmation arts et comédie de la salle toulousaine. L'information pr
+ ovient uniquement de la billetterie Ticketmaster\, ce qui limite les déta
+ ils disponibles sur le contenu du show. Les amateurs de comédie stand-up 
+ ou de one-woman-show pourront réserver leurs places via la plateforme.\n\
+ nSource\: https://www.ticketmaster.fr/fr/manifestation/marie-bo-billet/idm
+ anif/682577/idseance/4486246
+LOCATION:salle toulousaine\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/marie-bo-billet/idmanif/68
+ 2577/idseance/4486246?utm_source=ical&utm_medium=calendar&utm_campaign=tou
+ louse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:52bb99f6-ea9e-4719-b592-24da13dfcddb@news.lavillerose.com
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
@@ -38550,6 +38682,25 @@ LOCATION:salle de spectacle toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/antho-imitateur-billet/idm
  anif/681733/idseance/4481467?utm_source=ical&utm_medium=calendar&utm_campa
  ign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:14dc2314-3328-4898-b48a-14c80cd9dbc7@news.lavillerose.com
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Pink City Orchestra – Les Étoiles du Cinéma
+DESCRIPTION:Le Pink City Orchestra propose une soirée dédiée aux plus gr
+ andes bandes originales du cinéma\, à la salle Bascala. Au programme : J
+ ames Bond\, Star Wars\, The Mask\, Charlie Chaplin\, un medley Tarantino e
+ t bien d'autres morceaux légendaires\, dans des arrangements inédits. Le
+  spectacle est présenté sous forme de soirée contée\, retraçant l'his
+ toire du cinéma à travers des pièces dansées\, jouées et chantées. L
+ 'événement s'adresse aussi bien aux cinéphiles et mélomanes qu'aux nos
+ talgiques ou simples cu\n\nSource\: https://www.toulouse-tourisme.com/agen
+ da/pink-city-orchestra-les-etoiles-du-cinema/
+LOCATION:salle Bascala\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/pink-city-orchestra-les-etoile
+ s-du-cinema/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-age
+ nda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:cfec8acf-e4b3-4cbb-a5a9-5288d096af70@news.lavillerose.com
@@ -39342,6 +39493,24 @@ URL:https://www.toulouse-tourisme.com/agenda/beethoven-le-bicentenaire-2/?u
  tm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:bca90998-5a55-4e88-ba69-2c97b79c9f42@news.lavillerose.com
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Cycle Délicat
+DESCRIPTION:La comédienne Jenny Letellier présente son spectacle « Cycle
+  Délicat » au théâtre 3T D'À Côté à Toulouse\, sur deux représent
+ ations consécutives les 30 et 31 mars 2027. Les deux sources Ticketmaster
+  listent des dates distinctes mais identiques pour le lieu et le type de s
+ pectacle (Arts & Théâtre — Théâtre)\, suggérant deux soirées sépa
+ rées plutôt qu'un événement continu. Aucune information supplémentair
+ e sur le contenu du spectacle ni sur les tarifs n'est disponible dans les 
+ extraits fournis. Les \n\nSource\: https://www.ticketmaster.fr/fr/manifest
+ ation/jenny-letellier-cycle-delicat-billet/idmanif/682379/idseance/4485321
+URL:https://www.ticketmaster.fr/fr/manifestation/jenny-letellier-cycle-deli
+ cat-billet/idmanif/682379/idseance/4485321?utm_source=ical&utm_medium=cale
+ ndar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:911d0585-06d4-45b2-bad2-e9bd83c813f1@news.lavillerose.com
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
@@ -39621,6 +39790,26 @@ URL:https://www.ticketmaster.fr/fr/manifestation/the-odds-billet/idmanif/68
  louse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:5e763383-0c91-4e2e-9308-ffe5f4a7fba0@news.lavillerose.com
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:MaMA Music Academy
+DESCRIPTION:Le MaMA Music Academy\, déclinaison pédagogique du célèbre 
+ MaMA Music & Connexion parisien\, se tiendra pour la première fois hors d
+ e Paris à Toulouse\, au Metronum de Borderouge\, les 7\, 8 et 9 avril 202
+ 7. Cet événement international est dédié aux étudiants et néoprofess
+ ionnels souhaitant faire carrière dans l'industrie musicale. Au programme
+  : conférences\, ateliers et rencontres avec des acteurs de la filière (
+ droit\, ingénierie\, commerce\, communication\, audiovisuel\, sciences hu
+ maines)\, ainsi que d\n\nSource\: https://actu.fr/occitanie/toulouse_31555
+ /le-mama-music-academy-debarque-a-toulouse-cet-evenement-international-va-
+ attirer-plusieurs-milliers-de-personnes_65161907.html
+URL:https://actu.fr/occitanie/toulouse_31555/le-mama-music-academy-debarque
+ -a-toulouse-cet-evenement-international-va-attirer-plusieurs-milliers-de-p
+ ersonnes_65161907.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:27410f42-0552-44a1-9364-1e8f7a62a5de@news.lavillerose.com
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
@@ -39723,6 +39912,24 @@ LOCATION:Halle aux Grains de Toulouse le 10 avril 2027 dans l\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/yanns-billet/idmanif/67578
  2/idseance/4440784?utm_source=ical&utm_medium=calendar&utm_campaign=toulou
  se-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:cf6e4dce-9d27-4efe-93f5-480af099a0f9@news.lavillerose.com
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:ADO PHARAON
+DESCRIPTION:Le spectacle comique ADO PHARAON est programmé à La Comédie 
+ de Toulouse le 10 avril 2027. Il s'agit d'un show de type Arts & Théâtre
+  – Comédie\, disponible à la billetterie via Ticketmaster. Les amateur
+ s de comédie toulousains ont ainsi rendez-vous dans cette salle dédiée 
+ à l'humour. Les informations disponibles restent succinctes : aucun déta
+ il sur la durée\, le prix ou les artistes impliqués n'est fourni dans la
+  source.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/ado-phar
+ aon-billet/idmanif/682575/idseance/4486244
+LOCATION:salle dédiée\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/ado-pharaon-billet/idmanif
+ /682575/idseance/4486244?utm_source=ical&utm_medium=calendar&utm_campaign=
+ toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:86f564bc-59dc-454a-8091-b66c74c95d3f@news.lavillerose.com
@@ -42082,6 +42289,23 @@ URL:https://www.toulouse-tourisme.com/agenda/medea/?utm_source=ical&utm_med
  ium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:c545d837-5feb-48e5-8c05-843c2156c9bb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Erick Baert The Voice
+DESCRIPTION:Erick Baert\, candidat révélé par l'émission The Voice\, se
+  produit sur la scène du Grand Théâtre 3T à Toulouse. Le spectacle est
+  catégorisé Arts & Théâtre\, suggérant une performance scénique alli
+ ant chant et mise en scène. L'événement est prévu pour le 18 juin 2027
+ . Les amateurs de The Voice et de performances live auront l'occasion de d
+ écouvrir l'artiste dans un cadre théâtral.\n\nSource\: https://www.tick
+ etmaster.fr/fr/manifestation/erick-baert-the-voice-s-performe-billet/idman
+ if/682268/idseance/4485000
+URL:https://www.ticketmaster.fr/fr/manifestation/erick-baert-the-voice-s-pe
+ rforme-billet/idmanif/682268/idseance/4485000?utm_source=ical&utm_medium=c
+ alendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:d2e202f4-ba95-4427-b8e5-e8b9e748b69b@news.lavillerose.com
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
@@ -42663,6 +42887,23 @@ DESCRIPTION:La comédienne Sofia Belabbes se produira au Casino Barrière d
 LOCATION:salle de spectacle reconnue\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/sofia-belabbes-billet/idma
  nif/667449/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaig
+ n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c59b59fe-54f5-468f-8abd-9900b566e0bd@news.lavillerose.com
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Bon Entendeur
+DESCRIPTION:Le duo électronique français Bon Entendeur se produira au Bik
+ ini\, à Ramonville-Saint-Agne\, le 28 octobre 2027. Connus pour leurs mix
+ es mêlant samples de chanson française et électronique\, ils attirent u
+ n public large\, des amateurs de musique dance aux nostalgiques de la vari
+ été. Le Bikini est l'une des salles de référence de la scène musicale
+  toulousaine. Une seule source disponible\, sans détails supplémentaires
+  sur les horaires ou la billetterie.\n\nSource\: https://www.ticketmaster.
+ fr/fr/manifestation/bon-entendeur-billet/idmanif/673193/idseance/4425821
+URL:https://www.ticketmaster.fr/fr/manifestation/bon-entendeur-billet/idman
+ if/673193/idseance/4425821?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
@@ -43576,6 +43817,24 @@ DESCRIPTION:Le spectacle de comédie URBAIN est programmé au Casino Barri
 LOCATION:salle de spectacle du Casino Barrière\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/urbain-billet/idmanif/6773
  10/idseance/4451192?utm_source=ical&utm_medium=calendar&utm_campaign=toulo
+ use-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:d75cbb4c-9ed0-41a2-89d2-bd9d28ce26d6@news.lavillerose.com
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:Booder
+DESCRIPTION:Le comédien Booder se produira au Zénith Toulouse Métropole 
+ le 3 mars 2028. Humoriste reconnu du paysage comique français\, il invest
+ ira l'une des plus grandes salles de spectacle de Toulouse pour un show de
+  stand-up. L'événement s'inscrit dans la catégorie Arts & Théâtre / C
+ omédie\, ce qui laisse présager un spectacle solo. Les amateurs d'humour
+  toulousains peuvent d'ores et déjà prévoir cette date dans leur agenda
+ .\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/booder-billet/i
+ dmanif/682602/idseance/4486332
+LOCATION:salles de spectacle de Toulouse\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/booder-billet/idmanif/6826
+ 02/idseance/4486332?utm_source=ical&utm_medium=calendar&utm_campaign=toulo
  use-agenda
 END:VEVENT
 BEGIN:VEVENT

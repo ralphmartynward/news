@@ -1,0 +1,143 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Chute de Camus au Théâtre du Pont Neuf",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-CHUTE-SORANO.jpg",
+    "file": "cluster_e3cfba9a-8ba3-4df4-9bc6-382c73b7283f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2c8ed925-2ef0-4dde-b23a-1aa5e346daa0",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Tout doit disparaître : spectacle intime au Théâtre Garonne",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TOUT-DOIT-DISPARAITRE-THEATRE-GARONNE.jpg",
+    "file": "cluster_2c8ed925-2ef0-4dde-b23a-1aa5e346daa0_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:7c6b8ef3-1504-4e11-927a-2872a7de3922",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée de La Boule au CEMES à Rangueil",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/La-boule-du-CEMES.jpg",
+    "file": "cluster_7c6b8ef3-1504-4e11-927a-2872a7de3922_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:35664701-a931-4f9d-9f2b-9a2dd375e517",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "MARASME, comédie absurde du collectif La Cabale au Théâtre Sorano",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARASME-SORANO.jpg",
+    "file": "cluster_35664701-a931-4f9d-9f2b-9a2dd375e517_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:1c6dd90b-26b8-4452-8437-4016832d1a58",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Feu! Chatterton en concert au Zénith de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_1c6dd90b-26b8-4452-8437-4016832d1a58_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:9279c21f-83d2-4aa5-a7ef-867254cba672",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Hugues Lavigne en spectacle au Grand Théâtre 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_9279c21f-83d2-4aa5-a7ef-867254cba672_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:60129b43-0fca-433e-b688-b1b34894995e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« La Peste et les Remèdes » : visite historique à la Chapelle de la Grave",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LAG---La-peste-et-ses-remedes---Alexandre-Ollier-42-3.jpg",
+    "file": "cluster_60129b43-0fca-433e-b688-b1b34894995e_event_story.jpg",
+    "img_width": 813,
+    "img_height": 652
+  },
+  {
+    "cluster_id": "cluster:eedcf250-398d-4818-9710-d2900f63c903",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Croisière de Noël en gabare chauffée sur le canal du Midi",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/adobestock_1768144931.jpeg?itok=piHkMJr0",
+    "file": "cluster_eedcf250-398d-4818-9710-d2900f63c903_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:756bc308-b075-4604-af23-289e309717bb",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Al'Khena en concert au Taquin : musiques des Balkans et microtonalité",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/AL-KHENA.jpg",
+    "file": "cluster_756bc308-b075-4604-af23-289e309717bb_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2e56eb6c-0dd7-4aca-b8e3-f4626bf0393a",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Fête de la citrouille au Relais Nature de Blagnac",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/adobestock_229228930.jpeg?itok=6zw4mFNL",
+    "file": "cluster_2e56eb6c-0dd7-4aca-b8e3-f4626bf0393a_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:1cf1677a-9867-431f-be58-b7412e31ce6a",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Deux spectacles de Noël pour enfants à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-COFFRE-MAGIQUE-DE-NOEL.jpg",
+    "file": "cluster_1cf1677a-9867-431f-be58-b7412e31ce6a_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:c771fd2b-025b-432b-bed2-9c49d496c731",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Noël d'Astérion à la Halle de la Machine : magie hivernale",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/P1380412ok--credit-Pauline-David-HDLM-copie.jpg",
+    "file": "cluster_c771fd2b-025b-432b-bed2-9c49d496c731_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
