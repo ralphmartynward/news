@@ -1,0 +1,165 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Chute de Camus au Théâtre du Pont Neuf",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-CHUTE-SORANO.jpg",
+    "file": "cluster_e3cfba9a-8ba3-4df4-9bc6-382c73b7283f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:2c8ed925-2ef0-4dde-b23a-1aa5e346daa0",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Tout doit disparaître : spectacle intime au Théâtre Garonne",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TOUT-DOIT-DISPARAITRE-THEATRE-GARONNE.jpg",
+    "file": "cluster_2c8ed925-2ef0-4dde-b23a-1aa5e346daa0_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:35664701-a931-4f9d-9f2b-9a2dd375e517",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "MARASME, comédie absurde du collectif La Cabale au Théâtre Sorano",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARASME-SORANO.jpg",
+    "file": "cluster_35664701-a931-4f9d-9f2b-9a2dd375e517_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:47ac656c-aae0-4f8f-8fd3-53118ba7f28c",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Bertrand Chamayou retrouve la Halle aux Grains avec l'Orchestre du Capitole",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/adobestock_214658340--2---1-.jpeg?itok=wiioR-XP",
+    "file": "cluster_47ac656c-aae0-4f8f-8fd3-53118ba7f28c_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:5a9b63db-05bc-43b7-848d-c36086743c66",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Romances Givrées au Théâtre Le Fil à Plomb pour les fêtes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-SEMAINE-DU-GRAND-I-ALLEZ-RACONTE-2.jpg",
+    "file": "cluster_5a9b63db-05bc-43b7-848d-c36086743c66_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:7bedac50-f157-4fc5-85b5-2a5f861d6928",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Comédie de Noël « Sous le Sapin… les Emmerdes » à la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/SOUS-LE-SAPIN-LES-EMMERDES.jpg",
+    "file": "cluster_7bedac50-f157-4fc5-85b5-2a5f861d6928_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:e9fa034e-dc29-4fbb-add9-2c77265971ce",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Feu aux Poudres au Théâtre du Pavé le 17 décembre",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-FEU-AUX-POUDRES.jpg",
+    "file": "cluster_e9fa034e-dc29-4fbb-add9-2c77265971ce_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:27a6bec8-67e9-415f-98d6-f4e51b51aade",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle comique « Toulousain : Le Best Of ! » au Studio 55",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TOULOUSAIN-LE-BEST-OF.jpg",
+    "file": "cluster_27a6bec8-67e9-415f-98d6-f4e51b51aade_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:dbed2b54-4164-4488-b32b-997f98973c01",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Cantadas du COMDT : chanter ensemble en occitan chaque mois",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CANTADA-4.jpg",
+    "file": "cluster_dbed2b54-4164-4488-b32b-997f98973c01_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:bfd2d084-e514-4066-acf2-6f43980dd5c9",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Lo Triò en concert au Taquin : cordes et influences méditerranéennes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TAQUIN.jpg",
+    "file": "cluster_bfd2d084-e514-4066-acf2-6f43980dd5c9_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:521c6503-36c2-411e-a248-3a5f77fb9b49",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Moustache au Grand Théâtre 3T : spectacle comique",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_521c6503-36c2-411e-a248-3a5f77fb9b49_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:0accea84-065c-43a9-80ec-9f4b6fb3f54b",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Trois spectacles comiques en décembre au Théâtre des 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_0accea84-065c-43a9-80ec-9f4b6fb3f54b_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:6b1bb0e6-734b-42fb-8e19-4222f4f4b6bf",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "La Pause musicale : les Quatre Saisons de Vivaldi en centre-ville",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/adobestock_307930862--1-.jpeg?itok=jRIrB-Ml",
+    "file": "cluster_6b1bb0e6-734b-42fb-8e19-4222f4f4b6bf_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:94c3bb81-0a21-49d7-8c81-263aea690d1d",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Seule-en-scène satirique sur le burn-out par Fanny Pocholle",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/spectacle-citron-bleu-toulouse---commente-reussir-son-burnout.jpg?itok=oAIKSgKw",
+    "file": "cluster_94c3bb81-0a21-49d7-8c81-263aea690d1d_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]

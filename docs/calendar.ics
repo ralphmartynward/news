@@ -29128,27 +29128,6 @@ URL:https://actu.fr/occitanie/toulouse_31555/fondue-tartiflette-cassoulet-l
  5.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:Que faire à Toulouse ce week-end : concerts\, marchés et brocante
- s
-DESCRIPTION:Plusieurs sélections de sorties couvrent les week-ends des 4
- –6 et 12–13 décembre 2026 à Toulouse. Du côté des concerts\, Claud
- io Capéo au Zénith\, Mentissa à Interference\, Changeline au Rex\, Feu!
-  Chatterton ou encore Henrik Schwarz à La Cabane figurent parmi les temps
-  forts proposés par Actu Toulouse. Pour les amateurs de chine et de cadea
- ux\, la Grande Brocante des Allées sur les allées François-Verdier (4
- –6 déc.)\, le marché de créateurs Rosalie au Grand Rond et de nombreu
- x marchés de Noël dans le\n\nSource\: https://actu.fr/occitanie/toulouse
- _31555/le-calendrier-de-l-avent-des-sorties-a-toulouse-entre-patrimoine-et
- -concerts-que-faire-en-cette-fin-de-semaine_65119748.html
-URL:https://actu.fr/occitanie/toulouse_31555/le-calendrier-de-l-avent-des-s
- orties-a-toulouse-entre-patrimoine-et-concerts-que-faire-en-cette-fin-de-s
- emaine_65119748.html?utm_source=ical&utm_medium=calendar&utm_campaign=toul
- ouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:c69be383-9ab4-4ac9-870c-cbb9927dffcf@news.lavillerose.com
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
@@ -30269,15 +30248,15 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Pudding et les Lutins Farceurs
 DESCRIPTION:Le 9 décembre 2026\, les enfants de 6 à 9 ans sont invités 
- à une chasse aux lutins festive au départ de l'Office du Tourisme de Tou
- louse. Accompagnés de leurs parents\, ils parcourent les stands du march
- é de Noël sur le Square Charles de Gaulle pour retrouver les lutins et r
- ésoudre des énigmes afin de découvrir leurs prénoms. Chaque enfant rep
- art avec une petite récompense pour sa participation. L'activité est gra
- tuite\, sans inscription préalable\, et ouverte à tous pour un moment en
-  famille.\n\nSource\: https://www.toulouse-tourisme.com/agenda/pudding-et-
- les-lutins-farceurs/
-URL:https://www.toulouse-tourisme.com/agenda/pudding-et-les-lutins-farceurs
+ à une animation festive au départ de l'Office du Tourisme de Toulouse. A
+ ccompagnés de leurs parents\, ils parcoureront les stands du marché de N
+ oël sur le Square Charles de Gaulle pour retrouver des lutins cachés et 
+ résoudre des énigmes afin de découvrir leurs prénoms. Chaque enfant re
+ part avec une petite récompense en échange de son aide. L'activité est 
+ gratuite\, sans inscription\, et ouverte à tous pour un moment en famille
+ .\n\nSource\: https://www.toulouse-tourisme.com/agenda/grignote-au-donjon-
+ du-capitole/
+URL:https://www.toulouse-tourisme.com/agenda/grignote-au-donjon-du-capitole
  /?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
@@ -30837,6 +30816,25 @@ DESCRIPTION:La place Saint-Georges accueille un marché de Noël du 11 au 3
 LOCATION:place Saint-Georges accueille un marché de Noël du 1\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/marche-de-noel-a-saint-georges
  /?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261221
+SUMMARY:Que faire à Toulouse les week-ends des 12 et 19 décembre ?
+DESCRIPTION:Deux sélections de sorties couvrent les week-ends des 12-13 et
+  19-20 décembre 2026 à Toulouse\, avec une programmation éclectique all
+ ant du live électro à la comédie musicale\, en passant par le cirque et
+  le hard rock. Le premier week-end met en avant Henrik Schwarz à La Caban
+ e\, un bal Belle Époque aux Jacobins et Riccardo Minasi avec Nobuyuki Tsu
+ jii à la Halle aux grains. Le second week-end s'oriente vers Noël avec l
+ e Grand Cirque de la Cépière\, un tribute band AC/DC (TNT) et de nombreu
+ ses animat\n\nSource\: https://actu.fr/occitanie/toulouse_31555/concerts-c
+ omedie-bal-belle-epoque-magie-ia-et-rave-que-faire-en-cette-fin-de-semaine
+ -a-toulouse_65148740.html
+URL:https://actu.fr/occitanie/toulouse_31555/concerts-comedie-bal-belle-epo
+ que-magie-ia-et-rave-que-faire-en-cette-fin-de-semaine-a-toulouse_65148740
+ .html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:190fcf95-8941-4f0f-af88-abf1d7c22bf9@news.lavillerose.com
@@ -31658,22 +31656,65 @@ URL:https://www.toulouse-tourisme.com/agenda/alkhena/?utm_source=ical&utm_m
  edium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:47ac656c-aae0-4f8f-8fd3-53118ba7f28c@news.lavillerose.com
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Barbara Hannigan et Bertrand Chamayou à la Halle aux Grains
-DESCRIPTION:La soprano et cheffe canadienne Barbara Hannigan partage la sc
- ène avec le pianiste toulousain Bertrand Chamayou à la Halle aux Grains 
- le 17 décembre 2026. Au programme : Le Festin de l'araignée\, le Concert
- o en sol de Ravel\, ainsi que des œuvres d'Offenbach et Gershwin. Hanniga
- n cumule ici ses deux rôles de chanteuse et de cheffe d'orchestre\, dans 
- un programme taillé pour l'esprit des fêtes. Chamayou\, complice de long
- ue date de Hannigan et spécialiste reconnu de Ravel\, retrouve avec plais
- ir l'Orc\n\nSource\: https://www.toulouse-tourisme.com/agenda/barbara-hann
- igan-bertrand-chamayou/
-LOCATION:Halle aux Grains le 17 décembre 2026\, Toulouse
-URL:https://www.toulouse-tourisme.com/agenda/barbara-hannigan-bertrand-cham
- ayou/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+UID:cluster:09c06e4a-9a09-4510-8839-0f03dc3a1224@news.lavillerose.com
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270104
+SUMMARY:Vaisseau Terre – Cité de l'espace
+DESCRIPTION:La Cité de l'espace inaugure « Vaisseau Terre »\, une nouvel
+ le exposition permanente de 500 m² consacrée aux usages des satellites d
+ ans notre quotidien. Répartie en trois espaces thématiques — « Terre 
+ Observée »\, « Terre Habitée » et « Planète Terre » — elle mêle
+  expériences immersives\, données en direct et jeux interactifs. Conçue
+  pour être actualisée en continu\, elle marque le début d'un programme 
+ de rénovation de 19\,5 M€ prévu d'ici 2030\, à l'approche des 30 ans 
+ du site en 2027. L'exposition e\n\nSource\: https://www.lessentiel.fr/news
+ letter/toulouse/2026-12-17#58697
+LOCATION:espace inaugure « Vaisseau Terre »\, Toulouse
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-17#58697?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0bff3b34-e6b2-490c-a88e-ecf1d446faff@news.lavillerose.com
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20241231
+SUMMARY:Pop-up GROP
+DESCRIPTION:Jusqu'au 30 décembre\, le pop-up GROP investit une boutique é
+ phémère au 15 rue Clémence-Isaure\, à deux pas de la place de la Bours
+ e. Pour sa sixième édition\, ce collectif de créatrices toulousaines pr
+ opose une sélection de pièces faites main : bijoux\, céramiques\, bougi
+ es\, illustrations et accessoires en matières upcyclées. Une dizaine de 
+ créatrices permanentes et deux invitées y exposent des pièces uniques o
+ u en petite série. C'est une adresse idéale pour trouver des cadeaux ori
+ ginaux tout en sou\n\nSource\: https://www.toulouscope.fr/2026/12/16/proch
+ e-de-la-place-de-la-bourse-le-pop-up-grop-reunit-des-creatrices-locales-po
+ ur-des-cadeaux-qui-changent-13690653.php
+LOCATION:rue Clémence-Isaure\, Toulouse
+URL:https://www.toulouscope.fr/2026/12/16/proche-de-la-place-de-la-bourse-l
+ e-pop-up-grop-reunit-des-creatrices-locales-pour-des-cadeaux-qui-changent-
+ 13690653.php?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-age
+ nda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0ec3aaf9-f5f8-4df0-aa31-1a21d061e9ec@news.lavillerose.com
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261221
+SUMMARY:Maisons du Monde ferme son magasin rue d'Alsace-Lorraine à Toulous
+ e
+DESCRIPTION:Le magasin Maisons du Monde du 27\, rue d'Alsace-Lorraine à To
+ ulouse fermera définitivement le dimanche 20 décembre 2026\, soit seulem
+ ent quatre ans après son ouverture en décembre 2022. L'enseigne justifie
+  cette décision par un manque de rentabilité persistant depuis plusieurs
+  mois\, dans un marché jugé « très contraint ». Pour accompagner la f
+ ermeture\, une promotion de -50 % sur l'ensemble du magasin est en cours\,
+  opportune en pleine période de shopping de fin d'année. Les dix employ
+ és du site se\n\nSource\: https://actu.fr/occitanie/toulouse_31555/quatre
+ -ans-apres-son-ouverture-maisons-du-monde-plie-deja-boutique-et-brade-ses-
+ prix-de-50-au-centre-de-toulouse_65185585.html
+LOCATION:rue d'Alsace-Lorraine\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/quatre-ans-apres-son-ouverture
+ -maisons-du-monde-plie-deja-boutique-et-brade-ses-prix-de-50-au-centre-de-
+ toulouse_65185585.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:5a9b63db-05bc-43b7-848d-c36086743c66@news.lavillerose.com
@@ -32113,6 +32154,24 @@ DESCRIPTION:Le premier soir des vacances de Noël\, quatre parades féeriqu
 LOCATION:place de l'Estrapade\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/parades-de-noel/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c@news.lavillerose.com
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261223
+SUMMARY:Le Vœu de Grelotte pour Noël
+DESCRIPTION:Le spectacle jeune public « Le Vœu de Grelotte pour Noël » 
+ est présenté au Théâtre des Grands Enfants à Cugnaux sur quatre dates
+  consécutives : les 19\, 20\, 21 et 22 décembre 2026. Ce spectacle de th
+ éâtre pour enfants s'inscrit dans la programmation de Noël du théâtre
+ \, à quelques jours des fêtes. Les familles du sud-ouest toulousain disp
+ osent ainsi de plusieurs créneaux pour assister à la représentation. Le
+ s billets sont disponibles via Ticketmaster.\n\nSource\: https://www.ticke
+ tmaster.fr/fr/manifestation/le-voeu-de-grelotte-pour-noel-billet/idmanif/6
+ 77509/idseance/4451904
+URL:https://www.ticketmaster.fr/fr/manifestation/le-voeu-de-grelotte-pour-n
+ oel-billet/idmanif/677509/idseance/4451904?utm_source=ical&utm_medium=cale
+ ndar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:36bf7292-a6e6-4289-9170-19fef1b12906@news.lavillerose.com
@@ -34654,6 +34713,23 @@ URL:https://www.toulouse-tourisme.com/agenda/le-midi-des-clefs-les-quatre-s
  aisons/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:c49cf46b-501c-45e5-851b-cf7632ddb7cb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270207
+SUMMARY:Détours de Chant
+DESCRIPTION:Le festival Détours de Chant revient pour son édition 2027 du
+  26 janvier au 6 février\, avec une programmation éclectique répartie d
+ ans plusieurs lieux de Toulouse et de l'agglomération. Au programme : con
+ certs de Pierre de Maere\, Lurodei\, un coplateau Mymytchell & Jereny Butc
+ her\, mais aussi des scènes ouvertes\, balades musicales et rencontres au
+  Flashback Café ou au Bijou. Les styles représentés vont de la chanson 
+ poétique aux explorations contemporaines\, en passant par le cirque chant
+ é et la ch\n\nSource\: https://www.toulouse-tourisme.com/agenda/detours-d
+ e-chant/
+URL:https://www.toulouse-tourisme.com/agenda/detours-de-chant/?utm_source=i
+ cal&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:3b172da0-91ba-41a6-9a9c-cd05197f92bd@news.lavillerose.com
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270130
@@ -35078,6 +35154,23 @@ LOCATION:quartier Saint-Cyprien sur la rive gauche de la Garonne\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/les-nocturnes-toulousaines-egl
  ise-saint-nicolas/?utm_source=ical&utm_medium=calendar&utm_campaign=toulou
  se-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:41cbd153-81e8-4ae8-8e49-63c2a4dc67be@news.lavillerose.com
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Nuit du Conservatoire
+DESCRIPTION:Le Conservatoire de Toulouse ouvre exceptionnellement ses porte
+ s au public pour une soirée dédiée à ses trois disciplines : danse\, m
+ usique et théâtre. Les élèves se produisent à travers des concerts d'
+ ensembles\, des spectacles de danse et des mises en scène théâtrales\, 
+ avec un final collectif en point d'orgue. L'événement est présenté com
+ me une célébration des jeunes talents et une occasion de découvrir la v
+ ivacité artistique de l'établissement. L'entrée est libre\, dans la lim
+ ite des places disp\n\nSource\: https://www.toulouse-tourisme.com/agenda/l
+ a-nuit-du-conservatoire/
+URL:https://www.toulouse-tourisme.com/agenda/la-nuit-du-conservatoire/?utm_
+ source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:0878a215-8d76-4719-95fd-47e258a62745@news.lavillerose.com
@@ -39721,6 +39814,22 @@ URL:https://www.ticketmaster.fr/fr/manifestation/michel-leeb-billet/idmanif
  oulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:670e5f03-64f2-45b1-8922-54d3ee98b366@news.lavillerose.com
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Shen Yun
+DESCRIPTION:Le spectacle Shen Yun\, célèbre compagnie de danse et musique
+  classique chinoise\, se produira au Zénith Toulouse Métropole le 5 avri
+ l 2027. Le spectacle mêle danses ethniques et classiques chinoises\, cost
+ umes somptueux et récits alliant humour et sagesse. Shen Yun se présente
+  comme une résurrection de l'art ancestral chinois d'inspiration divine\,
+  revisitant une civilisation millénaire à travers les prouesses de ses a
+ rtistes. L'événement s'adresse à tous les publics en quête d'un specta
+ cle visuel \n\nSource\: https://www.toulouse-tourisme.com/agenda/shen-yun/
+URL:https://www.toulouse-tourisme.com/agenda/shen-yun/?utm_source=ical&utm_
+ medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:3d388a44-b267-4b53-a6b7-fae141b5a556@news.lavillerose.com
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
@@ -42466,6 +42575,25 @@ DESCRIPTION:La 6e édition du Festival de Toulouse se tiendra du 30 juin au
 LOCATION:Halle aux Grains\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/festival-de-toulouse/?utm_sour
  ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:d88dda20-6e32-4401-9d23-fe6bdcfde896@news.lavillerose.com
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Kool & The Gang
+DESCRIPTION:Le groupe légendaire Kool & The Gang\, fondé en 1964 et auteu
+ r de tubes comme Jungle Boogie\, Celebration et Ladies' Night\, se produir
+ a au Poney Club de Toulouse le jeudi 1er juillet 2027. Fort de 70 millions
+  d'albums vendus\, le groupe incarne plusieurs décennies de funk\, soul\,
+  disco et pop. À 76 ans\, Robert Kool Bell continue de porter l'héritage
+  d'un groupe dont les morceaux ont marqué la culture populaire mondiale\,
+  de Pulp Fiction aux célébrations du retour des otages américains en 19
+ 81. Les am\n\nSource\: https://actu.fr/occitanie/toulouse_31555/ce-groupe-
+ americain-legendaire-aux-70-millions-d-albums-debarque-pour-un-enorme-conc
+ ert-a-toulouse_65186741.html
+URL:https://actu.fr/occitanie/toulouse_31555/ce-groupe-americain-legendaire
+ -aux-70-millions-d-albums-debarque-pour-un-enorme-concert-a-toulouse_65186
+ 741.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:52d2de37-3366-4541-ad81-74a897e35b7a@news.lavillerose.com
