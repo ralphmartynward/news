@@ -1,0 +1,83 @@
+{
+  "type": "weekend_carousel",
+  "saturday": "2026-12-19",
+  "sunday": "2026-12-20",
+  "slides": [
+    {
+      "file": "weekend_cover.jpg",
+      "type": "cover"
+    },
+    {
+      "file": "weekend_event_01.jpg",
+      "type": "event",
+      "cluster_id": "cluster:c324136a-f668-40d3-9ffa-e0ff0961e1f7",
+      "title": "Brocante de Noël sur les Allées François Verdier",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_02.jpg",
+      "type": "event",
+      "cluster_id": "cluster:90a22f29-1d8c-4bd1-9ec1-c9a22d56cd44",
+      "title": "Quatre parades de Noël gratuites traversent Toulouse ce samedi",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_03.jpg",
+      "type": "event",
+      "cluster_id": "cluster:36bf7292-a6e6-4289-9170-19fef1b12906",
+      "title": "OKIDOK présente 'In Petto' à Saint-Orens-de-Gameville",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_04.jpg",
+      "type": "event",
+      "cluster_id": "cluster:88cafe11-8284-47b4-acb1-e69dbf712b52",
+      "title": "Casse-Noisette au Casino Barrière de Toulouse en décembre",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_05.jpg",
+      "type": "event",
+      "cluster_id": "cluster:8f0fa306-a686-4634-8cf5-97bfb018fae4",
+      "title": "Visite guidée « Grandes et Petites Affaires Criminelles » à l'Office de Tourisme",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_06.jpg",
+      "type": "event",
+      "cluster_id": "cluster:075b44c9-5981-473c-a191-1a7a2445521b",
+      "title": "Journée familiale gratuite années folles à l'Envol des Pionniers",
+      "img_width": 1200,
+      "img_height": 675
+    },
+    {
+      "file": "weekend_event_07.jpg",
+      "type": "event",
+      "cluster_id": "cluster:63bbc1a4-5780-4e4d-893f-7928f553b6cf",
+      "title": "Le Tour du Monde en 80 Jours au Café Théâtre Les 3T",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_08.jpg",
+      "type": "event",
+      "cluster_id": "cluster:1cf1677a-9867-431f-be58-b7412e31ce6a",
+      "title": "Deux spectacles de Noël pour enfants à la Comédie de la Roseraie",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_09.jpg",
+      "type": "event",
+      "cluster_id": "cluster:3d2e1c5f-c8ad-462e-beef-66113a0f216f",
+      "title": "Les Trois Mousquetaires en ballet à l'Opéra National du Capitole",
+      "img_width": 810,
+      "img_height": 650
+    }
+  ]
+}

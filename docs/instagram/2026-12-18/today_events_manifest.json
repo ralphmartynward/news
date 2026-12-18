@@ -1,0 +1,121 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Chute de Camus au Théâtre du Pont Neuf",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-CHUTE-SORANO.jpg",
+    "file": "cluster_e3cfba9a-8ba3-4df4-9bc6-382c73b7283f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:35664701-a931-4f9d-9f2b-9a2dd375e517",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "MARASME, comédie absurde du collectif La Cabale au Théâtre Sorano",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARASME-SORANO.jpg",
+    "file": "cluster_35664701-a931-4f9d-9f2b-9a2dd375e517_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:5a9b63db-05bc-43b7-848d-c36086743c66",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Romances Givrées au Théâtre Le Fil à Plomb pour les fêtes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-SEMAINE-DU-GRAND-I-ALLEZ-RACONTE-2.jpg",
+    "file": "cluster_5a9b63db-05bc-43b7-848d-c36086743c66_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:4e44a0fc-122b-47f9-97ed-144ae92357d0",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "TNT, tribute band AC/DC, en concert au Metronum",
+    "image_url": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_4e44a0fc-122b-47f9-97ed-144ae92357d0_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:d7fedc69-6127-4ece-b224-5c77eb21131e",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "3 Trios - 3 Univers à la Halle aux Grains le 18 décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_d7fedc69-6127-4ece-b224-5c77eb21131e_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:ac4d25cd-9510-4133-9c48-c9a901e6dfe6",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert de Noël à la Basilique Saint-Sernin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-DE-NOEL-A-SAINT-SERNIN.png",
+    "file": "cluster_ac4d25cd-9510-4133-9c48-c9a901e6dfe6_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:cfa7d802-7fb2-4f32-8ee6-0f03e3bfdddc",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Visite flash sur les métiers antiques au musée Saint-Raymond",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/capture-d-ecran--le-2026-12-17-a-22.58.05.png?itok=UQXFc5AE",
+    "file": "cluster_cfa7d802-7fb2-4f32-8ee6-0f03e3bfdddc_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  },
+  {
+    "cluster_id": "cluster:05347e23-c7c3-4178-b14d-f4d00b5b0664",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Hancock en Stock rend hommage à Herbie Hancock au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-2.jpg",
+    "file": "cluster_05347e23-c7c3-4178-b14d-f4d00b5b0664_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:0e417cad-ffbf-40c1-99fd-e4ad0c2e9bd2",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "30e Concert pour l'enfance de l'Amicale Arménienne à la Halle aux Grains",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/amicale-des-armeniens-concert-trio-2026.jpg?itok=HbQfjhFU",
+    "file": "cluster_0e417cad-ffbf-40c1-99fd-e4ad0c2e9bd2_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  },
+  {
+    "cluster_id": "cluster:d806c029-f1f0-4e10-9890-5cf3df004872",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Les Impromptueuses jouent « Traversées P.O.P » à la Bibliothèque du patrimoine",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/sorties/public/2026-12/images--9-.jpeg?itok=0b-gMZPR",
+    "file": "cluster_d806c029-f1f0-4e10-9890-5cf3df004872_event_story.jpg",
+    "img_width": 800,
+    "img_height": 1200
+  }
+]
