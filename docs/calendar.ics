@@ -31908,22 +31908,39 @@ BEGIN:VEVENT
 UID:cluster:9f22b9d2-61d5-44fe-87be-a3dd25d0d881@news.lavillerose.com
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Foie gras aux seniors : manifestation devant le Capitole ce vendred
- i
-DESCRIPTION:Chaque année\, la mairie de Toulouse offre un bloc de foie gra
- s de 80 grammes à quelque 12 000 seniors de la commune dans leurs colis d
- e fin d'année. Cette tradition est défendue par l'élu au bien manger\, 
- Jean-Jacques Bolzan\, qui y voit un soutien à la filière locale et au pa
- trimoine gastronomique du Sud-Ouest. Plusieurs associations contestent cet
- te pratique et réclament depuis des années la suppression du foie gras l
- ors des événements et achats municipaux\, au point d'inonder l'élu de c
- entaines \n\nSource\: https://actu.fr/occitanie/toulouse_31555/12-000-bloc
- s-de-foie-gars-envoyes-aux-seniors-de-toulouse-ils-vont-protester-sous-les
- -fenetres-du-capitole_65191879.html
+SUMMARY:Foie gras aux seniors : manifestation devant le Capitole de Toulous
+ e
+DESCRIPTION:Chaque année\, la mairie de Toulouse envoie un bloc de foie gr
+ as de 80 grammes à environ 12 000 seniors de la commune dans leurs colis 
+ de fin d'année. L'élu au bien manger\, Jean-Jacques Bolzan\, défend cet
+ te tradition comme soutien à la filière locale du Sud-Ouest et affirme q
+ ue la pratique sera maintenue tant que les élus actuels seront en poste. 
+ L'association de défense animale PAZ a organisé une manifestation le ven
+ dredi 18 décembre 2026 devant le square Charles-de-Gaulle\, près du Capi
+ tole\, dis\n\nSource\: https://actu.fr/occitanie/toulouse_31555/12-000-blo
+ cs-de-foie-gars-envoyes-aux-seniors-de-toulouse-ils-vont-protester-sous-le
+ s-fenetres-du-capitole_65191879.html
 URL:https://actu.fr/occitanie/toulouse_31555/12-000-blocs-de-foie-gars-envo
  yes-aux-seniors-de-toulouse-ils-vont-protester-sous-les-fenetres-du-capito
  le_65191879.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse
  -agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:c93fc395-5170-4277-ab16-603803e3c51d@news.lavillerose.com
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pink City World Battle
+DESCRIPTION:La 6ᵉ édition du Pink City World Battle réunit 20 danseurs 
+ (selon lessentiel) ou 50 danseurs (selon actu_toulouse) représentant la F
+ rance\, le Brésil\, l'Allemagne et la Grèce pour trois jours de compéti
+ tion de breakdance à Toulouse\, du vendredi 18 au dimanche 20 décembre. 
+ Le format croise duels individuels et finale par équipes le dimanche\, r
+ épartis sur trois lieux emblématiques : Le 9 (vendredi)\, La Cabane aux 
+ Halles de la Cartoucherie (samedi\, à guichets fermés)\, et l'Urban Lab 
+ de Montaudran po\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse
+ /2026-12-18#58781
+URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-18#58781?utm_sour
+ ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:b5d37ad6-0cf6-4316-b2b7-e06b57d41a2a@news.lavillerose.com
@@ -32162,18 +32179,39 @@ UID:cluster:90a22f29-1d8c-4bd1-9ec1-c9a22d56cd44@news.lavillerose.com
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Parades de Noël
-DESCRIPTION:Le premier soir des vacances de Noël\, quatre parades féeriqu
- es et gratuites sillonneront simultanément différents quartiers de Toulo
- use à partir de 18h. La parade « Abyssia » partira de la place de l'Est
- rapade avec un univers aquatique et méduses lumineuses jusqu'à Saint-Ser
- nin \; « Ensemble » et « La fête des flocons » s'élanceront d'Arnaud
- -Bernard vers la rue d'Alsace-Lorraine \; la parade « strobilophone » pr
- endra vie au Castelet avant de rejoindre la place Saint-Étienne \; et des
-  circassiens « \n\nSource\: https://www.toulouse-tourisme.com/agenda/para
- des-de-noel/
-LOCATION:place de l'Estrapade\, Toulouse
+DESCRIPTION:La mairie de Toulouse a annoncé vendredi 18 décembre l'annula
+ tion de deux des quatre parades de Noël prévues le samedi 19 décembre\,
+  en raison des manifestations attendues en centre-ville. Les parades « Ab
+ yssia » (place de l'Estrapade – place Saint-Sernin) et « Ensemble ! et
+  la Fête des flocons » (place Arnaud-Bernard – rue Alsace-Lorraine) so
+ nt supprimées. En revanche\, les deux parades situées hors du centre-vil
+ le sont maintenues : « Strobilophone » entre le Castelet et la place Sai
+ nt-Étienne\, e\n\nSource\: https://www.toulouse-tourisme.com/agenda/parad
+ es-de-noel/
+LOCATION:place de l'Estrapade – place Saint-Sernin) et « Ensembl\, Toulo
+ use
 URL:https://www.toulouse-tourisme.com/agenda/parades-de-noel/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:ea08f104-ae59-47a6-90d6-f8ffeabf2209@news.lavillerose.com
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Manifestations du 19 décembre à Toulouse : interdictions et trans
+ ports perturbés
+DESCRIPTION:De nombreuses actions de mobilisation sociale sont prévues à 
+ Toulouse et en Haute-Garonne le samedi 19 décembre\, portées par des gil
+ ets jaunes\, lycéens\, étudiants et syndicats. La préfecture de Haute-G
+ aronne a annoncé l'interdiction des rassemblements revendicatifs non déc
+ larés dans le centre-ville de Toulouse du samedi 6 h au dimanche 18 h. Ma
+ lgré cette interdiction\, au moins quatre manifestations non déclarées 
+ sont annoncées à partir de 14 h\, notamment à Jeanne-d'Arc\, Jean-Jaur
+ ès\, Esquirol et \n\nSource\: https://actu.fr/occitanie/toulouse_31555/ma
+ nifestations-du-19-decembre-a-quoi-faut-il-s-attendre-a-toulouse-et-en-hau
+ te-garonne_65177339.html
+URL:https://actu.fr/occitanie/toulouse_31555/manifestations-du-19-decembre-
+ a-quoi-faut-il-s-attendre-a-toulouse-et-en-haute-garonne_65177339.html?utm
+ _source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c@news.lavillerose.com
@@ -32192,6 +32230,27 @@ DESCRIPTION:Le spectacle jeune public « Le Vœu de Grelotte pour Noël »
 URL:https://www.ticketmaster.fr/fr/manifestation/le-voeu-de-grelotte-pour-n
  oel-billet/idmanif/677509/idseance/4451904?utm_source=ical&utm_medium=cale
  ndar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:ff9ed396-c781-4854-a719-3a2c3f5076dc@news.lavillerose.com
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270301
+SUMMARY:Des médecins retraités veulent ouvrir un centre de santé sans d
+ épassement à Toulouse
+DESCRIPTION:Face au désert médical qui touche Toulouse\, un groupe de mé
+ decins retraités porte un projet de centre de santé inédit\, sans dépa
+ ssement d'honoraires. Le projet est porté par le professeur Henri Boccalo
+ n\, ancien chef du service de médecine vasculaire au CHU de Toulouse. Pou
+ r financer le démarrage\, une cagnotte HelloAsso a été lancée le 4 dé
+ cembre avec un objectif de 100 000 euros à atteindre d'ici fin février 2
+ 027. Les dons sont éligibles à une réduction d'impôt — 66 % pour les
+  particuliers\, 60 %\n\nSource\: https://actu.fr/occitanie/toulouse_31555/
+ retraites-mais-motives-ces-medecins-veulent-ouvrir-un-centre-de-sante-ined
+ it-a-toulouse-et-ils-comptent-sur-votre-aide_65151377.html
+URL:https://actu.fr/occitanie/toulouse_31555/retraites-mais-motives-ces-med
+ ecins-veulent-ouvrir-un-centre-de-sante-inedit-a-toulouse-et-ils-comptent-
+ sur-votre-aide_65151377.html?utm_source=ical&utm_medium=calendar&utm_campa
+ ign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:36bf7292-a6e6-4289-9170-19fef1b12906@news.lavillerose.com
@@ -32561,6 +32620,25 @@ DESCRIPTION:Le Graff Tour propose une visite guidée des arts urbains à To
 LOCATION:place Arnaud Bernard\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/graff-tour/?utm_source=ical&ut
  m_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:578b77be-6b74-414a-b9a4-8250fedf75d4@news.lavillerose.com
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Les Clotildes : Vive la Mariée
+DESCRIPTION:Le spectacle comique « Les Clotildes : Vive la Mariée » est 
+ programmé au 3T D'à Côté\, salle de spectacle toulousaine\, le 28 déc
+ embre 2026. Il s'agit d'un spectacle de comédie relevant des arts de la s
+ cène\, sans doute autour d'une thématique de mariage festif et humoristi
+ que portée par le groupe Les Clotildes. L'événement s'adresse à un pub
+ lic en quête de divertissement léger pour la période des fêtes de fin 
+ d'année. Les informations disponibles restent succinctes\, les détails s
+ ur la distribution\n\nSource\: https://www.ticketmaster.fr/fr/manifestatio
+ n/les-clotildes-vive-la-mariee-billet/idmanif/664367/idseance/4365179
+LOCATION:salle de spectacle toulousaine\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/les-clotildes-vive-la-mari
+ ee-billet/idmanif/664367/idseance/4365179?utm_source=ical&utm_medium=calen
+ dar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:5f184bbd-88f5-436c-8db8-0665ca02ecf2@news.lavillerose.com
@@ -33079,6 +33157,28 @@ DESCRIPTION:Le Rex de Toulouse accueille une soirée réveillon 100 % techn
 URL:https://www.toulouse-tourisme.com/agenda/reveillon-du-nouvel-an-au-rex-
  de-toulouse/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-age
  nda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:6013e2d7-93bb-47ff-b00c-340f972abca4@news.lavillerose.com
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon des Halles de la Cartoucherie
+DESCRIPTION:Pour le 31 décembre\, les Halles de la Cartoucherie proposent 
+ un réveillon festif alliant restauration et DJ set pour basculer en 2027.
+  Deux formules sont disponibles : une première à partir de 19h (20 € a
+ dultes\, 10 € pour les 10-17 ans\, gratuit pour les moins de 10 ans)\, e
+ t une seconde à partir de 23h (25 € adultes\, 10 € ados). Chaque form
+ ule inclut une place assise\, le vestiaire\, le DJ set et une consommation
+  de bienvenue au Bar Central. Un espace animations est prévu pour les enf
+ ants\, et les r\n\nSource\: https://www.toulouscope.fr/2026/12/18/nouvel-a
+ n-les-halles-de-la-cartoucherie-organisent-un-reveillon-gourmand-et-dansan
+ t-pour-petits-et-grands-13708379.php
+LOCATION:Halles de la Cartoucherie proposent un réveillon festif\, Toulous
+ e
+URL:https://www.toulouscope.fr/2026/12/18/nouvel-an-les-halles-de-la-cartou
+ cherie-organisent-un-reveillon-gourmand-et-dansant-pour-petits-et-grands-1
+ 3708379.php?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agen
+ da
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:49093275-11e9-4319-be89-122ff6c00f57@news.lavillerose.com
@@ -33940,6 +34040,39 @@ LOCATION:salle de spectacle toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/un-moment-delicieux-billet
  /idmanif/681901/idseance/4482634?utm_source=ical&utm_medium=calendar&utm_c
  ampaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:4a9a8879-59c2-419f-8dff-a0bf03ac71b2@news.lavillerose.com
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:Mr T Comedy Club
+DESCRIPTION:Le Mr T Comedy Club revient au Théâtre du Grand Rond pour tro
+ is soirées de stand-up comedy\, du 14 au 16 janvier 2027. Monsieur Trista
+ n\, maître de cérémonie et DJ\, invite trois humoristes différents pou
+ r une heure de show par soir. Le principe : trois artistes pendant trois j
+ ours\, renouvelés à chaque session bimestrielle. Le format apéro-coméd
+ ie s'adresse aux amateurs de stand-up dans une salle intimiste toulousaine
+ .\n\nSource\: https://www.toulouse-tourisme.com/agenda/mr-t-comedy-club/
+URL:https://www.toulouse-tourisme.com/agenda/mr-t-comedy-club/?utm_source=i
+ cal&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:ddf9cff2-7d4f-4e84-96f2-29f0f64b71c8@news.lavillerose.com
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:This Is the End ou la Politique de l'Autruche
+DESCRIPTION:La compagnie MaëlströM présente « This Is the End ou la Pol
+ itique de l'Autruche »\, une création de Chloé Duong qui convoque le fa
+ ntôme de Marie-Antoinette pour interroger notre rapport au pouvoir et à 
+ l'aveuglement collectif. Le spectacle mêle satire\, fantastique et humour
+  pour aborder des questions très contemporaines : pourquoi restons-nous p
+ assifs face aux crises annoncées ? La pièce s'intéresse aussi à la pla
+ ce des femmes dans l'exercice du pouvoir et au prix qu'elles paient pour s
+ 'en empare\n\nSource\: https://www.toulouse-tourisme.com/agenda/this-is-th
+ e-end-ou-la-politique-de-lautruche/
+URL:https://www.toulouse-tourisme.com/agenda/this-is-the-end-ou-la-politiqu
+ e-de-lautruche/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-
+ agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:12a0eb89-9146-404c-b516-7c2fe6f58ab0@news.lavillerose.com
@@ -34915,6 +35048,23 @@ URL:https://www.toulouse-tourisme.com/agenda/lart-de-vivre/?utm_source=ical
  &utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:694e90f7-da23-42c8-967b-5d82f0a71a67@news.lavillerose.com
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:The Bridge #2.11
+DESCRIPTION:The Bridge\, projet d'échange musical entre artistes de Chicag
+ o et de France\, revient à Toulouse pour sa 14ème édition au Théâtre 
+ du Grand Rond. Le saxophoniste Fred Jackson Jr. et le batteur Isaiah Spenc
+ er\, figures de la scène chicagoane\, retrouveront le saxophoniste Nicola
+ s Peoc'h et la contrebassiste bretonne Hélène Labarrière. Le quatuor se
+  consacrera à l'improvisation libre\, sans cadre prédéfini\, laissant l
+ es interactions guider le concert vers une direction imprévisible. Un év
+ énement pour l\n\nSource\: https://www.toulouse-tourisme.com/agenda/the-b
+ ridge-2-11/
+URL:https://www.toulouse-tourisme.com/agenda/the-bridge-2-11/?utm_source=ic
+ al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:150d8b3f-395b-415d-8ae4-a70b31f9066c@news.lavillerose.com
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270131
@@ -35050,6 +35200,39 @@ DESCRIPTION:L'Opéra National du Capitole programme Lohengrin\, le grand op
  rin/
 URL:https://www.toulouse-tourisme.com/agenda/lohengrin/?utm_source=ical&utm
  _medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:8eab418c-c5e7-4cdc-96cc-f4af7319c6a4@news.lavillerose.com
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:VENTRE
+DESCRIPTION:La pièce VENTRE est programmée au Théâtre du Grand Rond du 
+ 28 au 30 janvier 2027. Le spectacle s'ouvre sur une scène de rupture noct
+ urne : une femme enfonce la porte de son compagnon\, le trouve dans un bai
+ n glacé\, et lui arrache la promesse de ne plus se laisser engloutir. La 
+ langue québécoise est au cœur du projet\, conservée telle quelle par l
+ a compagnie\, et incarnée physiquement par les interprètes — corps en 
+ jeu\, eau\, étreintes. Derrière la crise du couple\, la pièce pose une 
+ question politiqu\n\nSource\: https://www.toulouse-tourisme.com/agenda/ven
+ tre/
+URL:https://www.toulouse-tourisme.com/agenda/ventre/?utm_source=ical&utm_me
+ dium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:eacd70a7-149a-4f02-9aa9-12fb19e1656a@news.lavillerose.com
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Anaïs Carol
+DESCRIPTION:La chanteuse Anaïs Carol se produit au Théâtre du Grand Rond
+  à Toulouse du 28 au 30 janvier 2027. Son univers musical mêle balades d
+ ouces et mélancoliques à une rage souterraine\, offrant une expérience 
+ contrastée et émotionnelle. Les textes évoquent des paysages sauvages 
+ — falaises\, forêts de pins — et invitent le public à un véritable 
+ jeu de piste sensoriel. Trois soirs de représentations sont prévus pour 
+ ce rendez-vous intimiste.\n\nSource\: https://www.toulouse-tourisme.com/ag
+ enda/anais-carol/
+URL:https://www.toulouse-tourisme.com/agenda/anais-carol/?utm_source=ical&u
+ tm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:5451a5c7-da19-4412-bcbf-33c7cdc96b90@news.lavillerose.com
@@ -35533,6 +35716,24 @@ URL:https://www.toulouse-tourisme.com/agenda/hyrox-a-toulouse/?utm_source=i
  cal&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:b1f29c13-d7f8-4fb4-9b87-0b6d26c641d4@news.lavillerose.com
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Une Vie Passionnante ou Rien
+DESCRIPTION:Le Théâtre du Grand Rond accueille « Une Vie Passionnante ou
+  Rien »\, une nouvelle création poétique portée par Nathalie Hauwelle\
+ , comédienne\, et Audrey Spiry\, peintre. Les deux artistes explorent l'o
+ rigine de leur passion\, la place de l'art dans la société et les souven
+ irs d'enfance à travers un univers mêlant ombres\, marionnettes et peint
+ ures. Naviguant entre le réel\, le rêve et l'expérience\, le spectacle 
+ convoque volcans\, grottes préhistoriques\, langues imaginaires et expér
+ imentations plastiqu\n\nSource\: https://www.toulouse-tourisme.com/agenda/
+ une-vie-passionnante-ou-rien/
+LOCATION:place de l'art dans la société\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/une-vie-passionnante-ou-rien/?
+ utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:f10682e9-f49d-4b87-83ea-7eff0ae65923@news.lavillerose.com
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -35690,6 +35891,41 @@ DESCRIPTION:Un concert Gospel Symphony se tiendra à la Halle aux Grains de
 LOCATION:Halle aux Grains de Toulouse le 4 février 2027\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/gospel-synphony/?utm_source=ic
  al&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0e724928-ef82-4ccb-bebc-a665434aca90@news.lavillerose.com
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:L'Art et la Manière d'Aborder son Chef de Service
+DESCRIPTION:Le Théâtre du Grand Rond accueille du 4 au 6 février 2027 la
+  pièce « L'Art et la Manière d'Aborder son Chef de Service pour lui Dem
+ ander une Augmentation »\, adaptation de la nouvelle de Georges Perec. Al
+ exis Gorbatchevsky et Marc Compozieux incarnent cette course kafkaïenne o
+ ù obtenir un simple rendez-vous avec un chef de service insaisissable tou
+ rne au vaudeville absurde. Entre épidémies de rougeole\, intoxications a
+ limentaires et rendez-vous manqués en cascade\, le héros des temps moder
+ nes se he\n\nSource\: https://www.toulouse-tourisme.com/agenda/lart-et-la-
+ maniere-daborder-son-chef-de-service-pour-lui-demander-une-augmentation/
+URL:https://www.toulouse-tourisme.com/agenda/lart-et-la-maniere-daborder-so
+ n-chef-de-service-pour-lui-demander-une-augmentation/?utm_source=ical&utm_
+ medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:7e2a7943-552f-41fa-8398-1c08767e73b6@news.lavillerose.com
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:Merci de Patienter
+DESCRIPTION:« Merci de Patienter » est un spectacle musical\, vocal et te
+ xtuel présenté au Théâtre du Grand Rond à Toulouse du 4 au 6 février
+  2027. Le spectacle explore des thématiques aussi variées que la communi
+ cation non violente\, le sport\, les voyages de proximité\, le chauffage 
+ et les sentiments face aux injustices du quotidien. Son ton décalé et se
+ s avertissements parodiques — somnolence\, ennui\, colère\, euphorie ou
+  déni parmi les effets secondaires possibles — annoncent une propositio
+ n scénique volontie\n\nSource\: https://www.toulouse-tourisme.com/agenda/
+ merci-de-patienter/
+URL:https://www.toulouse-tourisme.com/agenda/merci-de-patienter/?utm_source
+ =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:0824edf5-bbbf-4dae-a263-f8eacee237d0@news.lavillerose.com
@@ -36033,6 +36269,23 @@ LOCATION:salle de\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/josephine-baker-le-musical
  -billet/idmanif/682207/idseance/4483885?utm_source=ical&utm_medium=calenda
  r&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:3fcfda0a-dc21-4daf-bd11-291e91825630@news.lavillerose.com
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AMI.E
+DESCRIPTION:La compagnie La Muse présente AMI.E\, un spectacle musical des
+ tiné aux enfants et aux adultes\, du 17 au 19 février 2027 au Théâtre 
+ du Grand Rond à Toulouse. Inspiré de la littérature jeunesse et de tém
+ oignages recueillis en crèches et en écoles\, le spectacle explore les m
+ ultiples facettes de l'amitié : le jeu\, le rêve partagé\, le don\, l'
+ écho et le conflit. L'écriture musicale — chansons et comptines aux in
+ fluences variées — est au cœur de la démarche créative des deux musi
+ ciennes de la compagnie.\n\nSource\: https://www.toulouse-tourisme.com/age
+ nda/ami-e/
+URL:https://www.toulouse-tourisme.com/agenda/ami-e/?utm_source=ical&utm_med
+ ium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:2262c34d-da56-4e11-b44b-6f1ad4ba1d07@news.lavillerose.com
@@ -36703,6 +36956,22 @@ DESCRIPTION:L'Office de Tourisme de Toulouse propose une visite guidée à
 LOCATION:quartier Bonnefoy\, Toulouse
 URL:https://www.toulouse-tourisme.com/agenda/petites-histoires-de-quartier-
  bonnefoy/?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0bd13d15-d0de-4bc4-89b5-6a87c7f565ad@news.lavillerose.com
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Le Gros Récital
+DESCRIPTION:« Le Gros Récital » est un spectacle musical présenté au T
+ héâtre du Grand Rond à Toulouse du 25 au 27 février 2027. Le ton s'ann
+ once grinçant et révolté\, dans l'esprit de la célèbre formule de Sam
+ uel Beckett : « Quand on est dans la merde jusqu'au cou\, il ne nous rest
+ e plus qu'à chanter ! ». L'événement s'étale sur trois jours consécu
+ tifs\, laissant présager plusieurs représentations. Les amateurs de spec
+ tacle vivant aux accents caustiques et engagés sont particulièrement vis
+ és.\n\nSource\: https://www.toulouse-tourisme.com/agenda/le-gros-recital/
+URL:https://www.toulouse-tourisme.com/agenda/le-gros-recital/?utm_source=ic
+ al&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:1aeef598-ae1f-4c94-acc3-5ff5d1d54bfc@news.lavillerose.com
@@ -37652,6 +37921,24 @@ URL:https://www.toulouse-tourisme.com/agenda/great-monuments-of-toulouse/?u
  tm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:235fa093-4342-4721-ad74-a3a4f5f1e75b@news.lavillerose.com
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Hugues Aufray
+DESCRIPTION:Le chanteur Hugues Aufray\, figure emblématique de la chanson 
+ française\, se produira au Casino Barrière de Toulouse le 6 mars 2027. C
+ e concert s'inscrit dans le registre de la chanson française traditionnel
+ le\, genre qui a fait la renommée de l'artiste depuis les années 1960. L
+ 'événement se déroulera dans la salle de spectacle du Casino Barrière\
+ , lieu habituel des concerts de variété toulousains. Les amateurs de cha
+ nson française et les nostalgiques du répertoire d'Aufray sont particuli
+ èrement con\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/hugu
+ es-aufray-billet/idmanif/683148/idseance/4487849
+URL:https://www.ticketmaster.fr/fr/manifestation/hugues-aufray-billet/idman
+ if/683148/idseance/4487849?utm_source=ical&utm_medium=calendar&utm_campaig
+ n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:66a2cdb9-05cf-40c0-bd93-52f90c6cc7a7@news.lavillerose.com
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
@@ -37911,6 +38198,23 @@ URL:https://www.ticketmaster.fr/fr/manifestation/aymeric-carrez-billet/idma
  gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:72f86fbf-f771-477a-83b5-fa4c2522237b@news.lavillerose.com
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:SONOKRAFT
+DESCRIPTION:SONOKRAFT est un spectacle destiné au jeune public\, présent
+ é au Théâtre du Grand Rond à Toulouse. Créé par Marlène Laviale et 
+ Juliette Prillard de la compagnie des Causses du Quercy\, il s'inspire de 
+ la figure mythique et polymorphe du « fripon »\, personnage à la fois b
+ on et mauvais capable de mourir\, renaître et voyager dans le temps. Le s
+ pectacle\, construit comme un jeu qui se fait et se défait\, utilise des 
+ matériaux simples — le papier kraft et la création sonore — pour ét
+ ablir un contact dire\n\nSource\: https://www.toulouse-tourisme.com/agenda
+ /sonokraft/
+URL:https://www.toulouse-tourisme.com/agenda/sonokraft/?utm_source=ical&utm
+ _medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:9f4ba381-6a9b-4b6d-98f7-5abc98a01e69@news.lavillerose.com
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270313
@@ -37978,6 +38282,40 @@ LOCATION:salle de théâtre toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/audrey-perrin-billet/idman
  if/678142/idseance/4456341?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:6f5e77b3-b18a-4ea3-8db0-314dcf747e10@news.lavillerose.com
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:Le Paquet
+DESCRIPTION:« Le Paquet » est un spectacle de L'Espèce de compagnie mêl
+ ant théâtre d'objet\, musique live et vidéo\, présenté au Théâtre d
+ u Grand Rond du 11 au 13 mars 2027. La comédienne Cassandre Forget part d
+ 'un objet réel — un colis jamais ouvert depuis 1947\, adressé à son g
+ rand-oncle Henri Tinetti après son service en Indochine — pour construi
+ re une enquête à la fois intime et historique. Le spectacle interroge la
+  colonisation française\, ses mécanismes et ses silences\, en mêlant m
+ émoire familiale et mémo\n\nSource\: https://www.toulouse-tourisme.com/a
+ genda/le-paquet/
+URL:https://www.toulouse-tourisme.com/agenda/le-paquet/?utm_source=ical&utm
+ _medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:d04800ea-b68a-46c1-b2db-fbc7b0a52de8@news.lavillerose.com
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:Apéros Marionnettiques
+DESCRIPTION:Les Apéros Marionnettiques reviennent au Théâtre du Grand Ro
+ nd du 11 au 13 mars 2027\, avec trois courtes formes de marionnette prése
+ ntées en format apéritif. Au programme : Anouck Dureuil incarne une dame
+  pipi rêvant de s'évader d'une station de métro glauque grâce au roi d
+ es rats\, dans un conte sombre et touchant. Rita Giacobazzi propose dix mi
+ nutes de marionnette à gaine chinoise autour d'un Président plus soucieu
+ x de golf que de discours\, dans un registre drôle et cathartique. Célia
+  Mills clô\n\nSource\: https://www.toulouse-tourisme.com/agenda/aperos-ma
+ rionnettiques/
+URL:https://www.toulouse-tourisme.com/agenda/aperos-marionnettiques/?utm_so
+ urce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:3cd367e4-c9aa-4182-b690-040777b4a06d@news.lavillerose.com
@@ -38401,6 +38739,23 @@ URL:https://www.toulouse-tourisme.com/agenda/renaud-garcia-fons/?utm_source
  =ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:d0eeddad-494d-45e6-8959-651694980bdd@news.lavillerose.com
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Le (Pas Si) Late Show
+DESCRIPTION:Le Théâtre du Grand Rond accueille « Le (Pas Si) Late Show 
+ »\, un spectacle qui transpose le format du late show américain sur scè
+ ne\, sans caméras ni télévision. Les animateurs Monsieur Tristan et Per
+ rine Déza proposent une soirée mêlant stand-up\, concert\, musique live
+ \, quiz\, vidéos et rubriques d'actualités décalées dans un décor à 
+ l'américaine. L'événement s'inscrit dans le cadre du Festival du Printe
+ mps du Rire à Toulouse. Le spectacle s'adresse à tous les amateurs d'hum
+ our et de variétés en q\n\nSource\: https://www.toulouse-tourisme.com/ag
+ enda/le-pas-si-late-show/
+URL:https://www.toulouse-tourisme.com/agenda/le-pas-si-late-show/?utm_sourc
+ e=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:51327203-d310-4cb0-83df-84cff43aacc2@news.lavillerose.com
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
@@ -38634,6 +38989,22 @@ DESCRIPTION:Un match d'improvisation théâtrale opposant une équipe fran
 URL:https://www.ticketmaster.fr/fr/manifestation/match-d-impro-france-vs-qu
  ebec-billet/idmanif/679633/idseance/4464251?utm_source=ical&utm_medium=cal
  endar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:33952916-63de-4898-9039-14091108e8df@news.lavillerose.com
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:HOT-DOG
+DESCRIPTION:HOT-DOG est un spectacle présenté au Théâtre du Grand Rond 
+ à Toulouse du 18 au 20 mars 2027. La pièce explore le parcours d'une mal
+ adie\, du diagnostic à la guérison\, en passant par toutes les étapes 
+ émotionnelles du désespoir à la rémission. Elle prend la forme d'un vo
+ yage initiatique\, décrit comme une danse singulière entre vie et mort\,
+  placée sous le regard ironique du destin. Le spectacle s'adresse à ceux
+  qui cherchent un théâtre engagé\, entre gravité et distance poétique
+ .\n\nSource\: https://www.toulouse-tourisme.com/agenda/hot-dog/
+URL:https://www.toulouse-tourisme.com/agenda/hot-dog/?utm_source=ical&utm_m
+ edium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:090ed0cf-55a1-4dca-8d94-420bd65081e7@news.lavillerose.com
@@ -40130,6 +40501,24 @@ URL:https://www.ticketmaster.fr/fr/manifestation/ado-pharaon-billet/idmanif
  toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:7bca1c82-236d-4f53-bef8-6130b934917d@news.lavillerose.com
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Tom Boudet
+DESCRIPTION:Le comédien Tom Boudet se produit à La Comédie de Toulouse l
+ e 10 avril 2027. Le spectacle est classé dans la catégorie Arts & Théâ
+ tre — Comédie\, ce qui laisse supposer un one-man-show ou un spectacle 
+ d'humour. La Comédie de Toulouse est une salle dédiée aux spectacles co
+ miques et au théâtre léger\, bien connue des Toulousains. Les amateurs 
+ de comédie et de spectacle vivant sont le public naturellement visé par 
+ cette représentation.\n\nSource\: https://www.ticketmaster.fr/fr/manifest
+ ation/tom-boudet-billet/idmanif/682880/idseance/4486947
+LOCATION:salle dédiée aux spectacles comiques\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/tom-boudet-billet/idmanif/
+ 682880/idseance/4486947?utm_source=ical&utm_medium=calendar&utm_campaign=t
+ oulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:86f564bc-59dc-454a-8091-b66c74c95d3f@news.lavillerose.com
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
@@ -41218,6 +41607,24 @@ URL:https://www.toulouse-tourisme.com/agenda/mozart-jenkins/?utm_source=ica
  l&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:cc907076-f1e8-4494-aceb-a14eb82a6ce8@news.lavillerose.com
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Trois Contes et Quelques
+DESCRIPTION:La pièce « Trois contes et quelques » d'Emmanuel Adely inves
+ tit le Jardin de la Chapelle de la Grave du 3 au 5 mai 2027. Il s'agit d'u
+ ne réécriture décapante des Contes de Perrault : Peau d'Âne devient Pe
+ au d'Huile\, Le Petit Chaperon rouge se mue en Lou\, et Barbe Bleue en ser
+ ial lover de yacht en palace. Deux comédiens enchaînent travestissements
+  et références aux réseaux sociaux\, tandis qu'un Perrault impassible e
+ n costume d'époque observe la scène. Le ton est tragi-comique et résolu
+ ment féroce\n\nSource\: https://www.toulouse-tourisme.com/agenda/trois-co
+ ntes-et-quelques-2/
+LOCATION:Jardin de la Chapelle de la Grave du 3 au 5 mai 2027\, Toulouse
+URL:https://www.toulouse-tourisme.com/agenda/trois-contes-et-quelques-2/?ut
+ m_source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:f8e05de0-ca66-413f-aa4a-99f64459a6f8@news.lavillerose.com
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -41234,6 +41641,24 @@ LOCATION:salle de spectacle du Casino Barrière\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/houria-les-yeux-verts-bill
  et/idmanif/676934/idseance/4445669?utm_source=ical&utm_medium=calendar&utm
  _campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0c4ddee4-c479-4ce1-873a-95fb2856b715@news.lavillerose.com
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Chantal Goya
+DESCRIPTION:Chantal Goya\, icône des chansons pour enfants\, se produira a
+ u Casino Barrière de Toulouse le 9 mai 2027. Le spectacle est classé dan
+ s la catégorie théâtre jeunesse\, ce qui en fait une sortie familiale p
+ ar excellence. C'est l'occasion pour les petits comme pour les nostalgique
+ s de retrouver les personnages emblématiques de l'univers de l'artiste. L
+ es familles toulousaines intéressées sont invitées à consulter Ticketm
+ aster pour les disponibilités et tarifs.\n\nSource\: https://www.ticketma
+ ster.fr/fr/manifestation/chantal-goya-billet/idmanif/683147/idseance/44878
+ 47
+URL:https://www.ticketmaster.fr/fr/manifestation/chantal-goya-billet/idmani
+ f/683147/idseance/4487847?utm_source=ical&utm_medium=calendar&utm_campaign
+ =toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:1d606bba-f3eb-4186-8d65-d5a56bcc6aa0@news.lavillerose.com
@@ -43358,21 +43783,18 @@ URL:https://www.ticketmaster.fr/fr/manifestation/nordine-ganso-billet/idman
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:f5873abd-28b6-4482-9bf7-dfad607d0729@news.lavillerose.com
-DTSTART;VALUE=DATE:20271110
-DTEND;VALUE=DATE:20271111
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
 SUMMARY:Arnaud Tsamere
-DESCRIPTION:Le comédien et humoriste Arnaud Tsamere se produira au Casino 
- Barrière de Toulouse le 10 novembre 2027. Ce spectacle de comédie s'insc
- rit dans la catégorie Arts & Théâtre\, et sera accueilli dans la salle 
- de spectacles de cet établissement toulousain. Arnaud Tsamere est connu d
- u grand public notamment grâce à ses passages télévisés et ses one-ma
- n-shows. Les amateurs d'humour pourront réserver leurs places via Ticketm
- aster.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/arnaud-tsa
- mere-billet/idmanif/644821/idtier/18864121
-LOCATION:salle de spectacles de cet établissement toulousain\, Toulouse
+DESCRIPTION:Le comique Arnaud Tsamere se produira au Casino Barrière de To
+ ulouse le 11 novembre 2027. Ce spectacle de comédie s'inscrit dans la cat
+ égorie Arts & Théâtre. Les amateurs d'humour pourront retrouver l'humor
+ iste dans ce lieu emblématique toulousain. Les informations de billetteri
+ e sont disponibles via Ticketmaster.\n\nSource\: https://www.ticketmaster.
+ fr/fr/manifestation/arnaud-tsamere-billet/idmanif/644821/idseance/4487843
 URL:https://www.ticketmaster.fr/fr/manifestation/arnaud-tsamere-billet/idma
- nif/644821/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaig
- n=toulouse-agenda
+ nif/644821/idseance/4487843?utm_source=ical&utm_medium=calendar&utm_campai
+ gn=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:7c1efb33-f0d8-4ded-87ad-153c0b042472@news.lavillerose.com
@@ -43493,6 +43915,23 @@ LOCATION:salle de concert emblématique de Ramonville-Saint-Agne\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/izia-billet/idmanif/662144
  /idseance/4354769?utm_source=ical&utm_medium=calendar&utm_campaign=toulous
  e-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:2d73fcef-9fc1-421a-b952-3fa6eaa3f160@news.lavillerose.com
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271128
+SUMMARY:Karim Duval
+DESCRIPTION:Le comédien Karim Duval se produit à La Comédie de Toulouse 
+ les 26 et 27 novembre 2027. Deux représentations sont programmées sur de
+ ux soirs consécutifs dans cette salle toulousaine dédiée au spectacle v
+ ivant. Le spectacle est classé dans la catégorie comédie/humour. Les am
+ ateurs de stand-up et d'humour auront ainsi deux occasions de voir ce one-
+ man-show.\n\nSource\: https://www.ticketmaster.fr/fr/manifestation/karim-d
+ uval-billet/idmanif/683173/idseance/4487912
+LOCATION:salle toulousaine dédiée au spectacle vivant\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/karim-duval-billet/idmanif
+ /683173/idseance/4487912?utm_source=ical&utm_medium=calendar&utm_campaign=
+ toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:7146c207-fcfd-42ad-ac35-ab19e2c11efb@news.lavillerose.com
@@ -44318,6 +44757,23 @@ DESCRIPTION:Le spectacle Roméo & Juliette sera présenté au Zénith Toulo
 LOCATION:salle incontou\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/romeo-juliette-billet/idma
  nif/654498/idtier/18864121?utm_source=ical&utm_medium=calendar&utm_campaig
+ n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:6413062e-0626-4de9-a378-007a3f2ff0f5@news.lavillerose.com
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+SUMMARY:Meryem Benoua
+DESCRIPTION:La comédienne Meryem Benoua se produira au Casino Barrière de
+  Toulouse le 25 avril 2028. Ce spectacle de comédie s'inscrit dans la cat
+ égorie Arts & Théâtre. Le Casino Barrière est une salle de spectacle r
+ econnue à Toulouse\, accueillant régulièrement des artistes de scène. 
+ L'événement s'adresse aux amateurs d'humour et de one-woman-show.\n\nSou
+ rce\: https://www.ticketmaster.fr/fr/manifestation/meryem-benoua-billet/id
+ manif/682197/idseance/4483759
+LOCATION:salle de spectacle reconnue\, Toulouse
+URL:https://www.ticketmaster.fr/fr/manifestation/meryem-benoua-billet/idman
+ if/682197/idseance/4483759?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT

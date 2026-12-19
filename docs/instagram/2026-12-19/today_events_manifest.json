@@ -1,0 +1,154 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:e3cfba9a-8ba3-4df4-9bc6-382c73b7283f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "La Chute de Camus au Théâtre du Pont Neuf",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-CHUTE-SORANO.jpg",
+    "file": "cluster_e3cfba9a-8ba3-4df4-9bc6-382c73b7283f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:5a9b63db-05bc-43b7-848d-c36086743c66",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Romances Givrées au Théâtre Le Fil à Plomb pour les fêtes",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LA-SEMAINE-DU-GRAND-I-ALLEZ-RACONTE-2.jpg",
+    "file": "cluster_5a9b63db-05bc-43b7-848d-c36086743c66_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:05347e23-c7c3-4178-b14d-f4d00b5b0664",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Hancock en Stock rend hommage à Herbie Hancock au Taquin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CONCERT-2.jpg",
+    "file": "cluster_05347e23-c7c3-4178-b14d-f4d00b5b0664_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:63bbc1a4-5780-4e4d-893f-7928f553b6cf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Tour du Monde en 80 Jours au Café Théâtre Les 3T",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-TOUR-DU-MONDE-EN-80-JOURS-3T.jpg",
+    "file": "cluster_63bbc1a4-5780-4e4d-893f-7928f553b6cf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:3d2e1c5f-c8ad-462e-beef-66113a0f216f",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Trois Mousquetaires en ballet à l'Opéra National du Capitole",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LES-TROIS-MOUSQUETAIRES.jpg",
+    "file": "cluster_3d2e1c5f-c8ad-462e-beef-66113a0f216f_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:c425eb6e-50a4-477e-9a21-bfa90e66834c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Académie des Lutins de Noël à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ACADEMIE-DES-LUTINS-DE-NOEL.jpg",
+    "file": "cluster_c425eb6e-50a4-477e-9a21-bfa90e66834c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:862fa3f1-22ab-44cb-9429-0b4cb23b47bf",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle de Noël déjanté « Le Pire Noël n'existe pas » au Studio 55",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-PIRE-NOEL-N-EXISTE-PAS.jpg",
+    "file": "cluster_862fa3f1-22ab-44cb-9429-0b4cb23b47bf_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:e31f71b6-3480-4d76-843e-c5f5d5208375",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "K-Pop Shadow Hunters en spectacle à Labège en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_e31f71b6-3480-4d76-843e-c5f5d5208375_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:ccd47481-feb3-40f2-9ec0-eda3e57f6948",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Lulu et la Merveilleuse Petite Boutique à La Petite Comédie",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_ccd47481-feb3-40f2-9ec0-eda3e57f6948_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:d6dc8b76-31cb-4397-b4d2-248c4b427f89",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Le Meilleur de l'Homme c'est sa Femme » au 3T d'À Côté",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_d6dc8b76-31cb-4397-b4d2-248c4b427f89_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:f701f089-bcc6-497d-aaf1-92c6f179383d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Balade de Noël des Motards au Hall 8 : solidarité et parade",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/motard-copie.jpg",
+    "file": "cluster_f701f089-bcc6-497d-aaf1-92c6f179383d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c",
+    "format": "story",
+    "source": "ticketmaster",
+    "category": "event",
+    "title": "Le Vœu de Grelotte pour Noël au Théâtre des Grands Enfants",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f4ea6d51-4996-4a3b-a770-5baf0964e39c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:1fa40ba3-f9a1-4380-9354-e471903d3972",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Réveillon chic au Bada avec la cheffe Inès Gabarrot",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b23b596e133a292bd069f92/hd/image.png?v=2",
+    "file": "cluster_1fa40ba3-f9a1-4380-9354-e471903d3972_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 500
+  }
+]
