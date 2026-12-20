@@ -99,23 +99,6 @@ URL:https://www.clutchmag.fr/evenements#2026-12-10-jeudi-10-decembre-0?utm_
  source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:677a1adc-95d0-4cb4-bc55-17d57c50ba4d@news.lavillerose.com
-DTSTART;VALUE=DATE:20251210
-DTEND;VALUE=DATE:20251211
-SUMMARY:Festival Humanophones
-DESCRIPTION:Le Festival Humanophones investit la MJC Pont-des-Demoiselles d
- u jeudi 10 décembre jusqu'à dimanche pour quatre jours de musique corpor
- elle. Fondée en 2013 par Rémi Leclerc\, la Compagnie des Humanophones fa
- it du corps le seul instrument — voix\, mains\, pieds — et a joué son
-  spectacle Corpus plus de 250 fois dans le monde. Au programme : trois soi
- rées de concerts avec des créations comme Corpus\, Antropus\, Le Dilemme
-  du hérisson et Human'Orchestra\, des scènes ouvertes\, des jams\, et tr
- ois journées d\n\nSource\: https://www.lessentiel.fr/newsletter/toulouse/
- 2026-12-10#57900
-URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-10#57900?utm_sour
- ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:40f2afba-d987-497b-a986-9e98f13c476c@news.lavillerose.com
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
@@ -31832,6 +31815,27 @@ URL:https://www.ticketmaster.fr/fr/manifestation/on-est-tous-portes-sur-la-
  calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:22ab69e2-ebfd-4f1f-99e6-7c0d77211460@news.lavillerose.com
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Une crèche géante de Sœur Mercédès\, 86 ans\, à la basilique 
+ Saint-Sernin
+DESCRIPTION:Depuis le 17 décembre 2026\, une crèche monumentale est expos
+ ée à la basilique Saint-Sernin de Toulouse\, œuvre de Sœur Mercédès\
+ , religieuse bénédictine de l'abbaye Sainte-Scholastique de Dourgne dans
+  le Tarn\, âgée de 86 ans. L'ensemble compte 13 statues entièrement mod
+ elées à la main\, chacune façonnée avec 70 kg de terre crue puis cuite
+ \, dans un style inspiré de l'art roman. Cette création représente l'ab
+ outissement de soixante années de pratique sculptural pour la religieuse\
+ , qui a reçu une auto\n\nSource\: https://actu.fr/occitanie/toulouse_3155
+ 5/une-creche-geante-a-toulouse-pour-les-fetes-de-noel-et-c-est-soeur-merce
+ des-86-ans-qui-l-a-fabriquee-toute-seule_65196613.html
+URL:https://actu.fr/occitanie/toulouse_31555/une-creche-geante-a-toulouse-p
+ our-les-fetes-de-noel-et-c-est-soeur-mercedes-86-ans-qui-l-a-fabriquee-tou
+ te-seule_65196613.html?utm_source=ical&utm_medium=calendar&utm_campaign=to
+ ulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:4e44a0fc-122b-47f9-97ed-144ae92357d0@news.lavillerose.com
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -32197,18 +32201,18 @@ BEGIN:VEVENT
 UID:cluster:ea08f104-ae59-47a6-90d6-f8ffeabf2209@news.lavillerose.com
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Manifestations du 19 décembre à Toulouse : interdictions et trans
- ports perturbés
-DESCRIPTION:De nombreuses actions de mobilisation sociale sont prévues à 
- Toulouse et en Haute-Garonne le samedi 19 décembre\, portées par des gil
- ets jaunes\, lycéens\, étudiants et syndicats. La préfecture de Haute-G
- aronne a annoncé l'interdiction des rassemblements revendicatifs non déc
- larés dans le centre-ville de Toulouse du samedi 6 h au dimanche 18 h. Ma
- lgré cette interdiction\, au moins quatre manifestations non déclarées 
- sont annoncées à partir de 14 h\, notamment à Jeanne-d'Arc\, Jean-Jaur
- ès\, Esquirol et \n\nSource\: https://actu.fr/occitanie/toulouse_31555/ma
- nifestations-du-19-decembre-a-quoi-faut-il-s-attendre-a-toulouse-et-en-hau
- te-garonne_65177339.html
+SUMMARY:Manifestation du 19 décembre à Toulouse : incidents et 20 interpe
+ llations
+DESCRIPTION:Plusieurs milliers de personnes ont manifesté à Toulouse ce s
+ amedi 19 décembre pour l'« acte X » de la mobilisation contre la vie ch
+ ère\, réunissant lycéens\, étudiants et Gilets jaunes. La préfecture 
+ de Haute-Garonne avait interdit les rassemblements revendicatifs non décl
+ arés dans le centre-ville du 19 au 20 décembre\, mais quatre manifestati
+ ons non déclarées ont néanmoins eu lieu à partir de 14h. Des incidents
+  ont éclaté dans l'après-midi à Compans-Caffarelli — poubelles incen
+ diées\, mobilier urb\n\nSource\: https://actu.fr/occitanie/toulouse_31555
+ /manifestations-du-19-decembre-a-quoi-faut-il-s-attendre-a-toulouse-et-en-
+ haute-garonne_65177339.html
 URL:https://actu.fr/occitanie/toulouse_31555/manifestations-du-19-decembre-
  a-quoi-faut-il-s-attendre-a-toulouse-et-en-haute-garonne_65177339.html?utm
  _source=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
@@ -32251,6 +32255,27 @@ URL:https://actu.fr/occitanie/toulouse_31555/retraites-mais-motives-ces-med
  ecins-veulent-ouvrir-un-centre-de-sante-inedit-a-toulouse-et-ils-comptent-
  sur-votre-aide_65151377.html?utm_source=ical&utm_medium=calendar&utm_campa
  ign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:e1319344-caf0-4102-b8f6-2badb049e84f@news.lavillerose.com
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+SUMMARY:Noël à la Halle de la Machine
+DESCRIPTION:La Halle de la Machine à Toulouse propose une programmation sp
+ éciale pour les fêtes de fin d'année\, avec Astérion le Minotaure en v
+ edette sur la Piste des Géants. L'attraction phare de 2026\, l'Aéroflora
+ le II — une serre géante de 15 mètres de haut pesant huit tonnes — v
+ iendra amplifier la magie de Noël. Le musicien Mino Malan se produira les
+  27 et 28 décembre\, mêlant violons\, guitare\, percussions et chant au 
+ milieu des machines. Le Déjeuner des Petites Mécaniques proposera égale
+ ment des spéciali\n\nSource\: https://actu.fr/occitanie/toulouse_31555/as
+ terion-le-minotaure-fete-noel-a-la-halle-de-la-machine-a-toulouse-decouvre
+ z-toute-la-programmation_65164410.html
+LOCATION:Halle de la Machine\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/asterion-le-minotaure-fete-noe
+ l-a-la-halle-de-la-machine-a-toulouse-decouvrez-toute-la-programmation_651
+ 64410.html?utm_source=ical&utm_medium=calendar&utm_campaign=toulouse-agend
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:36bf7292-a6e6-4289-9170-19fef1b12906@news.lavillerose.com
@@ -33263,6 +33288,24 @@ LOCATION:salle de théâtre toulousaine\, Toulouse
 URL:https://www.ticketmaster.fr/fr/manifestation/chers-parents-billet/idman
  if/664356/idseance/4365153?utm_source=ical&utm_medium=calendar&utm_campaig
  n=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:2b846f74-1fe2-46fc-9d5e-964e47f04feb@news.lavillerose.com
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:TFC – Angers SCO
+DESCRIPTION:Le TFC reçoit Angers SCO le samedi 2 janvier 2027 à 21h au St
+ adium de Toulouse\, dans le cadre de la 15e journée de Ligue 1 McDonald's
+ . Actu Toulouse organise un jeu-concours permettant de remporter des place
+ s pour ce match. Pour participer\, il faut remplir un formulaire avant le 
+ lundi 28 décembre 2026 à 15h. Les gagnants reçoivent deux places chacun
+  et seront contactés par téléphone.\n\nSource\: https://actu.fr/occitan
+ ie/toulouse_31555/jeu-des-places-a-gagner-pour-le-match-tfc-contre-angers-
+ au-stadium-de-toulouse_65196464.html
+LOCATION:Stadium de Toulouse\, Toulouse
+URL:https://actu.fr/occitanie/toulouse_31555/jeu-des-places-a-gagner-pour-l
+ e-match-tfc-contre-angers-au-stadium-de-toulouse_65196464.html?utm_source=
+ ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:73b8a3c8-9228-482f-a7aa-0351bede1630@news.lavillerose.com

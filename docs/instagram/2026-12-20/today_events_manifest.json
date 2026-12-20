@@ -1,0 +1,88 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c425eb6e-50a4-477e-9a21-bfa90e66834c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Académie des Lutins de Noël à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ACADEMIE-DES-LUTINS-DE-NOEL.jpg",
+    "file": "cluster_c425eb6e-50a4-477e-9a21-bfa90e66834c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c",
+    "format": "story",
+    "source": "ticketmaster",
+    "category": "event",
+    "title": "Le Vœu de Grelotte pour Noël au Théâtre des Grands Enfants",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f4ea6d51-4996-4a3b-a770-5baf0964e39c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:36bf7292-a6e6-4289-9170-19fef1b12906",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "OKIDOK présente 'In Petto' à Saint-Orens-de-Gameville",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_36bf7292-a6e6-4289-9170-19fef1b12906_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:88cafe11-8284-47b4-acb1-e69dbf712b52",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Casse-Noisette au Casino Barrière de Toulouse en décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/cf0/e3e32db3-adac-486f-b78d-7c8857f8bcf0_106191_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_88cafe11-8284-47b4-acb1-e69dbf712b52_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:8f0fa306-a686-4634-8cf5-97bfb018fae4",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée « Grandes et Petites Affaires Criminelles » à l'Office de Tourisme",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Cour-Henri-IV---Capitole-copie-2.jpg",
+    "file": "cluster_8f0fa306-a686-4634-8cf5-97bfb018fae4_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:075b44c9-5981-473c-a191-1a7a2445521b",
+    "format": "story",
+    "source": "toulouscope",
+    "category": "event",
+    "title": "Journée familiale gratuite années folles à l'Envol des Pionniers",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6b22a9437f2d5f185800199c/hd/image.jpg?v=1",
+    "file": "cluster_075b44c9-5981-473c-a191-1a7a2445521b_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 675
+  },
+  {
+    "cluster_id": "cluster:c324136a-f668-40d3-9ffa-e0ff0961e1f7",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Brocante de Noël sur les Allées François Verdier",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/brocante-de-Noel-toulouse.jpg",
+    "file": "cluster_c324136a-f668-40d3-9ffa-e0ff0961e1f7_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
