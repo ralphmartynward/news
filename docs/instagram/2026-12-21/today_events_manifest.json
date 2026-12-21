@@ -1,0 +1,66 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c425eb6e-50a4-477e-9a21-bfa90e66834c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Académie des Lutins de Noël à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ACADEMIE-DES-LUTINS-DE-NOEL.jpg",
+    "file": "cluster_c425eb6e-50a4-477e-9a21-bfa90e66834c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c",
+    "format": "story",
+    "source": "ticketmaster",
+    "category": "event",
+    "title": "Le Vœu de Grelotte pour Noël au Théâtre des Grands Enfants",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f4ea6d51-4996-4a3b-a770-5baf0964e39c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:0ad406be-3937-493d-ab0d-f9ac95011184",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite enfants sur les lanternes magiques au Musée Paul Dupuy",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/-LesMirettes-scaled-copie.jpg",
+    "file": "cluster_0ad406be-3937-493d-ab0d-f9ac95011184_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:8a92e388-8a38-48a2-acba-d5d98523d7c6",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Marché de Noël à L'Odyssée : artisanat et produits locaux",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MARCHE-DE-NOEL-11.jpg",
+    "file": "cluster_8a92e388-8a38-48a2-acba-d5d98523d7c6_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:b34f4b4a-a8cb-43b6-8bf1-c49e651fa128",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Activités en famille pour les vacances à la Fondation Bemberg",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/COLLECTION-BEMBERG.jpg",
+    "file": "cluster_b34f4b4a-a8cb-43b6-8bf1-c49e651fa128_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
