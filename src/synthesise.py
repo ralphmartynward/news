@@ -9,8 +9,12 @@ from typing import Any
 
 from anthropic import Anthropic
 
-MODEL = "claude-sonnet-4-6"
-MAX_TOKENS = 2000
+MODEL = "claude-sonnet-5-6"
+# This model always thinks, and thinking counts toward max_tokens, so the limits
+# leave room for it on top of the JSON. Low effort keeps thinking (and cost) down.
+OUTPUT_CONFIG = {"effort": "low"}
+MAX_TOKENS = 8000
+DATE_MAX_TOKENS = 2000
 EXCERPT_CHARS = 1500
 PROMPT_PATH = Path("prompts/synthesise.md")
 
@@ -109,6 +113,7 @@ def synthesise(items: list[dict[str, Any]]) -> dict[str, Any] | None:
     msg = _client().messages.create(
         model=MODEL,
         max_tokens=MAX_TOKENS,
+        output_config=OUTPUT_CONFIG,
         system=[{
             "type": "text",
             "text": _build_system(),
@@ -198,7 +203,8 @@ def extract_event_dates(cluster: dict[str, Any]) -> tuple[str | None, str | None
     )
     msg = _client().messages.create(
         model=MODEL,
-        max_tokens=200,
+        max_tokens=DATE_MAX_TOKENS,
+        output_config=OUTPUT_CONFIG,
         messages=[{"role": "user", "content": prompt}],
     )
     _record_usage("date backfill", msg.usage)
