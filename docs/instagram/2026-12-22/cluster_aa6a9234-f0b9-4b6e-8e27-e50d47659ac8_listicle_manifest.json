@@ -1,0 +1,82 @@
+{
+  "type": "listicle_carousel",
+  "cluster_id": "cluster:aa6a9234-f0b9-4b6e-8e27-e50d47659ac8",
+  "title": "Entrée gratuite dans 8 musées et monuments de Toulouse",
+  "ig_caption": "8 musées toulousains gratuits ce jour\nCollections permanentes accessibles à tous\nIdéal pour débuter l'année en culture",
+  "ig_caption_long": "Un beau cadeau de début d'année : le 3 janvier 2027, l'entrée est gratuite dans 8 musées et monuments de Toulouse ! Du musée des Augustins aux Abattoirs, en passant par le Muséum d'histoire naturelle et la Chapelle de La Grave, c'est l'occasion parfaite de (re)découvrir le patrimoine toulousain sans dépenser un centime. Seules les expositions temporaires restent payantes, et le musée Georges-Labit reste fermé pour travaux. Une journée idéale en famille ou entre amis pour explorer l'histoire et la culture de la Ville Rose.",
+  "ig_hashtags": "[\"toulouse\", \"sortiraToulouse\", \"toulouse2027\", \"museestoulouse\", \"gratuit\", \"patrimoine\", \"museedesaugustins\", \"lesabattoirs\", \"quaidessavoirs\", \"museesaintraymond\", \"muséumdenhistoirenaturelle\", \"museePaulDupuy\", \"chateaudeau\", \"chapelledelagrave\", \"culturetoulouse\", \"familletoulouse\", \"visitertoulouse\", \"toulousepatrimoine\", \"sortirestoulouse\", \"villerose\", \"artettoulouse\", \"toulouselove\"]",
+  "ig_mention": "toulouse_tourisme",
+  "venue": "Divers lieux, Toulouse",
+  "slides": [
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_cover.jpg",
+      "type": "cover",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_01.jpg",
+      "type": "item",
+      "title": "Musée Saint-Raymond",
+      "location": "Musée Saint-Raymond, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_02.jpg",
+      "type": "item",
+      "title": "Muséum d'histoire naturelle",
+      "location": "Muséum d'histoire naturelle, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_03.jpg",
+      "type": "item",
+      "title": "Musée Paul Dupuy",
+      "location": "Musée Paul Dupuy, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_04.jpg",
+      "type": "item",
+      "title": "Le Château d'Eau",
+      "location": "Château d'Eau, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_05.jpg",
+      "type": "item",
+      "title": "Les Abattoirs",
+      "location": "Les Abattoirs, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_06.jpg",
+      "type": "item",
+      "title": "Quai des Savoirs & Quai des Petits",
+      "location": "Quai des Savoirs, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_07.jpg",
+      "type": "item",
+      "title": "Musée des Augustins",
+      "location": "Musée des Augustins, Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "cluster_aa6a9234-f0b9-4b6e-8e27-e50d47659ac8_listicle_08.jpg",
+      "type": "item",
+      "title": "Chapelle de La Grave",
+      "location": "Chapelle de La Grave, Toulouse",
+      "img_width": 860,
+      "img_height": 650
+    }
+  ]
+}

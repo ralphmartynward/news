@@ -1,0 +1,99 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c425eb6e-50a4-477e-9a21-bfa90e66834c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Académie des Lutins de Noël à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ACADEMIE-DES-LUTINS-DE-NOEL.jpg",
+    "file": "cluster_c425eb6e-50a4-477e-9a21-bfa90e66834c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:f4ea6d51-4996-4a3b-a770-5baf0964e39c",
+    "format": "story",
+    "source": "ticketmaster",
+    "category": "event",
+    "title": "Le Vœu de Grelotte pour Noël au Théâtre des Grands Enfants",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f4ea6d51-4996-4a3b-a770-5baf0964e39c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:e5d798fe-ff87-4b4c-b730-b1df50547654",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Cabaret Iconiq' de Noël au Théâtre du Pavé",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CABARET-DE-NOEL.jpg",
+    "file": "cluster_e5d798fe-ff87-4b4c-b730-b1df50547654_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6f739357-57f4-47af-86b1-d2aac13e3f00",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Toulousains Refont les Fêtes au Studio 55",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LES-TOULOUSAINS-REFONT-LES-FETES.jpg",
+    "file": "cluster_6f739357-57f4-47af-86b1-d2aac13e3f00_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:fa0641cc-a721-4013-a7f8-b4e063cfdf15",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Circuit Énigme : visite ludique en famille dans Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Visite-guidee-famille-enigme-copie.jpg",
+    "file": "cluster_fa0641cc-a721-4013-a7f8-b4e063cfdf15_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:c3742950-c79b-459e-9321-c4761b3ad1ec",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite contée pour enfants à la Fondation Bemberg",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/VISITE-CONTEE-BEMBERG.jpg",
+    "file": "cluster_c3742950-c79b-459e-9321-c4761b3ad1ec_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:a5bdc581-32de-46a1-a2c6-386e769365d1",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Oratorio de Noël à la Basilique Notre-Dame-de-la-Daurade",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/ORATORIO-DE-NOEL.jpg",
+    "file": "cluster_a5bdc581-32de-46a1-a2c6-386e769365d1_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:1c1c6ca6-6198-4a0c-aa0b-4102a8dca765",
+    "format": "story",
+    "source": "lessentiel",
+    "category": "event",
+    "title": "Ateliers avions en polystyrène pour les familles à Aeroscopia",
+    "image_url": "https://www.lessentiel.fr/sites/lessentiel/files/styles/crop_thumbnail/public/2026-12/capture-d-ecran--le-2026-12-18-a-13.24.27.png?itok=oEjbNC1U",
+    "file": "cluster_1c1c6ca6-6198-4a0c-aa0b-4102a8dca765_event_story.jpg",
+    "img_width": 900,
+    "img_height": 506
+  }
+]
