@@ -61,6 +61,7 @@ MIGRATIONS = [
     "ALTER TABLE items ADD COLUMN event_end TEXT",
     "ALTER TABLE clusters ADD COLUMN lat REAL",
     "ALTER TABLE clusters ADD COLUMN lon REAL",
+    "ALTER TABLE clusters ADD COLUMN date_checked_at TEXT",
 ]
 
 
@@ -372,28 +373,32 @@ def clusters_needing_synthesis(conn: sqlite3.Connection) -> list[str]:
     return [r["cluster_id"] for r in rows]
 
 
-def reset_wrong_year_event_dates(conn: sqlite3.Connection, expected_year: int | None = None) -> int:
-    """Clear event_start/end for clusters whose year has already passed.
+def repair_wrong_year_event_dates(conn: sqlite3.Connection) -> tuple[int, int]:
+    """Fix event dates that were given the wrong year. Returns (rolled, reset).
 
-    Synthesis sometimes infers the wrong year when the source text says 'samedi 23 mai'
-    without an explicit year -- the failure mode always lands on a year that's already
-    passed (Claude defaults to a year it "knows about" rather than projecting forward),
-    never a year too far in the future.  Resetting lets the backfill re-extract with the
-    correct year assumption.  Legitimately far-out events (e.g. festivals/residencies
-    already announced a year or more ahead, which Ticketmaster surfaces well in advance)
-    are not wrong and must be left alone, so there is deliberately no upper bound here --
-    only reject years strictly before the current one.
+    Dates are judged against when the cluster was written up, never against
+    today: comparing with the current year would wipe every valid past event
+    each 1 January and have them re-dated into the new year.
+
+    - event_end before event_start (e.g. Dec 11 -> Jan 5 of the same year):
+      the end belongs to the following year, so roll it forward.
+    - event over long before the write-up: a digest doesn't announce events
+      that ended about a year ago, so the year is wrong. Clear the dates so the
+      backfill can try once more. 300 days leaves alone most long-running
+      exhibitions, which often have only a (genuinely old) start date.
     """
-    if expected_year is None:
-        expected_year = datetime.now(timezone.utc).year
-    cur = conn.execute(
+    rolled = conn.execute(
+        "UPDATE clusters SET event_end = date(event_end, '+1 year') "
+        "WHERE category = 'event' AND event_end < event_start "
+        "AND date(event_end, '+1 year') >= event_start"
+    ).rowcount
+    reset = conn.execute(
         "UPDATE clusters SET event_start = NULL, event_end = NULL "
         "WHERE category = 'event' AND event_start IS NOT NULL "
-        "AND event_start < ?",
-        (f"{expected_year}-01-01",),
-    )
+        "AND COALESCE(event_end, event_start) < date(last_synthesised_at, '-300 days')"
+    ).rowcount
     conn.commit()
-    return cur.rowcount
+    return rolled, reset
 
 
 def clusters_with_bad_event_span(conn: sqlite3.Connection, max_days: int = 7) -> list[str]:
@@ -411,11 +416,23 @@ def clusters_with_bad_event_span(conn: sqlite3.Connection, max_days: int = 7) ->
 
 
 def clusters_needing_event_dates(conn: sqlite3.Connection) -> list[str]:
-    """Event clusters that are missing a structured event_start date."""
+    """Event clusters missing event_start whose text hasn't been re-checked yet.
+
+    The stored text never changes, so asking again gives the same answer:
+    each cluster gets one backfill attempt (see mark_date_checked)."""
     rows = conn.execute(
-        "SELECT cluster_id FROM clusters WHERE category = 'event' AND event_start IS NULL"
+        "SELECT cluster_id FROM clusters WHERE category = 'event' "
+        "AND event_start IS NULL AND date_checked_at IS NULL"
     ).fetchall()
     return [r["cluster_id"] for r in rows]
+
+
+def mark_date_checked(conn: sqlite3.Connection, cluster_id: str) -> None:
+    conn.execute(
+        "UPDATE clusters SET date_checked_at = ? WHERE cluster_id = ?",
+        (datetime.now(timezone.utc).isoformat(), cluster_id),
+    )
+    conn.commit()
 
 
 def clusters_needing_geocode(conn: sqlite3.Connection) -> list[dict[str, Any]]:

@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import os
+from collections import Counter
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -12,13 +14,18 @@ MAX_TOKENS = 2000
 EXCERPT_CHARS = 1500
 PROMPT_PATH = Path("prompts/synthesise.md")
 
+_USAGE_FIELDS = (
+    "input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens",
+)
+_usage: dict[str, Counter] = {}  # token totals for this run, by call type
+
 
 class SynthesiseError(RuntimeError):
     pass
 
 
 def _client() -> Anthropic:
-    return Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
+    return Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], timeout=120, max_retries=2)
 
 
 def _format_items(items: list[dict[str, Any]]) -> str:
@@ -31,16 +38,47 @@ def _format_items(items: list[dict[str, Any]]) -> str:
     return "\n\n---\n\n".join(blocks)
 
 
-def _build_prompt(items: list[dict[str, Any]]) -> str:
-    import datetime as _dt
+def _build_system() -> str:
+    """Static instructions. Must be byte-identical for every call in a run, or
+    prompt caching silently stops working: per-cluster values belong in
+    _build_user_message."""
     template = PROMPT_PATH.read_text(encoding="utf-8")
+    return template.replace("{year}", str(date.today().year))
+
+
+def _build_user_message(items: list[dict[str, Any]]) -> str:
     sources = sorted({it.get("source", "") for it in items if it.get("source")})
     return (
-        template.replace("{N}", str(len(items)))
-        .replace("{sources}", ", ".join(sources))
-        .replace("{items}", _format_items(items))
-        .replace("{year}", str(_dt.datetime.now().year))
+        f"Reference date (only for choosing the year of a date): {date.today().isoformat()}\n"
+        f"This cluster has {len(items)} item(s), from sources: {', '.join(sources)}.\n\n"
+        f"Items:\n\n{_format_items(items)}\n\n"
+        "Return ONLY the JSON object."
     )
+
+
+def _record_usage(label: str, usage: Any) -> None:
+    totals = _usage.setdefault(label, Counter())
+    totals["calls"] += 1
+    for field in _USAGE_FIELDS:
+        totals[field] += getattr(usage, field, None) or 0
+
+
+def usage_summary() -> list[str]:
+    """One log line per call type with this run's token totals."""
+    return [
+        f"usage[{label}]: {t['calls']} call(s) on {MODEL} — "
+        f"input {t['input_tokens']}, cache write {t['cache_creation_input_tokens']}, "
+        f"cache read {t['cache_read_input_tokens']}, output {t['output_tokens']}"
+        for label, t in _usage.items()
+    ]
+
+
+def _response_text(msg: Any) -> str:
+    """Join text blocks; newer models can put thinking blocks before the text."""
+    text = "".join(b.text for b in msg.content if b.type == "text")
+    if not text:
+        raise SynthesiseError(f"no text in response (stop_reason={msg.stop_reason})")
+    return text
 
 
 def _extract_json(text: str) -> str:
@@ -68,15 +106,19 @@ def synthesise(items: list[dict[str, Any]]) -> dict[str, Any] | None:
     if not items:
         raise SynthesiseError("synthesise called with empty items")
 
-    prompt = _build_prompt(items)
     msg = _client().messages.create(
         model=MODEL,
         max_tokens=MAX_TOKENS,
-        messages=[{"role": "user", "content": prompt}],
+        system=[{
+            "type": "text",
+            "text": _build_system(),
+            "cache_control": {"type": "ephemeral"},
+        }],
+        messages=[{"role": "user", "content": _build_user_message(items)}],
     )
+    _record_usage("synthesis", msg.usage)
 
-    raw_text = msg.content[0].text
-    extracted = _extract_json(raw_text)
+    extracted = _extract_json(_response_text(msg))
     try:
         data = json.loads(extracted)
     except json.JSONDecodeError as e:
@@ -130,7 +172,9 @@ def extract_event_dates(cluster: dict[str, Any]) -> tuple[str | None, str | None
     """Lightweight date extraction for event clusters whose items have been pruned.
 
     Uses the cluster's stored title + summary rather than re-fetching source items.
-    Returns (event_start, event_end) as ISO strings or (None, None).
+    Returns (event_start, event_end) as ISO strings, or (None, None) if the text
+    has no usable date. Raises SynthesiseError/ValueError if the reply can't be
+    parsed, and lets API errors through so the caller can retry those.
     """
     title = (cluster.get("title") or "").strip()
     summary = (cluster.get("summary") or "").strip()
@@ -147,21 +191,16 @@ def extract_event_dates(cluster: dict[str, Any]) -> tuple[str | None, str | None
         "— these are only valid at publication time and will produce wrong dates during backfill. "
         "Return null if only relative expressions are present.\n"
         "- event_end: only for genuinely continuous multi-day events, not discrete separate dates.\n"
-        f"- Assume year {__import__('datetime').datetime.now().year} unless stated.\n\n"
+        f"- This entry was written on {(cluster.get('last_synthesised_at') or '')[:10]}. If no year is stated, "
+        "pick the one that puts the date closest to then (in an entry written in December, "
+        "'5 janvier' means the following January).\n\n"
         'Return ONLY: {"event_start": "YYYY-MM-DD" or null, "event_end": "YYYY-MM-DD" or null}'
     )
-    try:
-        msg = _client().messages.create(
-            model=MODEL,
-            max_tokens=60,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        raw = msg.content[0].text.strip()
-        start = raw.find("{")
-        end = raw.rfind("}")
-        if start != -1 and end > start:
-            data = json.loads(raw[start:end + 1])
-            return data.get("event_start") or None, data.get("event_end") or None
-    except Exception:
-        pass
-    return None, None
+    msg = _client().messages.create(
+        model=MODEL,
+        max_tokens=200,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    _record_usage("date backfill", msg.usage)
+    data = json.loads(_extract_json(_response_text(msg)))
+    return data.get("event_start") or None, data.get("event_end") or None

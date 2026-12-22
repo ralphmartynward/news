@@ -209,14 +209,14 @@ def _cluster_today(items: list[dict[str, Any]]):
 def _synthesise_clusters(conn, touched_cluster_ids: set[str]) -> None:
     """Synthesise clusters that are touched today OR lack a synthesis row
     (backfill for clusters cached before Anthropic was available)."""
-    from src.synthesise import SynthesiseError, synthesise
+    from src.synthesise import SynthesiseError, synthesise, usage_summary
 
     # Reset event dates for clusters whose span is suspiciously long (discrete
     # dates mistaken for a continuous range). Clearing them here means they're
     # picked up by the date_backfill pass later in this same run.
-    wrong_year = cache_mod.reset_wrong_year_event_dates(conn)
-    if wrong_year:
-        print(f"synthesise: reset {wrong_year} cluster(s) with wrong event year")
+    rolled, wrong_year = cache_mod.repair_wrong_year_event_dates(conn)
+    if rolled or wrong_year:
+        print(f"synthesise: wrong event year — {rolled} end date(s) rolled forward, {wrong_year} cluster(s) reset")
 
     bad_spans = cache_mod.clusters_with_bad_event_span(conn, max_days=90)
     if bad_spans:
@@ -329,11 +329,20 @@ def _synthesise_clusters(conn, touched_cluster_ids: set[str]) -> None:
             continue
         try:
             start, end = extract_event_dates(cluster)
+            cache_mod.mark_date_checked(conn, cid)
             if start:
                 cache_mod.set_event_dates(conn, cid, start, end)
                 print(f"  {cid}: date backfill {start}" + (f"→{end}" if end else ""))
+        except (SynthesiseError, ValueError) as e:
+            # Unusable reply: the same text would likely fail again, so don't re-ask daily.
+            cache_mod.mark_date_checked(conn, cid)
+            print(f"  {cid}: date backfill gave no usable reply — {e}", file=sys.stderr)
         except Exception as e:
+            # API/network failure: left unmarked so the next run retries it.
             print(f"  {cid}: date backfill FAILED — {e}", file=sys.stderr)
+
+    for line in usage_summary():
+        print(line)
 
 
 def _geocode_venues(conn) -> None:

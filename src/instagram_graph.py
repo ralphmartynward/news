@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import os
 import time
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -110,11 +111,11 @@ def _build_weekend_caption(events: list[dict[str, Any]], sat_str: str, sun_str: 
     for i, ev in enumerate(events[:9], 1):
         lines.append(f"{i}. {ev.get('title', '')}")
     lines += ["", "Tous les details sur news.lavillerose.com",
-              "", "#toulouse #lavillerose #toulouse2026 #week-end #sortiraToulouse"]
+              "", f"#toulouse #lavillerose #toulouse{date.today().year} #week-end #sortiraToulouse"]
     return "\n".join(lines)
 
 
-_BASE_TAGS = ["toulouse", "lavillerose", "toulouse2026", "actutoulouse", "sortiraToulouse"]
+_BASE_TAGS = ["toulouse", "lavillerose", f"toulouse{date.today().year}", "actutoulouse", "sortiraToulouse"]
 
 IG_CAPTION_MAX_CHARS = 2200  # Graph API hard limit — never post over this
 

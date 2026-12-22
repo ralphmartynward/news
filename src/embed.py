@@ -9,7 +9,7 @@ MAX_INPUT_CHARS = 4000  # ~500 words; embedding model truncates anyway, this cap
 
 
 def _client() -> OpenAI:
-    return OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+    return OpenAI(api_key=os.environ["OPENAI_API_KEY"], timeout=60, max_retries=2)
 
 
 def embed_text(text: str) -> list[float]:
