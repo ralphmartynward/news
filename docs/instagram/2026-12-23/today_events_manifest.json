@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:c425eb6e-50a4-477e-9a21-bfa90e66834c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "L'Académie des Lutins de Noël à la Comédie de la Roseraie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/L-ACADEMIE-DES-LUTINS-DE-NOEL.jpg",
+    "file": "cluster_c425eb6e-50a4-477e-9a21-bfa90e66834c_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:6f739357-57f4-47af-86b1-d2aac13e3f00",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Toulousains Refont les Fêtes au Studio 55",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LES-TOULOUSAINS-REFONT-LES-FETES.jpg",
+    "file": "cluster_6f739357-57f4-47af-86b1-d2aac13e3f00_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:b0eed8e7-b3da-452f-9c2c-38db0ce07ac4",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert de Noël à la Chapelle Saint-Anne : classique et magie",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/MUSICAME.jpg",
+    "file": "cluster_b0eed8e7-b3da-452f-9c2c-38db0ce07ac4_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
