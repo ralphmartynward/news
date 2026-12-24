@@ -1,0 +1,33 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:7894f857-9d35-41f9-84f1-18474df250e4",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Sagan & Audiard au Théâtre Le Fil à Plomb : l'impertinence en scène",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/SOIREE-DE-NOEL.jpg",
+    "file": "cluster_7894f857-9d35-41f9-84f1-18474df250e4_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:75724b78-dbc2-4c99-a22a-249fae4dd493",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Réveillon de Noël au Kalinka : soirée, menu raffiné et spectacle",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Design-sans-titre---2025-11-14T111422.669---copie-2.jpg",
+    "file": "cluster_75724b78-dbc2-4c99-a22a-249fae4dd493_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
