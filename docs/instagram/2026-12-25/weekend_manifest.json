@@ -1,0 +1,43 @@
+{
+  "type": "weekend_carousel",
+  "saturday": "2026-12-26",
+  "sunday": "2026-12-27",
+  "slides": [
+    {
+      "file": "weekend_cover.jpg",
+      "type": "cover"
+    },
+    {
+      "file": "weekend_event_01.jpg",
+      "type": "event",
+      "cluster_id": "cluster:2b59e156-7951-42b0-beea-b316de1a8e63",
+      "title": "Visite « Le bal et ses indispensables » au musée Paul-Dupuy",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_02.jpg",
+      "type": "event",
+      "cluster_id": "cluster:7894f857-9d35-41f9-84f1-18474df250e4",
+      "title": "Sagan & Audiard au Théâtre Le Fil à Plomb : l'impertinence en scène",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_03.jpg",
+      "type": "event",
+      "cluster_id": "cluster:75724b78-dbc2-4c99-a22a-249fae4dd493",
+      "title": "Réveillon de Noël au Kalinka : soirée, menu raffiné et spectacle",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_04.jpg",
+      "type": "event",
+      "cluster_id": "cluster:b34f4b4a-a8cb-43b6-8bf1-c49e651fa128",
+      "title": "Activités en famille pour les vacances à la Fondation Bemberg",
+      "img_width": 810,
+      "img_height": 650
+    }
+  ]
+}
