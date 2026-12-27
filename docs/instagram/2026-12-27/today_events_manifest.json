@@ -1,0 +1,22 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:2b59e156-7951-42b0-beea-b316de1a8e63",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Visite « Le bal et ses indispensables » au musée Paul-Dupuy",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/VISITE-BAL-ET-SES-INDISPENSABLES.jpg",
+    "file": "cluster_2b59e156-7951-42b0-beea-b316de1a8e63_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
