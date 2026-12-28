@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:445cbfff-c599-4cdc-9857-120bd00a053d",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Graff Tour : découvrez le street art toulousain depuis la place Arnaud Bernard",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/GRAFF-TOUR.jpg",
+    "file": "cluster_445cbfff-c599-4cdc-9857-120bd00a053d_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:578b77be-6b74-414a-b9a4-8250fedf75d4",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Clotildes : Vive la Mariée au 3T D'à Côté",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_578b77be-6b74-414a-b9a4-8250fedf75d4_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:ade9b0ad-065a-4e5d-8ee1-ad9846c4e4c1",
+    "format": "story",
+    "source": "office_tourisme",
+    "category": "event",
+    "title": "Visite insolite « Les objets se réinventent » au musée Paul-Dupuy",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/VISITE-LES-OBJETS-SE-REINVENTENT.jpg",
+    "file": "cluster_ade9b0ad-065a-4e5d-8ee1-ad9846c4e4c1_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
