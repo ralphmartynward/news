@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:5f184bbd-88f5-436c-8db8-0665ca02ecf2",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "K-Pop Forever : show hommage BTS et Blackpink au Zénith",
+    "image_url": "https://images.toulouscope.fr/api/v1/images/view/6acdfa596e196ce0b70e03a3/hd/image.png?v=1",
+    "file": "cluster_5f184bbd-88f5-436c-8db8-0665ca02ecf2_event_story.jpg",
+    "img_width": 1200,
+    "img_height": 675
+  },
+  {
+    "cluster_id": "cluster:14a55cde-adfc-453a-8b4b-64ec8e89d4e7",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle comique « Trop Parfaite » au Théâtre des 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_14a55cde-adfc-453a-8b4b-64ec8e89d4e7_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:81d0cd47-f593-446c-bb44-ab18f54e5434",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Trio Reflecto en concert à l'Église Saint-Pierre des Chartreux",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/TRIO-REFLECTO.png",
+    "file": "cluster_81d0cd47-f593-446c-bb44-ab18f54e5434_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]
