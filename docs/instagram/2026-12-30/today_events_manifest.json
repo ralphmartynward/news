@@ -1,0 +1,77 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:780ec7b4-cee2-42ab-a7d6-ec5749c200ad",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Visite guidée : l'hygiène publique au XIXe siècle devant la Daurade",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/visite-guidee-insolite-toulouse-bord-garonne--1--copie.png",
+    "file": "cluster_780ec7b4-cee2-42ab-a7d6-ec5749c200ad_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:93f7dbba-1fe3-4f60-b8fd-cd1243817c14",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Atelier pop-up maquettes en papier au Castelet Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CAST---Pop-Up---Alexandre-Ollier.jpg",
+    "file": "cluster_93f7dbba-1fe3-4f60-b8fd-cd1243817c14_event_story.jpg",
+    "img_width": 813,
+    "img_height": 652
+  },
+  {
+    "cluster_id": "cluster:ef4608f1-8275-45b2-be83-77a9455c9f87",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Les Clotildes : spectacle comique au 3T d'à Côté le 30 décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_ef4608f1-8275-45b2-be83-77a9455c9f87_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:85d44635-bf5e-4682-abc2-9d334275114a",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Chaux Must Go On ! au Musée Saint-Raymond de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/CHAUX-MUST-GO-ON.jpg",
+    "file": "cluster_85d44635-bf5e-4682-abc2-9d334275114a_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:4514acdb-0048-4d7d-8327-2f56cc8e7b43",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Un Putain de Conte de Fée au 3T d'À Côté le 30 décembre",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_4514acdb-0048-4d7d-8327-2f56cc8e7b43_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:89cac5ea-30f3-478e-90e1-1adc0c0f142c",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Les Femmes ont toujours raison » au Grand Théâtre 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_89cac5ea-30f3-478e-90e1-1adc0c0f142c_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  }
+]
