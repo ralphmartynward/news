@@ -33380,6 +33380,24 @@ URL:https://actu.fr/occitanie/toulouse_31555/jeu-des-places-a-gagner-pour-l
  ical&utm_medium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster:e1b255d3-b720-4530-8da5-9d3157efd578@news.lavillerose.com
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY:Violette Mirgue
+DESCRIPTION:« Violette Mirgue – Le spectacle » est annoncé au Théâtr
+ e des Grands Enfants\, à Cugnaux\, près de Toulouse. La billetterie Tick
+ etmaster répertorie des dates les 2 et 3 janvier 2027. Il s'agit d'une pr
+ oposition de théâtre jeune public. Deux annonces portent sur le 2 janvie
+ r\, sans préciser s'il s'agit de deux séances distinctes. Les horaires\,
+  les tarifs et l'âge conseillé ne sont pas indiqués\, et mieux vaut les
+  vérifier avant de réserver.\n\nSource\: https://www.ticketmaster.fr/fr/
+ manifestation/violette-mirgue-le-spectacle-billet/idmanif/677506/idseance/
+ 4451894
+URL:https://www.ticketmaster.fr/fr/manifestation/violette-mirgue-le-spectac
+ le-billet/idmanif/677506/idseance/4451894?utm_source=ical&utm_medium=calen
+ dar&utm_campaign=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:cluster:aa6a9234-f0b9-4b6e-8e27-e50d47659ac8@news.lavillerose.com
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
