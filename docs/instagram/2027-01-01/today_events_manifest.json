@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:d859ae80-88eb-4e4e-98a6-4b2f35359d17",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert du Nouvel An au Casino Barrière de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/NOUVEL-AN-CASINO.jpg",
+    "file": "cluster_d859ae80-88eb-4e4e-98a6-4b2f35359d17_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:cf5eaac6-87db-492c-9e55-44bfa64faeba",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Réveillon et Saint-Sylvestre au Casino Barrière de Toulouse",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/NOUVEL-AN-CASINO.jpg",
+    "file": "cluster_cf5eaac6-87db-492c-9e55-44bfa64faeba_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:49093275-11e9-4319-be89-122ff6c00f57",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Le Roi Arthus à l'Opéra National du Capitole en 2027",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/LE-ROI-ARTHUS.jpg",
+    "file": "cluster_49093275-11e9-4319-be89-122ff6c00f57_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  }
+]

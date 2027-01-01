@@ -1,0 +1,83 @@
+{
+  "type": "weekend_carousel",
+  "saturday": "2027-01-02",
+  "sunday": "2027-01-03",
+  "slides": [
+    {
+      "file": "weekend_cover.jpg",
+      "type": "cover"
+    },
+    {
+      "file": "weekend_event_01.jpg",
+      "type": "event",
+      "cluster_id": "cluster:aa6a9234-f0b9-4b6e-8e27-e50d47659ac8",
+      "title": "Entrée gratuite dans 8 musées et monuments de Toulouse",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_02.jpg",
+      "type": "event",
+      "cluster_id": "cluster:73b8a3c8-9228-482f-a7aa-0351bede1630",
+      "title": "Les Cathares à Toulouse : visite guidée à l'Office de Tourisme",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_03.jpg",
+      "type": "event",
+      "cluster_id": "cluster:285dc86f-994f-49b1-a223-2f33499979eb",
+      "title": "Concert Soul & Gospel à l'Église Saint-Aubin de Toulouse",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_04.jpg",
+      "type": "event",
+      "cluster_id": "cluster:aeda5e72-b3e1-4ecc-8781-cf7645af7519",
+      "title": "Concert Gospel à l'Église Saint-Aubin avec Max Zita",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_05.jpg",
+      "type": "event",
+      "cluster_id": "cluster:f03a416a-b4f0-4fd0-a390-131df247a631",
+      "title": "Concert de Noël : Vivaldi Les 4 Saisons à l'Église Saint-Aubin",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_06.jpg",
+      "type": "event",
+      "cluster_id": "cluster:e529de2c-5e6b-4b28-87a2-2075e915c203",
+      "title": "Concert classique Paris Classik à l'Église Saint-Aubin",
+      "img_width": 810,
+      "img_height": 650
+    },
+    {
+      "file": "weekend_event_07.jpg",
+      "type": "event",
+      "cluster_id": "cluster:e180ccfe-24d5-4065-92e7-b7bd70b939bb",
+      "title": "« Aéro Malgré Lui » : comédie au Théâtre des 3T",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_08.jpg",
+      "type": "event",
+      "cluster_id": "cluster:53619430-e11f-41e9-af87-e9ef3a38a239",
+      "title": "Spectacle comique « Chers Parents » au 3T d'À Côté",
+      "img_width": 2048,
+      "img_height": 1152
+    },
+    {
+      "file": "weekend_event_09.jpg",
+      "type": "event",
+      "cluster_id": "cluster:e1b255d3-b720-4530-8da5-9d3157efd578",
+      "title": "Violette Mirgue, le spectacle jeune public à Cugnaux",
+      "img_width": 2048,
+      "img_height": 1152
+    }
+  ]
+}
