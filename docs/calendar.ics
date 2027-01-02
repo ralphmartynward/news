@@ -31581,24 +31581,6 @@ URL:https://www.toulouse-tourisme.com/agenda/alkhena/?utm_source=ical&utm_m
  edium=calendar&utm_campaign=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:cluster:09c06e4a-9a09-4510-8839-0f03dc3a1224@news.lavillerose.com
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20270104
-SUMMARY:Vaisseau Terre – Cité de l'espace
-DESCRIPTION:La Cité de l'espace inaugure « Vaisseau Terre »\, une nouvel
- le exposition permanente de 500 m² consacrée aux usages des satellites d
- ans notre quotidien. Répartie en trois espaces thématiques — « Terre 
- Observée »\, « Terre Habitée » et « Planète Terre » — elle mêle
-  expériences immersives\, données en direct et jeux interactifs. Conçue
-  pour être actualisée en continu\, elle marque le début d'un programme 
- de rénovation de 19\,5 M€ prévu d'ici 2030\, à l'approche des 30 ans 
- du site en 2027. L'exposition e\n\nSource\: https://www.lessentiel.fr/news
- letter/toulouse/2026-12-17#58697
-LOCATION:espace inaugure « Vaisseau Terre »\, Toulouse
-URL:https://www.lessentiel.fr/newsletter/toulouse/2026-12-17#58697?utm_sour
- ce=ical&utm_medium=calendar&utm_campaign=toulouse-agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:cluster:0bff3b34-e6b2-490c-a88e-ecf1d446faff@news.lavillerose.com
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20241231
@@ -41377,6 +41359,22 @@ DESCRIPTION:Mouss et Hakim sont annoncés en concert au Bikini\, à Ramonvi
 URL:https://www.ticketmaster.fr/fr/manifestation/mouss-et-hakim-billet/idma
  nif/683142/idseance/4487841?utm_source=ical&utm_medium=calendar&utm_campai
  gn=toulouse-agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:cluster:0945c508-3fd9-484e-a1cc-22f5e490cd36@news.lavillerose.com
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Julie Villers
+DESCRIPTION:Julie Villers est annoncée à La Comédie de Toulouse le 15 av
+ ril 2027. La billetterie Ticketmaster classe ce rendez-vous dans la catég
+ orie comédie\, au sein des arts et du théâtre. L'annonce s'adresse ains
+ i au public toulousain amateur d'humour et de scène. Elle ne précise ni 
+ l'horaire\, ni les tarifs\, ni le contenu du spectacle.\n\nSource\: https:
+ //www.ticketmaster.fr/fr/manifestation/julie-villers-billet/idmanif/683831
+ /idseance/4493343
+URL:https://www.ticketmaster.fr/fr/manifestation/julie-villers-billet/idman
+ if/683831/idseance/4493343?utm_source=ical&utm_medium=calendar&utm_campaig
+ n=toulouse-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:cluster:6c26c56e-3e15-4515-bfe9-516c68fc4c3a@news.lavillerose.com

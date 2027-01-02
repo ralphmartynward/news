@@ -1,0 +1,66 @@
+[
+  {
+    "cluster_id": null,
+    "format": "story",
+    "source": "brand",
+    "category": "intro",
+    "title": "Aujourd'hui à Toulouse",
+    "image_url": null,
+    "file": "intro_story.jpg"
+  },
+  {
+    "cluster_id": "cluster:f03a416a-b4f0-4fd0-a390-131df247a631",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert de Noël : Vivaldi Les 4 Saisons à l'Église Saint-Aubin",
+    "image_url": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_f03a416a-b4f0-4fd0-a390-131df247a631_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:e529de2c-5e6b-4b28-87a2-2075e915c203",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Concert classique Paris Classik à l'Église Saint-Aubin",
+    "image_url": "https://cdt31.media.tourinsoft.eu/upload/Orchestre-Paris-Classik-tournee-copie-1-.jpg",
+    "file": "cluster_e529de2c-5e6b-4b28-87a2-2075e915c203_event_story.jpg",
+    "img_width": 810,
+    "img_height": 650
+  },
+  {
+    "cluster_id": "cluster:e180ccfe-24d5-4065-92e7-b7bd70b939bb",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "« Aéro Malgré Lui » : comédie au Théâtre des 3T",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_e180ccfe-24d5-4065-92e7-b7bd70b939bb_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:53619430-e11f-41e9-af87-e9ef3a38a239",
+    "format": "story",
+    "source": null,
+    "category": "event",
+    "title": "Spectacle comique « Chers Parents » au 3T d'À Côté",
+    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_53619430-e11f-41e9-af87-e9ef3a38a239_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  },
+  {
+    "cluster_id": "cluster:e1b255d3-b720-4530-8da5-9d3157efd578",
+    "format": "story",
+    "source": "ticketmaster",
+    "category": "event",
+    "title": "Violette Mirgue, le spectacle jeune public à Cugnaux",
+    "image_url": "https://s1.ticketm.net/dam/c/2b5/5a0a3487-492b-4072-9d8d-1fcda02bd2b5_781101_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "file": "cluster_e1b255d3-b720-4530-8da5-9d3157efd578_event_story.jpg",
+    "img_width": 2048,
+    "img_height": 1152
+  }
+]
